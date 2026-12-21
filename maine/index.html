@@ -1,0 +1,264 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover,user-scalable=no"><title>缅因野生蓝莓派 · 万物都可捏</title>
+<style>
+*{box-sizing:border-box;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}body{margin:0;background:#f8e8d4;color:#432e42;font:15px system-ui,sans-serif;overflow:hidden}main{margin:auto;height:100vh;height:100dvh;max-width:540px;display:flex;flex-direction:column;align-items:center;justify-content:space-evenly;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom);background:radial-gradient(ellipse at 50% 36%,#fff9ec 8%,#f8e7cd 100%);position:relative}main:before,main:after{content:"";height:12px;position:absolute;inset:0 0 auto;background:repeating-linear-gradient(90deg,#9b5e4930 0 12px,transparent 12px 24px),repeating-linear-gradient(#9b5e4930 0 6px,transparent 6px 12px)}main:after{top:auto;bottom:0}
+nav{display:flex;justify-content:space-between;align-items:center;width:90%;font-weight:800;color:#54384b;letter-spacing:1px}button{background:#fffbf1;border:1px solid #69364a24;color:#533858;border-radius:32px;padding:10px 16px;font:inherit;font-weight:bold;box-shadow:0 3px 0 #955c4630;cursor:pointer}button:active{transform:translateY(2px);box-shadow:none}nav button{padding:8px 13px;font-size:14px}header{text-align:center}small{letter-spacing:2px;color:#93523b;font-size:13px;font-weight:700}h1{font-size:clamp(25px,4.6vh,38px);letter-spacing:2px;margin:5px 0 0}canvas{width:min(100%,55vh);width:min(100%,55dvh);aspect-ratio:1;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}#hint{font-size:15px;font-weight:550;color:#754c4d}footer{display:flex;justify-content:center;gap:12px;padding-bottom:9px}#reset{color:white;background:#67427e;min-width:136px;box-shadow:0 4px 0 #452453}button:disabled{opacity:.6}body{overscroll-behavior:none}
+</style><main>
+<nav>万物都可捏<button id="sound">♫　音效开</button></nav>
+<header><small>美食旅行　01　/　美国 · 缅因州</small><h1>野生蓝莓派</h1></header>
+<canvas width="840" height="840" aria-label="长按酥皮，再拖动揉开蓝莓馅"></canvas>
+<div id="hint">按碎金黄酥皮，划开蓝莓果酱</div>
+<footer><button id="wrap">拆开袋子</button><button id="reset">↻　再来一份</button></footer></main>
+<script>
+'use strict'
+const $=id=>document.getElementById(id),cv=document.querySelector('canvas'),c=cv.getContext('2d'),{sin,cos,PI,hypot,min,max,exp,abs,floor,sqrt}=Math,T=2*PI
+let seed=3188,random=()=>((seed=seed*16807%2147483647)/2147483647),clip=n=>max(0,min(1,n))
+function surface(w,h=w){let a=document.createElement('canvas');a.width=w;a.height=h;return a}
+const pie=surface(640),p=pie.getContext('2d'),map=new Float32Array(640*640),image=p.createImageData(640,640),rgb=image.data
+// Bake a relief surface with alternating over/under pastry bands and a pinched rim.
+function bake(){
+ const berries=[]
+ for(let j=-6;j<=6;j++)for(let i=-6;i<=6;i++)berries.push([i*20+random()*10,j*20+random()*10,8+random()*6,random()])
+ for(let j=0;j<640;j++)for(let i=0;i<640;i++){
+ let x=i/2-160,y=j/2-160,r=hypot(x,y),a=Math.atan2(y,x),k=j*640+i,flute=cos(26*a+.3),edge=149+4*flute-r
+ if(edge<0)continue
+ let u=.82*x+.572*y+1.7*sin(y*.09),v=.82*y-.572*x+1.5*cos(x*.09),m=Math.round(u/43),n=Math.round(v/43),du=abs(u-m*43),dv=abs(v-n*43)
+ let h=6+6*(1-r*r/22800),red=71,green=19,blue=70,noise=random()-.5,crust=false
+ let band=0
+ if(du<12||dv<12){
+ const over=du<12&&(dv>=12||(m+n)%2===0),d=over?du:dv,along=over?dv:du,high=over?((m+n)%2===0):((m+n)%2!==0)
+ band=sqrt(max(0,1-(d/12)**2))
+ h+=5+band*5+(high?1:-1)*4.5*max(0,cos(along*PI/43))**1.4
+ crust=true
+ }else if(r<127){
+ let top=0,f=0
+ for(let q of berries){let dx=x-q[0],dy=y-q[1],b=q[2]**2-dx*dx-dy*dy;if(b>top){top=b;f=q[3]}}
+ h+=sqrt(top)*.64+sin(x*.18)*cos(y*.18)+.25*noise
+ red=54+f*37;green=14+f*20;blue=65+f*48
+ }
+ if(r>119+flute*2){
+ let rim=clip((r-119-2*flute)/(30+2*flute))
+ band=sin(PI*rim)**.55;h=9+17*band+(flute+1)*4*band;crust=true
+ }
+ if(crust){
+ let toast=clip(.2+.51*band+.112*sin(x*.082+sin(y*.06))+.08*cos(y*.17)+.13*noise)
+ red=255-42*toast;green=207-103*toast;blue=121-89*toast
+ if(random()<.014){h+=.65;red=255;green=222;blue=169}
+ h+=noise*.26
+ }
+ map[k]=h;rgb.set([red,green,blue,255],k*4)
+ }
+ for(let k=640;k<map.length-640;k++)if(map[k]){
+ let x=map[k-1]-map[k+1],y=map[k-640]-map[k+640],l=1/sqrt(1+x*x+y*y),d=max(0,(-.41*x-.57*y+.71)*l),s=max(0,(-.22*x-.32*y+.921)*l)**23
+ let ao=clip((map[k-2560]+map[k+2560]+map[k-4]+map[k+4]-4*map[k])*.045)
+ for(let b=0;b<3;b++)rgb[k*4+b]=rgb[k*4+b]*(.64+.52*d-.24*ao)+(b?46:39)*s
+ }
+ p.putImageData(image,0,0)
+}
+bake()
+const cells=[],points=[],touches=new Map()
+let wrapped=true,broken=0,awake=0,last=0,muted=false,ac,noiseBuf,nextSound=0
+// Voronoi pieces carry their own patch of baked pastry through fracture.
+function partition(){
+ for(let y=-154;y<=154;y+=18)for(let x=-154;x<=154;x+=18){
+ let X=x+random()*15,Y=y+random()*15
+ if(hypot(X,Y)<161)cells.push({X,Y,limit:.14+random()*.16})
+ }
+ for(let q of cells){
+ let poly=[[-28,-28],[28,-28],[28,28],[-28,28]]
+ for(let b of cells){
+ let dx=b.X-q.X,dy=b.Y-q.Y,d=dx*dx+dy*dy
+ if(!d||d>3000)continue
+ let out=[]
+ poly.forEach(([x,y],i)=>{let [u,v]=poly[(i+1)%poly.length],a=x*dx+y*dy-d/2,z=u*dx+v*dy-d/2
+ if(a<=0)out.push([x,y]);if(a*z<0)out.push([x+(u-x)*a/(a-z),y+(v-y)*a/(a-z)])})
+ poly=out
+ }
+ let a=surface(112),g=a.getContext('2d');g.translate(56,56);g.scale(2,2);g.beginPath()
+ for(let [x,y] of poly)g.lineTo(x*1.055,y*1.055)
+ g.closePath();g.clip();g.drawImage(pie,-160-q.X,-160-q.Y,320,320);q.art=a
+ }
+}
+partition()
+let bonds=[]
+function reset(){
+ touches.clear();broken=0;points.length=0;awake=1
+ for(let q of cells)Object.assign(q,{x:q.X,y:q.Y,angle:0,scale:1,stress:0,loose:false,depth:0,vx:0,vy:0})
+ for(let y=-140;y<=140;y+=10)for(let x=-140;x<=140;x+=10){
+ let X=x+random()*5,Y=y+random()*5
+ if(hypot(X,Y)<131)points.push({x:X,y:Y,X,Y,vx:0,vy:0,free:false,hue:sin(X*.08)*cos(Y*.06)})
+ }
+ bonds=[]
+ for(let i=0;i<points.length;i++)for(let j=0;j<i;j++){
+ let q=points[i],b=points[j],d=hypot(q.X-b.X,q.Y-b.Y)
+ if(d<16)bonds.push([q,b,d])
+ }
+ $('hint').textContent='按碎金黄酥皮，划开蓝莓果酱'
+}
+function soundStart(){
+ if(muted||ac)return
+ try{ac=new(window.AudioContext||window.webkitAudioContext)();noiseBuf=ac.createBuffer(1,ac.sampleRate*.45,ac.sampleRate)
+ let wave=noiseBuf.getChannelData(0);for(let i=0;i<wave.length;i++)wave[i]=Math.random()*2-1}catch{ac=null}
+}
+function sfx(kind){
+ if(!ac||muted||!noiseBuf||ac.currentTime<nextSound)return
+ const now=ac.currentTime,crack=kind===1
+ nextSound=now+(crack?.065:.095)
+ for(let i=0;i<(crack?7:1);i++){
+ let src=ac.createBufferSource(),g=ac.createGain(),filter=ac.createBiquadFilter(),t=now+Math.random()*.055,dur=crack?.012+Math.random()*.043:.13
+ src.buffer=noiseBuf;filter.type='bandpass';filter.frequency.value=crack?780+Math.random()*4200:410;filter.Q.value=crack?.8:1
+ g.gain.setValueAtTime(crack?.22:.19,t);g.gain.exponentialRampToValueAtTime(.0001,t+dur)
+ src.connect(filter);filter.connect(g);g.connect(ac.destination);src.start(t,Math.random()*.18,dur)
+ }
+ let osc=ac.createOscillator(),gain=ac.createGain()
+ osc.frequency.setValueAtTime(kind===2?130:270,now);osc.frequency.exponentialRampToValueAtTime(kind===2?265:70,now+.095)
+ gain.gain.setValueAtTime(.088,now);gain.gain.exponentialRampToValueAtTime(.0001,now+.11);osc.connect(gain);gain.connect(ac.destination);osc.start(now);osc.stop(now+.12)
+}
+function hit(e){let r=cv.getBoundingClientRect();return [(e.clientX-r.left)*420/r.width-210,(e.clientY-r.top)*420/r.height-210]}
+cv.onpointerdown=e=>{
+ let [x,y]=hit(e);soundStart();if(ac)ac.resume();cv.setPointerCapture(e.pointerId)
+ touches.set(e.pointerId,{x,y,u:x,v:y,t:0});sfx(0);awake=2
+}
+cv.onpointermove=e=>{let q=touches.get(e.pointerId);if(q)[q.x,q.y]=hit(e)}
+cv.onlostpointercapture=cv.onpointerup=cv.onpointercancel=e=>{if(touches.delete(e.pointerId)){awake=1.6;sfx(2)}}
+$('reset').onclick=reset
+$('sound').onclick=()=>{muted=!muted;$('sound').textContent=muted?'♫　音效关':'♫　音效开';if(!muted){soundStart();sfx(2)}}
+$('wrap').onclick=()=>{wrapped=!wrapped;$('wrap').textContent=wrapped?'拆开袋子':'装回袋子';awake=1}
+
+function step(dt){
+ let hands=[...touches.values()],t=dt*60,opened=[]
+ for(let g of hands){
+ g.t+=dt;g.dx=(g.x-g.u)*.6;g.dy=(g.y-g.v)*.6;g.u+=g.dx;g.v+=g.dy
+ }
+ for(let q of cells){
+ let strain=0,ux=0,uy=0
+ for(let g of hands){
+ let x=q.x-g.u,y=q.y-g.v,w=exp(-(x*x+y*y)/1470),speed=hypot(g.dx,g.dy)
+ strain+=w*clip(g.t*7);ux+=w*(x*.39+g.dx*1.7);uy+=w*(y*.39+g.dy*1.7)
+ if(!q.loose){
+ q.stress+=w*(dt+speed*.014)
+ if(q.stress>q.limit){
+ q.loose=true;broken++;opened.push(q);q.vx=x*.09+g.dx*.16;q.vy=y*.09+g.dy*.16;q.spin=(random()-.5)*.29
+ }
+ }else{
+ q.vx+=g.dx*w*.17;q.vy+=g.dy*w*.17;q.spin+=w*(x*g.dy-y*g.dx)*.00034
+ q.scale=max(.19,q.scale-w*(dt*.49+speed*.005))
+ }
+ }
+ if(!q.loose){
+ q.depth+=(strain-q.depth)*min(1,dt*(strain?14:6))
+ q.x+=(q.X+ux-q.x)*min(1,dt*12);q.y+=(q.Y+uy-q.y)*min(1,dt*12)
+ q.stress=max(0,q.stress-dt*.08)
+ }else{
+ q.x+=q.vx*t;q.y+=q.vy*t;q.angle+=q.spin*t;q.spin*=.8**t;q.vx*=.72**t;q.vy*=.72**t
+ q.scale+=(min(.59,q.scale)-q.scale)*min(1,dt*7);bound(q,wrapped?164:186)
+ }
+ }
+ if(opened.length){
+ sfx(1)
+ $('hint').textContent=broken<80?'沿裂口推一推，揉开果馅':'双指慢慢拉开，再把果酱揉回去'
+ for(let q of points)if(!q.free)for(let o of opened)if((q.X-o.X)**2+(q.Y-o.Y)**2<410){q.free=true;break}
+ }
+ // Cohesive particles. The fixed outer crust keeps unbroken filling anchored.
+ for(let [q,b,rest] of bonds){
+ if(!q.free&&!b.free)continue
+ let x=b.x-q.x,y=b.y-q.y,d=hypot(x,y)||1
+ if(d>rest*1.42){
+ let f=min(1.8,(d-rest*1.42)*.034)*t/d
+ if(q.free){q.vx+=x*f;q.vy+=y*f}
+ if(b.free){b.vx-=x*f;b.vy-=y*f}
+ }
+ }
+ let grid=new Map()
+ for(let q of points){
+ for(let g of hands)if(q.free){
+ let x=q.x-g.u,y=q.y-g.v,w=exp(-(x*x+y*y)/1590)
+ q.vx+=w*(g.dx*.31+x*.012*t);q.vy+=w*(g.dy*.31+y*.012*t)
+ }
+ let k=floor(q.x/20)+64*floor(q.y/20)
+ for(let j=-1;j<=1;j++)for(let i=-1;i<=1;i++){
+ let list=grid.get(k+i+j*64);if(!list)continue
+ for(let b of list){
+ if(!q.free&&!b.free)continue
+ let x=q.x-b.x,y=q.y-b.y,d=x*x+y*y;if(d>=400)continue
+ d=sqrt(d)||.01
+ let force=(d<10?(10-d)*.31:-.006*(20-d))*t/d
+ let visc=.035*(1-d/20)*t,fx=x*force+(b.vx-q.vx)*visc,fy=y*force+(b.vy-q.vy)*visc
+ if(q.free){q.vx+=fx;q.vy+=fy}if(b.free){b.vx-=fx;b.vy-=fy}
+ }
+ }
+ if(!grid.has(k))grid.set(k,[]);grid.get(k).push(q)
+ }
+ for(let q of points)if(q.free){
+ let speed=max(1,hypot(q.vx,q.vy)/6);q.x+=q.vx*t/speed;q.y+=q.vy*t/speed;bound(q,wrapped?152:179);q.vx*=.684**t;q.vy*=.684**t
+ }
+}
+function bound(q,r){q.x=min(r,max(-r,q.x));q.y=min(r,max(-r,q.y))}
+const N=210,ink=surface(N),ig=ink.getContext('2d'),im=ig.createImageData(N,N),field=new Float32Array(N*N),shade=field.slice()
+function jam(){
+ field.fill(0);shade.fill(0);im.data.fill(0)
+ for(let q of points){
+ let x=q.x/2+105,y=q.y/2+105
+ for(let j=floor(y)-10;j<=y+10;j++)for(let i=floor(x)-10;i<=x+10;i++){
+ let d=1-((i-x)**2+(j-y)**2)/100
+ if(d<=0)continue
+ let k=j*N+i,w=d*d*d*.68;field[k]+=w;shade[k]+=w*q.hue
+ }
+ }
+ for(let k=N;k<field.length-N;k++){
+ let v=field[k];if(v<.36)continue
+ let dx=field[k-1]-field[k+1],dy=field[k-N]-field[k+N],l=1/sqrt(.45+dx*dx+dy*dy)
+ let h=clip(shade[k]/v*.7+.43),light=.77+.33*clip((.58-dx*.54-dy*.66)*l),spec=clip((.59-dx*.23-dy*.42)*l)**28*112
+ im.data[k*4]=(60+92*h)*light+spec;im.data[k*4+1]=(17+20*h)*light+spec*.78
+ im.data[k*4+2]=(123-24*h)*light+spec;im.data[k*4+3]=255*clip((v-.36)*6)
+ }
+ ig.putImageData(im,0,0);c.drawImage(ink,-210,-210,420,420)
+}
+function bag(front){
+ c.save()
+ let path=new Path2D('M-176 -183 Q-111 -167 -40 -173 Q60 -165 168 -184 Q187 -186 182 -165 Q162 -30 177 85 L184 167 Q186 188 165 184 Q10 167 -157 183 Q-188 190 -182 161 Q-169 70 -173 -36 L-184 -166 Q-187 -186 -176 -183Z')
+ let g=c.createLinearGradient(-180,-145,168,164)
+ for(let [i,a] of [[0,.6],[.09,.06],[.21,.26],[.27,.04],[.6,.015],[.76,.13],[.81,.02],[1,.52]])g.addColorStop(i,'rgba(255,255,255,'+a+')')
+ if(!front){c.shadowColor='#55260e55';c.shadowBlur=26;c.shadowOffsetY=17;c.fillStyle='#fff7ea69';c.fill(path);c.restore();return}
+ c.fillStyle=g;c.fill(path);c.strokeStyle='#fffdf3cb';c.lineWidth=2;c.stroke(path)
+ c.clip(path)
+ for(let j=0;j<4;j++){
+ c.rotate(PI/2)
+ for(let i=0;i<5;i++){
+ c.beginPath();c.moveTo(-181,-182+i*2.4);c.bezierCurveTo(-36,-163+i*2.2,79,-171+i*2.5,182,-184+i*2.4)
+ c.strokeStyle=i%2?'#98685030':'#ffffffcf';c.lineWidth=1.2;c.stroke()
+ }
+ for(let i=0;i<7;i++){
+ let a=-173+i*5,y=-170+sin(12*i)*7,X=-105+i*10,Y=-83-i*9
+ c.beginPath();c.moveTo(a,y);c.quadraticCurveTo(a+19,y+38,X,Y);c.quadraticCurveTo(a+26,y+42,a+3,y);c.fillStyle=i%2?'#ffffff79':'#71412116';c.fill()
+ }
+ }
+ for(let q of touches.values()){
+ let shine=c.createRadialGradient(q.u,q.v,0,q.u,q.v,68)
+ shine.addColorStop(0,'#49132741');shine.addColorStop(.42,'#60303525');shine.addColorStop(.56,'#ffffff45');shine.addColorStop(1,'#ffffff00')
+ c.fillStyle=shine;c.fillRect(q.u-68,q.v-68,136,136)
+ for(let i=0;i<9;i++){let a=i*T/9;c.beginPath();c.moveTo(q.u+cos(a)*30,q.v+sin(a)*30);c.lineTo(q.u+cos(a+.02)*83,q.v+sin(a+.02)*83);c.lineTo(q.u+cos(a+.09)*32,q.v+sin(a+.09)*32);c.fillStyle='#ffffff46';c.fill()}
+ }
+ c.restore()
+}
+function render(){
+ c.setTransform(2,0,0,2,420,420);c.clearRect(-210,-210,420,420)
+ if(wrapped)bag(false)
+ if(broken<cells.length*.8){
+ c.save();c.scale(1,.96);let g=c.createRadialGradient(1,11,108,1,11,170);g.addColorStop(0,'#5a2a0b69');g.addColorStop(1,'#5a240400');c.globalAlpha=1-broken/cells.length;c.fillStyle=g;c.fillRect(-184,-178,368,370);c.restore()
+ }
+ if(!broken&&!touches.size&&awake<.3)c.drawImage(pie,-160,-160,320,320)
+ else{
+ jam()
+ for(let loose of [false,true])for(let q of cells)if(q.loose===loose){
+ c.save();c.translate(q.x,q.y);c.rotate(q.angle);let s=q.scale*(loose?1:1-.11*q.depth);c.scale(s,s);c.drawImage(q.art,-28,-28,56,56);c.restore()
+ }
+ }
+ if(wrapped)bag(true)
+}
+function frame(time){
+ let dt=min(.033,(time-last)/1000||.016);last=time
+ if(awake>0||touches.size){step(dt);if(touches.size)awake=1.5;else awake-=dt;render()}
+ requestAnimationFrame(frame)
+}
+reset();requestAnimationFrame(frame)
+</script></html>
