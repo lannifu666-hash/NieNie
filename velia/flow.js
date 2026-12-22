@@ -157,7 +157,7 @@ function travel(f,v,tail){
 }
 
 const flight=[],head=new T.Vector2(-1.27,-.46)
-let contactForce=0,pressed=false,drag,air,oldSpot,settle=0,streak=0,queued=[],nextSound=0,show=true
+let contactForce=0,pressed=false,drag,oldSpot,settle=0,streak=0,queued=[],nextSound=0,show=true
 const loopTool=new T.Group(),bladeTool=new T.Group()
 tool.add(loopTool,bladeTool)
 const ring=mesh(new T.TorusGeometry(.127,.021,14,48),metal,loopTool)
@@ -172,7 +172,7 @@ shaft(bladeTool,white,[0,.38,.21],[0,2.5,1.89],.268,.34)
 shaft(bladeTool,mint,[0,.68,.44],[0,2.2,1.65],.29,.345)
 let extra=0,loops=0,scraped=0,stroke=0
 $('loop').onclick=()=>select(2);$('blade').onclick=()=>select(3)
-function hint(msg){$('hint').textContent=msg||(extra===2?'对准黑头按住，等它挤出':extra===3?'按住上下滑动，沿铲边清理':mode?'按住慢移 · 顽固黑头需停留吸出':'对准一颗黑头，按住向上拉')}
+function hint(msg){$('hint').textContent=msg||(extra===2?'对准黑头按住，等它挤出':extra===3?'按住上下滑动，沿铲边清理':mode?(navigator.maxTouchPoints?'手指放在黑头下方 · 向上对准吸口':'按住慢移 · 顽固黑头需停留吸出'):'对准一颗黑头，按住向上拉')}
 function select(m){
  if(pressed||active||flight.length||queued.length)return
  extra=m>1?m:0;mode=m===1||m===3?1:0
@@ -189,17 +189,6 @@ function place(x,y){
  shadow.position.set(x+.062,y-.054,4);shadow.scale.setScalar(extra===3?.84:mode?1.85:.52)
  shadow.material.opacity=mode?.23:.18
  $u.contact.value.set(x,y,pressed&&mode?1:0)
-}
-function motor(on){
- if(air){
- let t=audio.currentTime;air.g.gain.setTargetAtTime(.0001,t,.032);air.src.stop(t+.21);air=null
- }
- if(!on)return
- const src=audio.createBufferSource(),filter=audio.createBiquadFilter(),g=audio.createGain()
- src.buffer=noise;src.loop=true;filter.type='bandpass';filter.frequency.value=760
- src.connect(filter);filter.connect(g);g.connect(master)
- g.gain.value=0;g.gain.setTargetAtTime(.105,audio.currentTime,.044);src.start()
- air={src,g,filter}
 }
 function nearest(a){
  let b=world(a),best,d=Infinity
@@ -226,7 +215,7 @@ function startPin(p,a){
  active={p,a,k:0,target:0,time:0};p.busy=true;if(extra===2){note(380,110,.29,.2,true);hint('保持按压')}else{grip();hint('向上拉 ↑')}
 }
 function stop(cancel=false){
- if(pressed)motor(false)
+
  pressed=false;if(!queued.length)oldSpot=null;drag=null;dirty=true
  if(active&&(cancel||active.target<1)){active.ret=true;active.target=0}
  $u.contact.value.z=0
@@ -235,16 +224,43 @@ function pair(){
  let [a,b]=fingers.values()
  return {mid:{x:(a.x+b.x)/2,y:(a.y+b.y)/2},d:max(1,hypot(a.x-b.x,a.y-b.y))}
 }
+// Touch-only remote tip. Keep the lower edge reachable even when zoomed in.
+let remote=false,side=0
+const lens=camera.clone(),border=document.createElement('div')
+border.style.cssText='pointer-events:none;position:absolute;box-sizing:border-box;border:2px solid #fff9ed;border-radius:3px;box-shadow:0 3px 14px #41200e44'
+stage.append(border);border.hidden=true
+function tipPoint(a){
+ const d=min(82,H*.16,a.y*.56,(H-a.y)*.54)
+ return world({x:a.x,y:a.y-d})
+}
+function drawLens(){
+ const live=remote&&mode&&!extra&&!settle&&(pressed||flight.length)
+ border.hidden=!live
+ if(!live){$('zoom').style.visibility='visible';document.querySelector('aside').style.visibility='visible';return}
+ const w=Math.floor(min(135,W*.31,H*.252)),h=Math.floor(w*1.98)
+ const px=(head.x-cx)*scale+W/2
+ if(!side||side===1&&px>W*.545||side===-1&&px<W*.455)side=px<W*.5?1:-1
+ $('zoom').style.visibility=side===1?'hidden':'visible';document.querySelector('aside').style.visibility=side===-1?'hidden':'visible'
+ const x=side===1?W-w-8:8,y=8
+ Object.assign(border.style,{left:x+'px',top:y+'px',width:w+'px',height:h+'px'})
+ lens.position.set(head.x,head.y,18);lens.rotation.z=.33
+ Object.assign(lens,{left:-.81,right:.81,top:2.48,bottom:-.73})
+ lens.updateProjectionMatrix()
+ renderer.setViewport(x,H-y-h,w,h);renderer.setScissor(x,H-y-h,w,h);renderer.setScissorTest(true)
+ renderer.render(scene,lens)
+ renderer.setScissorTest(false);renderer.setViewport(0,0,W,H)
+}
 canvas.onpointerdown=e=>{
  if(finish||settle)return
  initAudio();$('settings').hidden=true
  const a=loc(e);canvas.setPointerCapture(e.pointerId);fingers.set(e.pointerId,a)
  if(fingers.size>1){stop(true);let g=pair();gesture={o:world(g.mid),ratio:zoom/g.d};return}
  if(active)return
- const b=world(a)
+ remote=e.pointerType==="touch"&&mode===1&&!extra
+ const b=remote?tipPoint(a):world(a)
  if(e.button===2){drag=b;return}
  if(mode){
- oldSpot=b;pressed=true;show=true;streak=0;place(b.x,b.y);if(!extra)motor(true);dirty=true;hint(extra?'上下滑动清理':'持续按住 · 等黑头松脱')
+ oldSpot=b;pressed=true;show=true;streak=0;place(b.x,b.y);dirty=true;hint(extra?'上下滑动清理':'持续按住 · 等黑头松脱')
  }else{
  let p=nearest(a);if(p)startPin(p,a);else drag=b
  }
@@ -253,7 +269,7 @@ canvas.onpointermove=e=>{
  if(finish||settle)return
  const a=loc(e),b=world(a)
  if(!fingers.has(e.pointerId)){
- if(!active&&!flight.length&&e.pointerType==='mouse'){
+ if(!active&&!flight.length&&e.pointerType==='mouse'){remote=false;
  if(mode){show=true;place(b.x,b.y)}else hover=nearest(a)
  dirty=true
  }
@@ -262,7 +278,7 @@ canvas.onpointermove=e=>{
  fingers.set(e.pointerId,a)
  if(gesture&&fingers.size>=2){let g=pair();magnify(g.d*gesture.ratio,g.mid,gesture.o);return}
  if(drag){magnify(zoom,a,drag);return}
- if(pressed){if(extra)queued.push(b);place(b.x,b.y)}
+ if(pressed){if(extra)queued.push(b);const target=remote?tipPoint(a):b;place(target.x,target.y)}
  if(active&&extra===2&&hypot(a.x-active.a.x,a.y-active.a.y)>28)stop(true)
  if(active&&!extra&&!active.ret)active.target=clamp((active.a.y-a.y)/min(115,scale*(active.p.len+.25)))
 }
@@ -311,8 +327,8 @@ function suction(dt){
  if(pressed&&!extra){
  oldSpot=head.clone();sweep(oldSpot)
  const load=flight.filter(f=>!f.p.done).length
- air.filter.frequency.setTargetAtTime(930-min(55,load)*8+sin(performance.now()*.013)*63,audio.currentTime,.045)
- air.g.gain.setTargetAtTime(.1+min(55,load)*.0016,audio.currentTime,.05)
+
+
  if(load)hint('吸附中 '+load+' 颗　·　已吸出 '+streak+' 颗')
  }
  if(!pressed)oldSpot=null
@@ -428,7 +444,7 @@ function frame(t){
  beginCare()
  }
  caps.instanceMatrix.needsUpdate=strands.instanceMatrix.needsUpdate=true
- renderer.render(scene,camera);dirty=false;requestAnimationFrame(frame)
+ renderer.render(scene,camera);drawLens();dirty=false;requestAnimationFrame(frame)
 }
 if(navigator.maxTouchPoints){
  const unlock=document.createElement('button');unlock.textContent='轻触开启 ASMR'

@@ -17,7 +17,6 @@ $('vibe').onclick=()=>{
 }
 vibrationLabel()
 let phase=0,elapsed=0,previous,owner,covered=0,peel=0,targetPeel=0,lastFX=0
-const paths=['M8 25a11 11 0 1 0 22 0a11 11 0 1 0-22 0M26 11a6 6 0 1 0 12 0a6 6 0 1 0-12 0M14 24q0-5 5-5','M24 5Q5 26 13 36Q24 47 35 36Q43 26 24 5M17 29q0 6 6 7','M6 17Q24 3 42 17L39 34Q31 29 24 38Q17 29 9 34ZM12 21Q24 11 36 21']
 const titles=['洁面泡沫','护理液','舒缓面膜']
 const spheres=batch(new T.SphereGeometry(1,12,9),points.length*3,new T.MeshPhongMaterial({color:0xf9ffff,specular:0xffffff,shininess:66,transparent:true,opacity:.83,depthWrite:false}))
 spheres.count=0
@@ -40,7 +39,31 @@ function progress(n){
  const v=Math.round(clamp(n)*100)
  $('count').textContent=v+'%';$('bar').style.width=v+'%'
 }
+// One continuous, movement-controlled voice, released when motion stops.
+let voice
+function hush(){
+ if(!voice)return
+ const t=audio.currentTime
+ voice.g.gain.cancelScheduledValues(t);voice.g.gain.setTargetAtTime(0,t,.024)
+ voice.src.stop(t+.14);voice=null
+}
+function textureSound(kind,speed){
+ const t=audio.currentTime
+ if(!voice){
+ const src=audio.createBufferSource(),g=audio.createGain(),filter=audio.createBiquadFilter()
+ src.buffer=noise;src.loop=true;src.connect(filter);filter.connect(g);g.connect(master)
+ filter.type=kind===2?'lowpass':'bandpass';filter.Q.value=kind===6?1.7:.65
+ g.gain.value=0;src.start(t,rand());voice={src,g,filter}
+ }
+ const {g,filter,src}=voice
+ const f=kind===0?1390:kind===2?365:920
+ filter.frequency.setTargetAtTime(f*(.8+.53*speed+.14*sin(t*12)),t,.035)
+ src.playbackRate.setTargetAtTime(.66+speed*.57,t,.026)
+ g.gain.cancelScheduledValues(t);g.gain.setTargetAtTime((kind===0?.095:kind===2?.33:.16)*(.46+speed),t,.025)
+ g.gain.setTargetAtTime(0,t+.087,.068)
+}
 function phaseTo(n){
+ hush()
  phase=n;elapsed=0;previous=null;owner=null;covered=0
  const index=n<2?0:n<4?1:2
  document.querySelectorAll('footer button').forEach((b,i)=>{
@@ -54,12 +77,12 @@ function phaseTo(n){
  if(n===1)note(2300,520,2.6,.37,true)
  if(n===2){spheres.material.color.setHex(0x9ce6ee);spheres.material.opacity=.48}
  if(n===5){note(390,120,.56,.28,true);buzz(28)}
- if(n===7){note(465,520,.69,.11);note(705,790,.78,.085,false,.15);buzz([20,60,25])}
+ if(n===7){note(750,130,.32,.3,true);buzz([20,60,25])}
 }
 function beginCare(){
  stop();settle=1;home();tool.visible=shadow.visible=false;strands.count=0
  $u.contact.value.z=0;fingers.clear()
- document.querySelector('footer').innerHTML=titles.map((s,i)=>'<button><svg viewBox="0 0 48 48"><path d="'+paths[i]+'"/></svg>'+s+'</button>').join('')
+ document.querySelector('footer').innerHTML=titles.map((s,i)=>'<button>'+icon(i+4)+s+'</button>').join('')
  document.querySelectorAll('footer button').forEach((b,i)=>b.onclick=()=>{
  if(i===2&&phase===4)phaseTo(5)
  else if(i===0&&phase===0||i===1&&phase===2)home()
@@ -80,10 +103,10 @@ function beginCare(){
  const p=world(loc(e))
  if(phase===6&&previous){
  targetPeel=clamp(targetPeel+(p.y-previous.y)/2.16);previous=p
- if(performance.now()-lastFX>85){lastFX=performance.now();note(1600+rand()*560,410,.19,.22,true);buzz(10)}
+ if(performance.now()-lastFX>85){lastFX=performance.now();buzz(10)}
  }else applyProduct(p)
  }
- canvas.onpointercancel=canvas.onpointerup=e=>{if(owner===e.pointerId){previous=null;owner=null}}
+ canvas.onpointercancel=canvas.onpointerup=e=>{if(owner===e.pointerId){if(phase!==6)hush();previous=null;owner=null}}
  canvas.onwheel=e=>e.preventDefault()
 }
 function applyProduct(b){
@@ -96,11 +119,8 @@ function applyProduct(b){
  if(sq(p.x-a.x-t*dx)+sq(p.y-a.y-t*dy)>.35)continue
  p.touched=true;p.start=elapsed;covered++;hit=true
  }
- if(hit&&performance.now()-lastFX>68){
- lastFX=performance.now();buzz(8)
- if(!phase){note(2000+rand()*1200,660,.23,.22,true);note(430,970,.065,.052)}
- else{note(680,250,.33,.22,true);note(230,580,.12,.058)}
- }
+ if(hit||hypot(dx,dy)>.003)textureSound(phase,clamp(hypot(dx,dy)*3))
+ if(hit&&performance.now()-lastFX>155){lastFX=performance.now();buzz(8)}
  const ratio=covered/(points.length*.935)
  progress(ratio)
  if(ratio>=1)phaseTo(phase+1)
@@ -137,7 +157,9 @@ function careFrame(dt){
  if(elapsed>=2.4)phaseTo(6)
  }
  if(phase===6){
- peel+=clamp(targetPeel-peel,-dt*1.7,dt*1.7)
+ const delta=clamp(targetPeel-peel,-dt*1.7,dt*1.7)
+ if(abs(delta)>.0002){textureSound(6,clamp(abs(delta)/max(dt,.001)*.47));if(rand()<dt*10)note(410+rand()*720,155,.105,.135,true)}
+ peel+=delta
  drape(0,peel);progress(peel);cloth.material.opacity=.54*(1-clamp((peel-.74)/.26))
  if(peel>=.999){cloth.visible=false;phaseTo(7)}
  }
