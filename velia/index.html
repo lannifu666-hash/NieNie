@@ -5,11 +5,28 @@
 body{background:#eee6db}main,header,footer{max-width:calc(100dvh - 160px);margin:auto;background:#fffaf2}header{padding:0 16px}footer{gap:5px;padding:0 7px}footer button{min-width:0;flex:1;gap:1px;flex-direction:column;border-radius:20px;padding:6px 0;font-size:13px}footer svg{width:38px;height:38px}aside{font-size:12px;top:9px;left:9px}#zoom{top:9px;right:9px}#zoom button{height:33px;width:33px}#settings{right:max(12px,calc(50% - 50dvh + 90px))} @media(max-height:550px){main,header,footer{max-width:100%}main{height:calc(100dvh - 118px)}header{height:46px}footer{height:72px}footer button{flex-direction:row}}
 body{display:flex;flex-direction:column;align-items:center;justify-content:center;height:100dvh;background:radial-gradient(ellipse,#f7eee2,#e1cdba)}main,header,footer{width:100%;margin:0}main{max-height:123vw}header{border-radius:22px 22px 0 0}footer{border-radius:0 0 22px 22px}
 footer button{background:white;color:#27464a;border:1px solid #d6e2dc;border-radius:16px;font-weight:600;padding:3px 0}footer button.on{background:#d8f1e8;color:#155646;border:2px solid #397968}footer svg{width:47px;height:47px;filter:drop-shadow(1px 2px 1px #24464526)}@media(max-height:550px){footer svg{width:30px;height:30px}}
+
+#detail{position:absolute;pointer-events:none;border:2px solid #fffdf4;border-radius:15px;box-shadow:0 3px 14px #39201044;display:flex;align-items:flex-start;gap:3px;padding:4px;color:white}
+#detail[hidden]{display:none}
+#detail span,#detail small,#detail button{background:#294e49d9;color:white;font-size:11px;letter-spacing:0;padding:4px 6px;border-radius:9px;white-space:nowrap}
+#detail button{pointer-events:auto;font-size:16px;width:23px;height:23px;padding:0;border-radius:50%;line-height:1}
+#detail span{margin-right:auto}
+#detail small{position:absolute;bottom:5px;left:5px}
+#detail.folded{border:none;box-shadow:none;align-items:center}
+#detail.folded small,#detail.folded #expand{display:none}
+footer{background:#fffcf1;padding:3px 12px 11px;gap:4px;position:relative}
+footer button,footer button.on{color:#4a5449;border:0;background:none;padding:0;font-weight:500;font-size:12px;gap:2px}
+footer button svg{width:54px;height:54px;padding:2px;border-radius:50%;border:2px solid transparent}
+footer button.on svg{background:radial-gradient(circle at 35% 27%,#ccfff0,#60d4b6);border-color:white;box-shadow:0 0 0 1px #69b69f,inset 0 1px 4px #31867455}
+footer button.on{color:#17604d;font-weight:bold}
+footer:after{content:'';position:absolute;bottom:5px;width:59%;height:5px;border-radius:5px;background:linear-gradient(to right,#33bc9b var(--done,0%),#e2e6d9 var(--done,0%))}
+@media(max-height:550px){footer button svg{width:34px;height:34px}}
+@media(max-width:350px){#detail span{font-size:9px;padding:4px 2px}}
 </style>
 <header><div class="row"><b>VELIA</b><small>微光护理室</small></div><div class="row"><button id="mute" aria-label="静音"><svg viewBox="0 0 24 24"><path d="M3 9H7L12 4V20L7 15H3Z"/><path id="wave" d="M16 8Q20 12 16 16M19 4Q26 12 19 20"/></svg></button><button id="gear" aria-label="设置"><svg viewBox="0 0 24 24"><path d="M3 7H8M14 7H21M3 17H13M19 17H21"/><circle cx="11" cy="7" r="3"/><circle cx="16" cy="17" r="3"/></svg></button></div></header>
 <main><aside>黑头清理<strong id="count"></strong><i><em id="bar"></em></i></aside><div id="zoom"><button id="plus">＋</button><button id="home" aria-label="复位"><svg viewBox="0 0 24 24"><path d="M4 9V4H9M15 4H20V9M4 15V20H9M15 20H20V15"/></svg></button><button id="minus">−</button></div><div id="hint"></div></main>
 <footer><button id="pin" class="on"><svg viewBox="0 0 48 48"><path d="M5 41L12 30L34 6Q41 2 43 11L24 35L9 43L21 31L37 10L16 32Z"/><path d="M25 20L28 23M28 17L31 20M31 14L34 17"/></svg>精细镊</button><button style="order:-1" id="vac"><svg viewBox="0 0 48 48"><g transform="rotate(40 24 24)"><rect x="16" y="3" width="16" height="26" rx="6"/><path d="M19 29L14 42Q24 46 34 42L29 29M16 23H32M24 10V15M15 39H33"/></g></svg>吸附仪</button><button id="loop"><svg viewBox="0 0 48 48"><ellipse cx="12" cy="36" rx="6" ry="9" transform="rotate(42 12 36)"/><path d="M17 30L23 22L39 5L44 10L27 26Z"/></svg>粉刺圈</button><button id="blade"><svg viewBox="0 0 48 48"><path d="M3 29L17 44L28 28L44 12L36 4L20 20Z M9 25L22 38M20 20L28 28"/></svg>护理铲</button></footer>
 <div id="settings" hidden>音量 <input type="range" id="vol" value="65"><p>双指缩放平移 · 电脑右键拖动</p><button id="vibe"></button><button id="reset">重新护理</button></div>
 <section hidden id="report"><small>VELIA　 /　 01</small><h1>鼻部护理完成</h1><p id="stats"></p><figure><img id="after"><img id="before"><span style="left:12px">护理前</span><span style="right:12px">护理后</span></figure><input type="range" id="split" aria-label="前后对比"><button id="again">再护理一次</button></section>
-<script src="three.min.js"></script><script src="portrait.js"></script><script src="skin.js"></script><script src="tools.js"></script><script src="game.js"></script><script src="icons.js?v=8"></script><script src="flow.js?v=8"></script><script src="care.js?v=8"></script></html>
+<script src="three.min.js"></script><script src="portrait.js"></script><script src="skin.js"></script><script src="tools.js"></script><script src="game.js?v=9"></script><script src="icons.js?v=9"></script><script src="flow.js?v=9"></script><script src="care.js?v=9"></script></html>
 

@@ -20,6 +20,7 @@ function magnify(z,a={x:W/2,y:H/2},origin=world(a)){
  let b=world(a);cx+=origin.x-b.x;cy+=origin.y-b.y;view()
 }
 function count(){
+ document.documentElement.style.setProperty('--done',total/points.length*100+'%')
  $('count').textContent=total+' / '+points.length
  $('bar').style.width=total/points.length*100+'%'
 }

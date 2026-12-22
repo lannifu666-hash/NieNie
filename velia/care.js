@@ -37,7 +37,7 @@ function drape(fall,pull){
 }
 function progress(n){
  const v=Math.round(clamp(n)*100)
- $('count').textContent=v+'%';$('bar').style.width=v+'%'
+ document.documentElement.style.setProperty('--done',v+'%');$('count').textContent=v+'%';$('bar').style.width=v+'%'
 }
 // One continuous, movement-controlled voice, released when motion stops.
 let voice
@@ -80,7 +80,7 @@ function phaseTo(n){
  if(n===7){note(750,130,.32,.3,true);buzz([20,60,25])}
 }
 function beginCare(){
- stop();settle=1;home();tool.visible=shadow.visible=false;strands.count=0
+ stop();settle=1;border.hidden=true;home();tool.visible=shadow.visible=false;strands.count=0
  $u.contact.value.z=0;fingers.clear()
  document.querySelector('footer').innerHTML=titles.map((s,i)=>'<button>'+icon(i+4)+s+'</button>').join('')
  document.querySelectorAll('footer button').forEach((b,i)=>b.onclick=()=>{

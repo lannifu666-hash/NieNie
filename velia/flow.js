@@ -68,9 +68,9 @@ function buildExtractor(){
    }`
   })
  }
- const pearl=finish(0xfffaf0,.26),gold=finish(0xeab578,1.12),ink=finish(0x0c1b20,.22)
+ const pearl=finish(0xfffaf0,.26),gold=finish(0xeab578,1.12)
  const glass=finish(0xffffff,-1,true)
- const led=new T.MeshBasicMaterial({color:0x86ffed})
+ 
  function turn(mat,path){
   const g=new T.LatheGeometry(path.map(([y,r])=>new T.Vector2(r,y)),96)
   const o=add(g,mat);if(mat===glass)o.renderOrder=4
@@ -81,33 +81,23 @@ function buildExtractor(){
  for(const r of [.587,.638]){
   const lip=add(new T.TorusGeometry(r,.018,12,80),glass,.03);lip.renderOrder=4
  }
- turn(glass,[[.23,.245],[.48,.212],[.83,.193],[.96,.225],[1.08,.342],[1.18,.443],[1.25,.479],[2.26,.479]])
- turn(glass,[[1.2,.432],[2.26,.432]])
- turn(gold,[[1.15,.423],[1.18,.463],[1.22,.474]])
- turn(gold,[[2.21,.48],[2.24,.512],[2.32,.512],[2.34,.495]])
- turn(ink,[[2.34,.495],[2.455,.497]])
- turn(led,[[2.37,.5],[2.413,.5]])
- turn(pearl,[[2.45,.49],[2.48,.53],[2.55,.55],[2.76,.55],[3.78,.475],[4.52,.45],[4.64,.41],[4.74,.31],[4.81,.16],[4.83,0]])
- turn(gold,[[2.52,.547],[2.55,.556],[2.57,.553]])
- const display=oval(sucker,ink,0,3.22,1.15,.27,.59,.072)
- const screen=document.createElement('canvas');screen.width=256;screen.height=512
- const ctx=screen.getContext('2d'),tex=new T.CanvasTexture(screen)
- const readout=add(new T.PlaneGeometry(.439,.87),new T.MeshBasicMaterial({map:tex,transparent:true,depthWrite:false}),1.228)
- readout.position.y=3.22;readout.renderOrder=5
- let old=''
- return (n,on)=>{
-  if(old===n+':'+on)return
-  old=n+':'+on
-  led.color.setHex(on?0x59ffeb:0xb8dfdd)
-  ctx.clearRect(0,0,256,512);ctx.textAlign='center'
-  ctx.fillStyle='#f6dbb5';ctx.font='bold 44px Georgia';ctx.fillText('VELIA',128,134)
-  ctx.font='bold 100px Arial';ctx.fillStyle='#f9fffb';ctx.fillText(String(n).padStart(3,'0'),128,276)
-  ctx.fillStyle=on?'#72ffe3':'#a3c5c5'
-  for(let i=0;i<5;i++)ctx.fillRect(49+i*34,366-(on?i*12:0),20,16+(on?i*12:0))
-  tex.needsUpdate=true
+ const jade=finish(0x70f4d3,.39)
+ turn(glass,[[.19,.288],[.38,.276],[.68,.236],[.97,.267],[1.19,.38],[1.31,.456],[2.27,.469]])
+ turn(glass,[[1.29,.437],[2.26,.443]])
+ turn(gold,[[2.18,.467],[2.22,.498],[2.29,.508],[2.31,.5]])
+ turn(pearl,[[2.302,.496],[2.35,.507],[2.69,.51],[2.73,.498]])
+ turn(gold,[[2.694,.513],[2.766,.519],[2.792,.47]])
+ turn(jade,[[2.78,.47],[2.85,.487],[3.19,.5],[4.71,.448],[4.96,.421],[5.13,.357],[5.25,.23],[5.3,0]])
+ turn(gold,[[4.88,.44],[4.92,.434]])
+ const vents=batch(new T.SphereGeometry(1,10,6),21,new T.MeshBasicMaterial({color:0x674327}),sucker)
+ for(let i=0;i<21;i++){
+  const a=i*PI*2/21
+  tmp.position.set(.498*sin(a),2.246,.61+.498*cos(a))
+  tmp.scale.set(.024,.023,.024);tmp.rotation.set(0,0,0);tmp.updateMatrix()
+  vents.setMatrixAt(i,tmp.matrix)
  }
 }
-const screenUpdate=buildExtractor()
+buildExtractor()
 const deposits=batch(taper,points.length*8,mat(0xe5b053,29),sucker)
 const ends=batch(new T.SphereGeometry(1,10,7),points.length,mat(0x462716),sucker)
 deposits.count=ends.count=0
@@ -156,7 +146,7 @@ function travel(f,v,tail){
  strand(p,tail,p.bend,p.tip,p.r*(1-.45*clamp(v*2)))
 }
 
-const flight=[],head=new T.Vector2(-1.27,-.46)
+const flight=[],head=new T.Vector2(-.42,-.26)
 let contactForce=0,pressed=false,drag,oldSpot,settle=0,streak=0,queued=[],nextSound=0,show=true
 const loopTool=new T.Group(),bladeTool=new T.Group()
 tool.add(loopTool,bladeTool)
@@ -179,12 +169,12 @@ function select(m){
  jaws.visible=m===0;sucker.visible=m===1;loopTool.visible=m===2;bladeTool.visible=m===3
  $('loop').classList.toggle('on',m===2);$('blade').classList.toggle('on',m===3)
  $('pin').classList.toggle('on',m===0);$('vac').classList.toggle('on',m===1)
- show=!!mode;hover=null;dirty=true;hint()
+ show=!!mode;if(m===1)place(head.x,head.y);hover=null;dirty=true;hint()
 }
 function place(x,y){
  head.set(x,y)
  tool.position.set(x,y,5)
- tool.rotation.z=extra===3?0:mode?.33:-.68
+ tool.rotation.z=extra===3?0:mode?.52:-.68
  tool.scale.setScalar(1)
  shadow.position.set(x+.062,y-.054,4);shadow.scale.setScalar(extra===3?.84:mode?1.85:.52)
  shadow.material.opacity=mode?.23:.18
@@ -225,26 +215,34 @@ function pair(){
  return {mid:{x:(a.x+b.x)/2,y:(a.y+b.y)/2},d:max(1,hypot(a.x-b.x,a.y-b.y))}
 }
 // Touch-only remote tip. Keep the lower edge reachable even when zoomed in.
-let remote=false,side=0
+let remote=false,largeView=false,folded=false
 const lens=camera.clone(),border=document.createElement('div')
-border.style.cssText='pointer-events:none;position:absolute;box-sizing:border-box;border:2px solid #fff9ed;border-radius:3px;box-shadow:0 3px 14px #41200e44'
+border.id='detail'
+border.innerHTML='<span>吸嘴微距</span><button id="expand" aria-label="放大微距窗">⛶</button><button id="fold" aria-label="收起微距窗">×</button><small id="closeCount"></small>'
 stage.append(border);border.hidden=true
+$('expand').onclick=()=>{largeView=!largeView;dirty=true;$('expand').textContent=largeView?'−':'⛶'}
+$('fold').onclick=()=>{folded=!folded;dirty=true;$('fold').textContent=folded?'＋':'×';$('fold').setAttribute('aria-label',folded?'打开微距窗':'收起微距窗')}
 function tipPoint(a){
  const d=min(82,H*.16,a.y*.56,(H-a.y)*.54)
  return world({x:a.x,y:a.y-d})
 }
 function drawLens(){
- const live=remote&&mode&&!extra&&!settle&&(pressed||flight.length)
+ const live=mode===1&&!extra&&!settle
  border.hidden=!live
- if(!live){$('zoom').style.visibility='visible';document.querySelector('aside').style.visibility='visible';return}
- const w=Math.floor(min(135,W*.31,H*.252)),h=Math.floor(w*1.98)
- const px=(head.x-cx)*scale+W/2
- if(!side||side===1&&px>W*.545||side===-1&&px<W*.455)side=px<W*.5?1:-1
- $('zoom').style.visibility=side===1?'hidden':'visible';document.querySelector('aside').style.visibility=side===-1?'hidden':'visible'
- const x=side===1?W-w-8:8,y=8
- Object.assign(border.style,{left:x+'px',top:y+'px',width:w+'px',height:h+'px'})
- lens.position.set(head.x,head.y,18);lens.rotation.z=.33
- Object.assign(lens,{left:-.81,right:.81,top:2.48,bottom:-.73})
+ if(!live){$('zoom').style.top='9px';return}
+ const w=Math.round(min(W*(largeView?.56:.37),H*(largeView?.56:.37),largeView?315:212))
+ const h=Math.round(w*.86),x=W-w-10,y=10
+ border.classList.toggle('folded',folded)
+ Object.assign(border.style,{left:x+'px',top:y+'px',width:w+'px',height:(folded?32:h)+'px'})
+ $('zoom').style.top=(folded?49:h+17)+'px'
+ $('closeCount').textContent='连续吸出 '+streak+' 颗'
+ if(folded)return
+ const depth=surface(head.x,head.y)
+ lens.position.set(head.x+.28,head.y-3.2,depth+15)
+ lens.up.set(-.82,.58,0)
+ lens.lookAt(head.x,head.y,depth+1.4)
+ const half=largeView?1.31:1.42
+ Object.assign(lens,{left:-half+.22,right:half+.22,top:half*h/w+.47,bottom:-half*h/w+.47})
  lens.updateProjectionMatrix()
  renderer.setViewport(x,H-y-h,w,h);renderer.setScissor(x,H-y-h,w,h);renderer.setScissorTest(true)
  renderer.render(scene,lens)
@@ -289,7 +287,7 @@ function end(e){
  stop(e.type!=='pointerup')
 }
 canvas.onpointerup=canvas.onpointercancel=end
-canvas.onpointerleave=()=>{if(!pressed){hover=null;show=false;dirty=true}}
+canvas.onpointerleave=()=>{if(!pressed){hover=null;show=mode===1&&!extra;dirty=true}}
 canvas.oncontextmenu=e=>e.preventDefault()
 canvas.onwheel=e=>{e.preventDefault();if(!active&&!pressed)magnify(zoom*exp(-e.deltaY*.0015),loc(e))}
 window.onblur=()=>{stop(true);fingers.clear();gesture=null}
@@ -435,7 +433,7 @@ function frame(t){
  contactForce+=((pressed?1:0)-contactForce)*min(1,dt*14)
  $u.contact.value.z=contactForce
  suction(dt)
- screenUpdate(ends.count,pressed)
+
  }else contactForce=0
  if(!mode&&active)pinStep(dt)
 
