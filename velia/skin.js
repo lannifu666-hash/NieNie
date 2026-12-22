@@ -6,6 +6,7 @@ let seed=887
 function rand(){seed=16807*seed%2147483647;return seed/2147483647}
 function mesh(g,m,parent=scene){let obj=new T.Mesh(g,m);parent.add(obj);return obj}
 function surface(x,y){
+ if(!isNose)return zoneSurface(x,y)
  const a=sqrt(x*x+.028),t=y+.76
  return 1.39*exp(-sq(x/(1.09+.26*exp(-sq(t/1.5))))-sq((y-1)/4.1))/(1+exp(-6*(y+1.93)))+
  1.16*exp(-sq(x/1.18)-sq(t/1.03))+
@@ -16,7 +17,7 @@ function surface(x,y){
 }
 
 const points=[]
-for(let i=0;i<40000&&points.length<640;i++){
+if(!isNose)populateZone();else for(let i=0;i<40000&&points.length<640;i++){
  const x=rand()*4.2-2.1,y=rand()*3.66-1.63,r=(.018+.034*rand()**1.65)*clamp(1.1-.23*y,.59,1)
  let edge=min(sq(x/(1.07-.28*y))+sq((y+.15)/2.25),sq((abs(x)-1.48)/.59)+sq((y+.91)/.48))
  if(edge>.72+.48*rand()||y< -1.19&&abs(x)<.6&&abs(x)>.53+rand()*.12)continue
@@ -39,7 +40,8 @@ function stamp(p,open){
  g.addColorStop(1,'#00000000')
  brush.fillStyle=g;brush.fillRect(x-r*3,y-r*3,r*6,r*6);mask.needsUpdate=true
 }
-function paint(all=false){brush.clearRect(0,0,1024,1024);points.forEach(p=>stamp(p,!all&&p.done))}
+function paint(all=false){brush.clearRect(0,0,1024,1024);points.forEach(p=>{if(all||!p.done)stamp(p,false)})}
+for(const id of cleared){points[id].done=true;points[id].healed=true}
 paint()
 // Tiled relief field with irregular pores, fine grain and pigment
 let n=1024, field=new Float32Array(n*n), data=new Uint8Array(n*n*4)
@@ -60,9 +62,9 @@ const geo=new T.PlaneGeometry(28,20,560,400), pos=geo.attributes.position
 let base=[]
 for(let i=0;i<pos.count;i++){let x=pos.getX(i),y=pos.getY(i);base[i]=surface(x,y);pos.setZ(i,base[i])}
 geo.computeVertexNormals()
-const portrait=new T.TextureLoader().load(portraitURL,()=>{dirty=true})
+const portrait=new T.TextureLoader().load(isNose?portraitURL:zonePortrait,()=>{dirty=true})
 const skin=mesh(geo,new T.ShaderMaterial({
- uniforms:{face:{value:portrait},grain:{value:grain},mask:{value:mask},contact:{value:new T.Vector3(0,0,0)},wet:{value:0},heal:{value:0}},
+ uniforms:{faceWidth:{value:1},tile:{value:zoneIndex},face:{value:portrait},grain:{value:grain},mask:{value:mask},contact:{value:new T.Vector3(0,0,0)},wet:{value:0},heal:{value:0}},
  vertexShader:`uniform vec3 contact;varying vec3 P,N;void main(){
  P=position;N=normal;
  vec2 d=P.xy-contact.xy;float l=length(d);
@@ -70,7 +72,7 @@ const skin=mesh(geo,new T.ShaderMaterial({
  P.z+=contact.z*(.18*bump-.056*lip);
  N=normalize(N+vec3(contact.z*d*(1.65*bump-18.*(l-.63)*lip),0.));
  gl_Position=projectionMatrix*modelViewMatrix*vec4(P,1.);}`,
- fragmentShader:`varying vec3 P,N;uniform sampler2D face;uniform sampler2D grain;uniform sampler2D mask;uniform vec3 contact;uniform float heal;uniform float wet;
+ fragmentShader:`varying vec3 P,N;uniform float faceWidth;uniform float tile;uniform sampler2D face;uniform sampler2D grain;uniform sampler2D mask;uniform vec3 contact;uniform float heal;uniform float wet;
  float bell(vec2 p){return exp(-dot(p,p));}
  void main(){
  vec2 p=P.xy;float x=abs(p.x),y=p.y;
@@ -95,6 +97,11 @@ const skin=mesh(geo,new T.ShaderMaterial({
  float pressure=exp(-dist*dist*2.9)*contact.z;
  vec2 uv=vec2(p.x/8.8+.5,p.y/8.8+.485);
  uv+=(p-contact.xy)*pressure*.007;
+ if(tile>0.){
+   vec2 cell=vec2(mod(tile-1.,2.),tile<3.?1.:0.);
+   if(tile<3.)uv.x=.5+(uv.x-.5)*faceWidth;
+   uv=.5*(cell+clamp(uv+vec2(0.,.015),.009,.991));
+ }
  color=texture2D(face,uv).rgb+.085*m.z+.055*b.z;
  color+=pressure*(diff-.72)*.24;
  color+=vec3(.06,-.105,-.074)*pressure;

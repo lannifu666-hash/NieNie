@@ -1,4 +1,4 @@
-let W,H,scale,zoom=1,cx=0,cy=0,mode=0,active=null,total=0,tweezed=0,pan,gesture,dirty=true,finish=0,hover
+let W,H,scale,zoom=1,cx=0,cy=0,mode=0,active=null,total=cleared.size,tweezed=record.stats[0],pan,gesture,dirty=true,finish=0,hover
 const fingers=new Map()
 camera.position.z=18
 function view(){
@@ -10,6 +10,7 @@ function view(){
 }
 function resize(){
  W=stage.clientWidth;H=stage.clientHeight
+ skin.material.uniforms.faceWidth.value=clamp(H/W,1,1.23)
  renderer.setPixelRatio(min(devicePixelRatio,2,1500/max(W,H)))
  renderer.setSize(W,H);view()
 }
@@ -20,6 +21,7 @@ function magnify(z,a={x:W/2,y:H/2},origin=world(a)){
  let b=world(a);cx+=origin.x-b.x;cy+=origin.y-b.y;view()
 }
 function count(){
+ updateZone()
  document.documentElement.style.setProperty('--done',total/points.length*100+'%')
  $('count').textContent=total+' / '+points.length
  $('bar').style.width=total/points.length*100+'%'
@@ -29,6 +31,6 @@ $('vol').oninput=volume
 $('mute').onclick=()=>{muted=!muted;$('wave').setAttribute('d',muted?'M16 9L22 15M22 9L16 15':'M16 8Q20 12 16 16M19 4Q26 12 19 20');volume()}
 $('pin').onclick=()=>select(0);$('vac').onclick=()=>select(1)
 $('home').onclick=home;$('plus').onclick=()=>magnify(zoom*1.28);$('minus').onclick=()=>magnify(zoom/1.28)
-$('again').onclick=$('reset').onclick=()=>location.reload()
+$('again').onclick=$('reset').onclick=resetZone
 $('split').oninput=()=>$('before').style.clipPath='inset(0 '+(100-$('split').value)+'% 0 0)'
 function loc(e){let r=canvas.getBoundingClientRect();return {x:e.clientX-r.left,y:e.clientY-r.top}}

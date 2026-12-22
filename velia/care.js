@@ -35,8 +35,8 @@ function drape(fall,pull){
  cloth.visible=true
  for(let i=0;i<clothPos.count;i++){
  const a=flat[i*3]*2,b=flat[i*3+1]+.5
- const x=a*(2.25-1.37*b*b)*(.92+.08*sin(PI*b))
- const y=-1.65+3.89*b+.36*a*a-.1*cos(a*8)*(1-b)
+ const x=isNose?a*(2.25-1.37*b*b)*(.92+.08*sin(PI*b)):(zone.rx+.34)*a*(.46+.54*sqrt(max(0,1-sq(2*b-1))))
+ const y=isNose?-1.65+3.89*b+.36*a*a-.1*cos(a*8)*(1-b):(2*b-1)*(zone.ry+.41)*(1-.24*a*a)+(zoneIndex===4?-.3+.27*a*a:0)
  const loose=max(0,pull*4.75-(y+1.8))
  const z=surface(x,y)+.049+.014*sin(21*x+3*y)+.008*cos(38*y)+fall*2
  clothPos.setXYZ(i,x,y+fall*.82+loose*.89,z+loose*.94+.09*sin(loose*4))
@@ -72,6 +72,7 @@ function textureSound(kind,speed){
 }
 function phaseTo(n){
  hush()
+ if(record.phase!==8){record.phase=n;saveZone()}
  phase=n;elapsed=0;previous=null;owner=null;covered=0
  const index=n<2?0:n<4?1:2
  document.querySelectorAll('footer button').forEach((b,i)=>{
@@ -80,7 +81,7 @@ function phaseTo(n){
  })
  document.querySelector('aside').firstChild.nodeValue=titles[index]
  progress(0)
- hint(['打圈涂满鼻尖、鼻翼和鼻梁','正在冲洗泡沫','滑动按摩，推开护理液','护理液吸收中','轻触鼻尖，贴上舒缓面膜','面膜贴合中','按住面膜向上揭开','皮肤正在恢复'][n])
+ hint([isNose?'打圈涂满鼻尖、鼻翼和鼻梁':'打圈涂满'+zone.name,'正在冲洗泡沫','滑动按摩，推开护理液','护理液吸收中','轻触'+zone.name+'，贴上舒缓面膜','面膜贴合中','按住面膜向上揭开','皮肤正在恢复'][n])
  if(n===0||n===2)points.forEach(p=>p.touched=false)
  if(n===1)note(2300,520,2.6,.37,true)
  if(n===2){spheres.material.color.setHex(0x9ce6ee);spheres.material.opacity=.48}
@@ -95,7 +96,12 @@ function beginCare(){
  if(i===2&&phase===4)phaseTo(5)
  else if(i===0&&phase===0||i===1&&phase===2)home()
  })
- $('zoom').hidden=true;phaseTo(0)
+ $('zoom').hidden=true
+ if(record.phase===8){$u.heal.value=1;finish=1;compare();return}
+ const resume=record.phase>=4?4:record.phase>=2?2:0
+ $u.heal.value=resume===4?.62:resume===2?.41:0
+ if(resume===4)$u.wet.value=1
+ phaseTo(resume)
  canvas.onpointerdown=e=>{
  if(owner!=null)return
  initAudio();$('settings').hidden=true
@@ -134,7 +140,7 @@ function applyProduct(b){
  if(ratio>=1)phaseTo(phase+1)
  else if(ratio>.69){
  const missing=points.find(p=>!p.touched)
- hint('再涂一下'+(missing.y>.39?'鼻梁':missing.x<-.62?'左鼻翼':missing.x>.62?'右鼻翼':'鼻尖'))
+ hint('再涂一下'+(!isNose?(missing.y>.5?'上方':missing.y<-.5?'下方':missing.x<0?'左侧':'右侧'):missing.y>.39?'鼻梁':missing.x<-.62?'左鼻翼':missing.x>.62?'右鼻翼':'鼻尖'))
  }
 }
 function productLayer(){

@@ -40,7 +40,7 @@ points.forEach((p,i)=>{
  p.height=.35+.43*(.5+.5*cos(p.phase))
  p.tip=p.root.clone();p.bend=p.root.clone()
  caps.setColorAt(i,col.set([0x21120d,0x35180f,0x50271a,0x160c0a,0x452114][i%5]))
- cap(p,p.root,p.r)
+ cap(p,p.root,p.done?0:p.r)
 })
 strands.count=0
 // Surface-of-revolution profiles in the handpiece's local coordinates.
@@ -160,7 +160,7 @@ plate.position.set(0,.219,.12);plate.rotation.x=.51
 shaft(bladeTool,metal,[-.328,0,0],[.328,0,0],.029)
 shaft(bladeTool,white,[0,.38,.21],[0,2.5,1.89],.268,.34)
 shaft(bladeTool,mint,[0,.68,.44],[0,2.2,1.65],.29,.345)
-let extra=0,loops=0,scraped=0,stroke=0
+let extra=0,loops=record.stats[1],scraped=record.stats[2],stroke=0
 $('loop').onclick=()=>select(2);$('blade').onclick=()=>select(3)
 function hint(msg){$('hint').textContent=msg||(extra===2?'对准黑头按住，等它挤出':extra===3?'按住上下滑动，沿铲边清理':mode?(navigator.maxTouchPoints?'手指放在黑头下方 · 向上对准吸口':'按住慢移 · 顽固黑头需停留吸出'):'对准一颗黑头，按住向上拉')}
 function select(m){
@@ -307,7 +307,8 @@ function strand(p,a,b,c,r){
 }
 function collect(p){
  p.opened=performance.now()
- buzz(extra===2?85:mode?62:75);p.done=true;stamp(p,true);total++;count()
+ buzz(extra===2?85:mode?62:75);p.done=true;stamp(p,true);total++;record.ids.push(p.i);count()
+ clearTimeout(saveTimer);saveTimer=setTimeout(saveZone,180)
  if(mode){
  if(extra===3)scraped++
  streak++;hint((extra?'连续铲出　':'连续吸出　')+streak+' 颗')
@@ -319,6 +320,10 @@ function collect(p){
  note(f*.48,f*1.85,.073,.146);note(1550,400,.079,.21,true);note(f,94,.092,.07,false,.024)
  }
  }else{if(extra)loops++;else tweezed++;pop(p)}
+}
+// Increase time under suction only. Relaxation, travel and other tools keep their old timing.
+function suctionThreshold(p){
+ return .24+p.delay*.82+sq((p.len-.2)/.35)*.52+zone.holdExtra
 }
 function suction(dt){
  if(queued.length){for(let b of queued)sweep(b);queued=[]}
@@ -334,7 +339,7 @@ function suction(dt){
  for(let i=flight.length-1;i>=0;i--){
  const f=flight[i],p=f.p
  if(f.edge){f.t+=dt;scrape(f,i);continue}
- const resistance=.24+p.delay*.82+sq((p.len-.2)/.35)*.52
+ const resistance=suctionThreshold(p)
  const distance=hypot(head.x-p.x,head.y-p.y)
  if(p.done)f.t+=dt
  else if(pressed&&distance<.566){
@@ -397,6 +402,15 @@ function pinStep(dt){
  }
 }
 function compare(){
+ record.phase=8;saveZone();updateZone()
+ document.querySelector('#report h1').textContent=zone.name+'护理完成'
+ let next=(zoneIndex+1)%zones.length
+ for(let k=1;k<zones.length;k++){
+   const i=(zoneIndex+k)%zones.length
+   if(loadZone(zones[i]).phase!==8){next=i;break}
+ }
+ $('next').textContent='前往'+zones[next].name
+ $('next').onclick=()=>navigateZone(next)
  home();tool.visible=shadow.visible=false;$u.contact.value.z=0
  function shot(){renderer.render(scene,camera);return canvas.toDataURL('image/jpeg',.95)}
  $('after').src=shot()
@@ -452,4 +466,6 @@ if(navigator.maxTouchPoints){
  unlock.onclick=()=>{initAudio();buzz(85);note(395,565,.18,.095);unlock.remove()}
  window.addEventListener('pointerup',e=>{initAudio();if(e.target===unlock)buzz(85);unlock.remove()},{once:true})
 }
-window.onresize=resize;resize();select(1);place(head.x,head.y);count();requestAnimationFrame(frame)
+window.addEventListener('pagehide',saveZone)
+document.querySelector('aside').firstChild.nodeValue=zone.name+'清理'
+window.onresize=resize;resize();select(1);place(head.x,head.y);count();window.addEventListener("load",()=>requestAnimationFrame(frame),{once:true})
