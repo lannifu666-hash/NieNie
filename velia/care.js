@@ -1,20 +1,28 @@
-// Haptics stay optional on browsers without a vibration motor.
-let vibration=localStorage.getItem('velia-haptic')!=='off',lastBuzz=-200
-function buzz(ms){
+let vibration=localStorage.getItem('velia-haptic')!=='off',lastBuzz=-500
+const supportsBuzz=typeof navigator.vibrate==='function'
+function buzz(ms,force=false){
  const t=performance.now()
- if(!vibration||!navigator.vibrate||t-lastBuzz<105)return
+ if(!vibration||!supportsBuzz||document.hidden||(!force&&t-lastBuzz<168))return
  lastBuzz=t
- try{navigator.vibrate(ms)}catch{}
+ let accepted=false
+ try{accepted=navigator.vibrate(ms)}catch{}
+ if(!accepted||force)$('buzzStatus').textContent=accepted?'已请求震动，以手机实际震感为准':'当前浏览器拒绝了震动请求'
+ return accepted
 }
 function vibrationLabel(){
- $('vibe').textContent=navigator.vibrate?'震动　'+(vibration?'开启':'关闭'):'此浏览器不支持震动'
- $('vibe').disabled=!navigator.vibrate
+ $('vibe').textContent=supportsBuzz?'震动　'+(vibration?'开启':'关闭'):'当前浏览器不支持网页震动'
+ $('vibe').disabled=!supportsBuzz
+ $('testBuzz').hidden=!supportsBuzz
+ $('testBuzz').textContent=vibration?'试震两下':'开启并试震'
 }
-$('vibe').onclick=()=>{
- vibration=!vibration
- localStorage.setItem('velia-haptic',vibration?'on':'off')
- vibrationLabel();if(vibration)buzz(36);else navigator.vibrate(0)
+function setBuzz(on){
+ vibration=on
+ try{localStorage.setItem('velia-haptic',on?'on':'off')}catch{}
+ vibrationLabel()
+ if(!on){navigator.vibrate(0);$('buzzStatus').textContent=''}
 }
+$('vibe').onclick=()=>{setBuzz(!vibration);if(vibration)buzz(90,true)}
+$('testBuzz').onclick=()=>{setBuzz(true);buzz([150,110,150],true);lastBuzz+=320}
 vibrationLabel()
 let phase=0,elapsed=0,previous,owner,covered=0,peel=0,targetPeel=0,lastFX=0
 const titles=['洁面泡沫','护理液','舒缓面膜']
@@ -76,8 +84,8 @@ function phaseTo(n){
  if(n===0||n===2)points.forEach(p=>p.touched=false)
  if(n===1)note(2300,520,2.6,.37,true)
  if(n===2){spheres.material.color.setHex(0x9ce6ee);spheres.material.opacity=.48}
- if(n===5){note(390,120,.56,.28,true);buzz(28)}
- if(n===7){note(750,130,.32,.3,true);buzz([20,60,25])}
+ if(n===5){note(390,120,.56,.28,true);buzz(55)}
+ if(n===7){note(750,130,.32,.3,true);buzz([55,65,75])}
 }
 function beginCare(){
  stop();settle=1;border.hidden=true;home();tool.visible=shadow.visible=false;strands.count=0
@@ -103,7 +111,7 @@ function beginCare(){
  const p=world(loc(e))
  if(phase===6&&previous){
  targetPeel=clamp(targetPeel+(p.y-previous.y)/2.16);previous=p
- if(performance.now()-lastFX>85){lastFX=performance.now();buzz(10)}
+ if(performance.now()-lastFX>85){lastFX=performance.now();buzz(38)}
  }else applyProduct(p)
  }
  canvas.onpointercancel=canvas.onpointerup=e=>{if(owner===e.pointerId){if(phase!==6)hush();previous=null;owner=null}}
@@ -120,7 +128,7 @@ function applyProduct(b){
  p.touched=true;p.start=elapsed;covered++;hit=true
  }
  if(hit||hypot(dx,dy)>.003)textureSound(phase,clamp(hypot(dx,dy)*3))
- if(hit&&performance.now()-lastFX>155){lastFX=performance.now();buzz(8)}
+ if(hit&&performance.now()-lastFX>155){lastFX=performance.now();buzz(28)}
  const ratio=covered/(points.length*.935)
  progress(ratio)
  if(ratio>=1)phaseTo(phase+1)

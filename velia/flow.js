@@ -307,7 +307,7 @@ function strand(p,a,b,c,r){
 }
 function collect(p){
  p.opened=performance.now()
- buzz(extra===2?32:mode?12:25);p.done=true;stamp(p,true);total++;count()
+ buzz(extra===2?85:mode?62:75);p.done=true;stamp(p,true);total++;count()
  if(mode){
  if(extra===3)scraped++
  streak++;hint((extra?'连续铲出　':'连续吸出　')+streak+' 颗')
@@ -327,6 +327,7 @@ function suction(dt){
  const load=flight.filter(f=>!f.p.done).length
 
 
+ if(load&&performance.now()-lastBuzz>340)buzz(42)
  if(load)hint('吸附中 '+load+' 颗　·　已吸出 '+streak+' 颗')
  }
  if(!pressed)oldSpot=null
@@ -445,10 +446,10 @@ function frame(t){
  renderer.render(scene,camera);drawLens();dirty=false;requestAnimationFrame(frame)
 }
 if(navigator.maxTouchPoints){
- const unlock=document.createElement('button');unlock.textContent='轻触开启 ASMR'
+ const unlock=document.createElement('button');unlock.textContent=navigator.vibrate&&localStorage.getItem('velia-haptic')!=='off'?'轻触开启声音与震动':'轻触开启 ASMR'
  unlock.style.cssText='position:absolute;bottom:12%;left:50%;transform:translateX(-50%);background:#244d42;color:white;padding:14px 24px;white-space:nowrap;z-index:4'
  stage.append(unlock)
- unlock.onclick=()=>{initAudio();note(395,565,.18,.095);unlock.remove()}
- window.addEventListener('pointerup',()=>{initAudio();unlock.remove()},{once:true})
+ unlock.onclick=()=>{initAudio();buzz(85);note(395,565,.18,.095);unlock.remove()}
+ window.addEventListener('pointerup',e=>{initAudio();if(e.target===unlock)buzz(85);unlock.remove()},{once:true})
 }
 window.onresize=resize;resize();select(1);place(head.x,head.y);count();requestAnimationFrame(frame)
