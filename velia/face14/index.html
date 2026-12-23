@@ -1,0 +1,57 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover"><title>VELIA · 全脸护理 v14</title>
+<style>
+*{box-sizing:border-box;user-select:none;touch-action:none}body{margin:0;background:#f9f6ef;color:#303f39;font:14px "Microsoft Yahei",sans-serif;overflow:hidden}canvas{display:block;cursor:crosshair}button{color:inherit;background:none;border:none;cursor:pointer;font:inherit;border-radius:30px;padding:10px 14px}button:hover{background:#e4e8df}header,footer,.row,button{display:flex;align-items:center;justify-content:center;gap:10px}header{height:64px;padding:0 4%;justify-content:space-between}b{font:24px Georgia;letter-spacing:5px}small{letter-spacing:2px;font-size:11px}svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}main{position:relative;height:calc(100dvh - 64px - 96px - env(safe-area-inset-bottom));overflow:hidden;background:#cb907b}aside,#zoom,#hint,#settings{position:absolute;background:#fffdf4eb;box-shadow:0 5px 30px #68250e16;border-radius:20px}aside{top:16px;left:16px;padding:13px 18px;pointer-events:none}strong{font:22px Georgia;margin-left:12px}i{display:block;height:4px;background:#dddfd5;border-radius:4px;margin-top:8px;overflow:hidden}em{display:block;height:100%;background:#51866f;transition:width .4s}#zoom{right:14px;top:16px;padding:4px}#zoom button{padding:10px;font-size:18px;width:40px;height:40px}#hint{left:50%;transform:translateX(-50%);bottom:16px;background:#28352fd9;color:white;padding:10px 17px;white-space:nowrap;font-size:13px;pointer-events:none}footer{height:96px}footer button{min-width:135px;font-size:15px;background:#eeeae1;padding:8px 20px}footer svg{width:44px;height:44px}button.on,#again{background:#244d42;color:#fff}#settings{right:12px;top:58px;padding:18px;z-index:2}input{accent-color:#386957;vertical-align:middle;touch-action:auto}#report{position:absolute;inset:0;background:#fcfaf5;padding:3vh 5%;text-align:center;overflow:auto;touch-action:pan-y}h1{font-weight:400;font-size:26px}figure{margin:0 auto;position:relative;width:min(100%,65vh);height:48vh;overflow:hidden;border-radius:24px}img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}figure span{position:absolute;bottom:12px;background:#fff9eddf;border-radius:22px;padding:6px 12px}#split{width:min(94%,55vh);margin:20px auto}#again{margin:auto;padding:14px 30px}[hidden]{display:none!important}@media(max-width:520px){header small{display:none}header button{padding:9px}aside{padding:10px 13px}strong{font-size:18px}footer button{min-width:0;padding:6px 14px}}
+
+body{background:#eee6db}main,header,footer{max-width:calc(100dvh - 160px);margin:auto;background:#fffaf2}header{padding:0 16px}footer{gap:5px;padding:0 7px}footer button{min-width:0;flex:1;gap:1px;flex-direction:column;border-radius:20px;padding:6px 0;font-size:13px}footer svg{width:38px;height:38px}aside{font-size:12px;top:9px;left:9px}#zoom{top:9px;right:9px}#zoom button{height:33px;width:33px}#settings{right:max(12px,calc(50% - 50dvh + 90px))} @media(max-height:550px){main,header,footer{max-width:100%}main{height:calc(100dvh - 118px)}header{height:46px}footer{height:72px}footer button{flex-direction:row}}
+body{display:flex;flex-direction:column;align-items:center;justify-content:center;height:100dvh;background:radial-gradient(ellipse,#f7eee2,#e1cdba)}main,header,footer{width:100%;margin:0}main{max-height:123vw}header{border-radius:22px 22px 0 0}footer{border-radius:0 0 22px 22px}
+footer button{background:white;color:#27464a;border:1px solid #d6e2dc;border-radius:16px;font-weight:600;padding:3px 0}footer button.on{background:#d8f1e8;color:#155646;border:2px solid #397968}footer svg{width:47px;height:47px;filter:drop-shadow(1px 2px 1px #24464526)}@media(max-height:550px){footer svg{width:30px;height:30px}}
+
+#detail{position:absolute;pointer-events:none;border:2px solid #fffdf4;border-radius:15px;box-shadow:0 3px 14px #39201044;display:flex;align-items:flex-start;gap:3px;padding:4px;color:white}
+#detail[hidden]{display:none}
+#detail span,#detail small,#detail button{background:#294e49d9;color:white;font-size:11px;letter-spacing:0;padding:4px 6px;border-radius:9px;white-space:nowrap}
+#detail button{pointer-events:auto;font-size:16px;width:23px;height:23px;padding:0;border-radius:50%;line-height:1}
+#detail span{margin-right:auto}
+#detail small{position:absolute;bottom:5px;left:5px}
+#detail.folded{border:none;box-shadow:none;align-items:center}
+#detail.folded small,#detail.folded #expand{display:none}
+footer{background:#fffcf1;padding:3px 12px 11px;gap:4px;position:relative}
+footer button,footer button.on{color:#4a5449;border:0;background:none;padding:0;font-weight:500;font-size:12px;gap:2px}
+footer button svg{width:54px;height:54px;padding:2px;border-radius:50%;border:2px solid transparent}
+footer button.on svg{background:radial-gradient(circle at 35% 27%,#ccfff0,#60d4b6);border-color:white;box-shadow:0 0 0 1px #69b69f,inset 0 1px 4px #31867455}
+footer button.on{color:#17604d;font-weight:bold}
+footer:after{content:'';position:absolute;bottom:5px;width:59%;height:5px;border-radius:5px;background:linear-gradient(to right,#33bc9b var(--done,0%),#e2e6d9 var(--done,0%))}
+@media(max-height:550px){footer button svg{width:34px;height:34px}}
+@media(max-width:350px){#detail span{font-size:9px;padding:4px 2px}}
+body{--face-size:min(100vw,calc(100dvh - 205px))}
+main{width:var(--face-size);height:var(--face-size);max-height:none;flex:none;border-radius:0}
+header,footer,#zones{width:var(--face-size);max-width:none;flex:none}
+#zones{height:39px;display:flex;justify-content:space-around;align-items:center;background:#fffaf2}
+#zones button{font-size:12px;padding:6px 9px;border:1px solid #d8ded3}
+#zones button.on{background:#285d50;color:white}
+#zones button.done:after{content:' ✓';color:#448c70}
+@media(max-height:550px){body{--face-size:min(100vw,calc(100dvh - 145px))}#zones{height:28px}#zones button{padding:3px 6px}}
+#zones[hidden]{display:none}
+body.overview #zoom{display:none}
+#zones{height:54px;gap:3px;padding:2px 4px}
+#zones button{flex:1;min-width:0;padding:3px 2px;display:flex;flex-direction:column;gap:0;border-radius:10px;line-height:1.25}
+#zones button small{font-size:11px;letter-spacing:0;opacity:.8}
+body{--face-size:min(100vw,calc(100dvh - 220px))}
+@media(max-height:550px){body{--face-size:min(100vw,calc(100dvh - 160px))}#zones{height:38px}}
+#marks{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1;overflow:hidden}
+#marks ellipse{fill:#83f4c51c;stroke:#b2ffdd;stroke-width:1.8;filter:drop-shadow(0 0 2px #19483d)}
+aside,#zoom,#hint,#detail,#zoneCare{z-index:2}
+#zoneCare{position:absolute;left:10px;top:65px;background:#fdf9efed;color:#245448;border:1px solid #91b6a5;padding:8px 13px;font-weight:600;font-size:13px;box-shadow:0 3px 12px #3c241f28}
+#hint{max-width:94%;white-space:normal;text-align:center;line-height:1.4}
+body.selecting #hint{background:#1d5145f2}
+#zones button{color:#34473e;background:#fffaf2;border-color:#b7c8bd;font-weight:600}
+#zones button.on{background:#285d50;color:white}
+footer button{font-size:13px;color:#334b41}
+@media(max-height:550px){#zoneCare{top:46px;padding:5px 9px}}
+</style>
+<header><div class="row"><b>VELIA</b><small>微光护理室</small></div><div class="row"><button id="mute" aria-label="静音"><svg viewBox="0 0 24 24"><path d="M3 9H7L12 4V20L7 15H3Z"/><path id="wave" d="M16 8Q20 12 16 16M19 4Q26 12 19 20"/></svg></button><button id="gear" aria-label="设置"><svg viewBox="0 0 24 24"><path d="M3 7H8M14 7H21M3 17H13M19 17H21"/><circle cx="11" cy="7" r="3"/><circle cx="16" cy="17" r="3"/></svg></button></div></header>
+<nav id="zones" aria-label="面部区域"></nav><main><aside>黑头清理<strong id="count"></strong><i><em id="bar"></em></i></aside><button id="zoneCare" hidden>区域护理</button><div id="zoom"><button id="plus">＋</button><button id="home" aria-label="复位"><svg viewBox="0 0 24 24"><path d="M4 9V4H9M15 4H20V9M4 15V20H9M15 20H20V15"/></svg></button><button id="minus">−</button></div><div id="hint"></div></main>
+<footer><button id="pin" class="on"><svg viewBox="0 0 48 48"><path d="M5 41L12 30L34 6Q41 2 43 11L24 35L9 43L21 31L37 10L16 32Z"/><path d="M25 20L28 23M28 17L31 20M31 14L34 17"/></svg>精细镊</button><button style="order:-1" id="vac"><svg viewBox="0 0 48 48"><g transform="rotate(40 24 24)"><rect x="16" y="3" width="16" height="26" rx="6"/><path d="M19 29L14 42Q24 46 34 42L29 29M16 23H32M24 10V15M15 39H33"/></g></svg>吸附仪</button><button id="loop"><svg viewBox="0 0 48 48"><ellipse cx="12" cy="36" rx="6" ry="9" transform="rotate(42 12 36)"/><path d="M17 30L23 22L39 5L44 10L27 26Z"/></svg>粉刺圈</button></footer>
+<div id="settings" hidden><button aria-label="关闭设置" style="float:right;padding:0 4px;font-size:18px" onclick="this.parentElement.hidden=true">×</button>音量 <input type="range" id="vol" value="65"><p>双指缩放平移 · 电脑右键拖动</p><div class="row"><button id="vibe"></button><button id="testBuzz" class="on">试震两下</button></div><p id="buzzStatus" style="max-width:235px;font-size:12px" role="status"></p><button id="reset">重新护理</button></div>
+<section hidden id="report"><small>VELIA　 /　 01</small><h1>全脸护理完成</h1><p id="stats"></p><figure><img id="after"><img id="before"><span style="left:12px">护理前</span><span style="right:12px">护理后</span></figure><input type="range" id="split" aria-label="前后对比"><button id="again">再护理一次</button></section>
+<script src="three.min.js"></script><script src="portrait.js"></script><script src="skin.js"></script><script src="tools.js"></script><script src="game.js"></script><script src="icons.js"></script><script src="flow.js"></script><script src="care.js"></script><script src="zones.js"></script><script src="loop.js"></script><script src="assist.js"></script></html>
+
