@@ -2,9 +2,9 @@
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#f3f7f3">
-  <title>冰箱塞不下了 · V1.4.1</title>
+  <title>冰箱塞不下了 · V1.4.1 · 响应式版</title>
   <style>
 :root{color-scheme:light;font-family:"Trebuchet MS","Microsoft YaHei","Noto Sans SC",sans-serif;color:#392f50;background:#f8f2fb;--violet:#8453d0;--violet-dark:#4d2c92;--lavender:#c8a8fa;--cream:#fff7e8;--ink:#392f50;--muted:#9186a0;--mint:#8fd19e;--gold:#ffc95c}
 *{box-sizing:border-box}html,body{margin:0;min-height:100%;overscroll-behavior:none}body{min-height:100vh;background:radial-gradient(ellipse at 9% 8%,#e2f9f7 0,transparent 35%),radial-gradient(ellipse at 88% 10%,#ffe8b5 0,transparent 34%),radial-gradient(ellipse at 55% 90%,#e5d6ff 0,transparent 42%),#faf6f5}button{font:inherit;-webkit-tap-highlight-color:transparent}
@@ -192,13 +192,115 @@ body:has(#chapterModal:not(.hidden)){overflow:hidden}
  .grouped-food .food-copy{flex:1}
 }
 
+/* Responsive game shell. Layout follows viewport size, not device brands. */
+:root{--viewport-height:100vh;--safe-top:env(safe-area-inset-top,0px);--safe-bottom:env(safe-area-inset-bottom,0px);--safe-left:env(safe-area-inset-left,0px);--safe-right:env(safe-area-inset-right,0px)}
+@supports(height:100dvh){:root{--viewport-height:100dvh}}
+.mobile-actions,.mobile-chapter,.tray-toggle{display:none}
+button,.food-item{touch-action:manipulation}
+canvas,.drag-ghost{touch-action:none}
+html,body{max-width:100%;overflow-x:clip}
+.tray-heading-actions{display:flex;align-items:center;gap:7px}
+@media(any-pointer:coarse){
+ .grouped-food{touch-action:pan-x pan-y}
+ .food-drag-handle{display:grid;place-items:center;flex:none;width:28px;height:44px;margin-left:auto;padding:0;border:0;border-radius:8px;background:#efe4fa;color:#7951a6;font-size:17px;touch-action:none}
+}
+@media(min-width:700px) and (max-width:1000px) and (min-height:561px){
+ .app-shell{width:100%;max-width:1000px;padding:14px max(14px,var(--safe-right)) 12px max(14px,var(--safe-left))}
+ .topbar{height:44px}.intro-row{margin:10px 0 12px}.intro-row h1{font-size:clamp(21px,3vw,28px)}
+ .game-layout{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(235px,.8fr);gap:12px;align-items:start}
+ .fridge-card{min-height:0;padding:10px 10px 17px}
+ .fridge-inner{height:clamp(320px,calc(var(--viewport-height) - 210px),540px);grid-template-columns:minmax(0,1fr) 52px;grid-template-rows:25% 75%;margin:0 10px 0 7px}
+ .freezer-zone,.chill-zone{min-height:0;padding:21px 5px 5px}
+ .door-pockets{min-height:0;padding:16px 3px 4px;gap:4px}.pocket-shelf{min-height:0}
+ .side-panel{display:flex;flex-direction:column;min-width:0;padding:12px}
+ .side-panel .panel-title,.side-panel .mission-copy,.side-panel .food-list,.side-panel .legend,.side-panel .action-row,.side-panel .tip-box,.side-panel .score-rules{order:initial}
+ .side-panel .food-list{display:grid;grid-template-columns:1fr;overflow-y:auto;max-height:clamp(180px,calc(var(--viewport-height) - 365px),460px);padding:3px;gap:7px;overscroll-behavior:contain}
+ .grouped-food{height:68px}.grouped-food img{width:44px;height:44px}
+ .side-panel .action-row{margin:5px 0}.side-panel .tip-box{margin-top:8px}
+}
+
+
+@media(max-width:699px),(min-width:480px) and (max-width:1000px) and (max-height:560px) and (orientation:landscape){
+ :root{--action-height:52px}
+ html,body{height:100%;overflow:hidden;overscroll-behavior:none}
+ .app-shell{width:100%;max-width:none;height:var(--viewport-height);min-height:0;margin:0;display:grid;grid-template-rows:auto minmax(0,1fr);gap:5px;padding:calc(4px + var(--safe-top)) max(7px,var(--safe-right)) calc(var(--action-height) + var(--safe-bottom) + 5px) max(7px,var(--safe-left))}
+ .topbar{height:clamp(38px,7vh,48px);min-height:0;gap:4px}
+ .brand{gap:6px;min-width:0}.brand-mark{width:32px;height:32px;border-radius:10px;font-size:18px;flex:none}
+ .brand strong{font-size:clamp(13px,4vw,17px);white-space:nowrap}.brand small{font-size:10px;letter-spacing:0;margin-top:1px}
+ .top-actions{gap:4px;align-items:center}.icon-button,.mobile-chapter{width:38px;height:38px;border-radius:10px;font-size:17px}
+ .mobile-chapter{display:block;border:1px solid #d9c4ed;background:linear-gradient(#fff,#eee1fc);color:#664398;font-size:12px;font-weight:800}
+ .intro-row,.footer-note{display:none}
+ .game-layout{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;gap:5px;min-height:0;align-items:stretch}
+ .fridge-card{display:flex;flex-direction:column;min-height:0;height:100%;padding:5px 7px 12px;border-radius:16px;border-width:2px}
+ .fridge-card:before{width:9px}.fridge-card:after{right:4px;top:34px;bottom:40px;width:4px}
+ .fridge-top{height:19px;min-height:19px;flex:none;margin:0 12px 3px 5px}
+ .fridge-brand{font-size:10px}.temp{font-size:10px;padding:2px 5px}
+ .fridge-inner{flex:1 1 0;min-height:0;height:auto;width:auto;margin:0 10px 0 5px;border-width:3px;border-radius:10px;grid-template-columns:minmax(0,1fr) clamp(30px,9vw,58px);grid-template-rows:minmax(0,25fr) minmax(0,75fr)}
+ .freezer-zone,.chill-zone{min-height:0;min-width:0;padding:16px 4px 3px}
+ .freezer-zone{border-bottom-width:4px}
+ .zone-label{top:2px;left:4px;font-size:9px;line-height:1;gap:2px}.zone-label small{font-size:7px}
+ .door-pockets{min-height:0;padding:12px 2px 3px;gap:3px;border-left-width:3px;overflow:hidden}
+ .pocket-label{font-size:5px;top:3px;right:2px}.pocket-shelf{min-height:0;height:29%;padding:0;gap:0;overflow:hidden}
+ .mini-bottle,.mini-jar{transform:scale(.62);margin-inline:-4px;flex:none}
+ .fridge-bottom{height:24px;min-height:24px;flex:none;margin:3px 11px 0 5px}
+ .drawer{height:20px;font-size:8px;padding:0 7px;box-shadow:0 2px 0 #563786}.door-handle{height:17px}
+ .fridge-feet{bottom:3px;height:5px}
+ .side-panel{display:flex;flex-direction:column;min-width:0;min-height:0;padding:5px 7px;border-radius:13px;gap:4px;overflow:hidden}
+ .side-panel .panel-title{order:0;flex:none;min-height:28px;align-items:center}
+ .panel-title .eyebrow{display:none}.panel-title h2{font-size:15px;line-height:1.15;margin:0}
+ .list-icon{height:25px;min-width:40px;font-size:10px;border-radius:8px}
+ .tray-toggle{display:block;min-height:32px;padding:3px 8px;border:1px solid #d8c5e8;border-radius:8px;background:#f5ecff;color:#694795;font-size:11px;font-weight:800}
+ .side-panel .mission-copy,.side-panel .legend,.side-panel .action-row,.side-panel .tip-box,.side-panel .score-rules{display:none}
+ .side-panel .food-list,.side-panel .food-list.dense{order:2;display:grid;grid-auto-flow:column;grid-auto-columns:clamp(126px,38vw,174px);grid-template-columns:none;grid-template-rows:1fr;gap:6px;max-height:none;overflow-x:auto;overflow-y:hidden;padding:3px 2px 4px;overscroll-behavior-x:contain;scrollbar-width:thin;min-height:0}
+ .grouped-food{height:62px;min-width:0;padding:3px 4px;gap:4px;border-radius:10px;touch-action:pan-x pan-y}
+ .grouped-food img{width:32px;height:38px;flex:none}
+ .grouped-food .food-copy b{font-size:12px;line-height:1.12}.grouped-food .food-copy small{font-size:9px}
+ .grouped-food .group-count{font-size:9px;padding:1px 3px;line-height:1.15}
+ .food-drag-handle{display:grid;place-items:center;width:22px;height:42px;font-size:15px;flex:none}
+ .side-panel.tray-expanded{max-height:min(34vh,250px);max-height:min(34dvh,250px)}
+ .side-panel.tray-expanded .mission-copy{display:block;order:1;margin:0;font-size:10px;line-height:1.3;flex:none;overflow:hidden;max-height:2.6em}
+ .side-panel.tray-expanded .food-list,.side-panel.tray-expanded .food-list.dense{grid-auto-flow:row;grid-auto-columns:auto;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y}
+ .side-panel.tray-expanded .grouped-food{touch-action:pan-y}
+ .mobile-actions{position:fixed;z-index:20;bottom:0;left:0;right:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;height:calc(var(--action-height) + var(--safe-bottom));padding:4px max(7px,var(--safe-right)) calc(4px + var(--safe-bottom)) max(7px,var(--safe-left));background:linear-gradient(#fffaff,#eee1fb);border-top:1px solid #dac6e9;box-shadow:0 -3px 12px #5c367b20}
+ .mobile-actions button{min-width:0;min-height:40px;border:1px solid #d7bfe9;border-radius:10px;background:linear-gradient(#fff,#eee1fb);color:#64448c;font-size:13px;font-weight:800;display:flex;align-items:center;justify-content:center;gap:5px}
+ .mobile-actions button span{font-size:18px}.mobile-actions button:disabled{opacity:.45}
+ .toast{bottom:calc(var(--action-height) + var(--safe-bottom) + 8px);max-width:92vw;white-space:normal}
+ .modal{padding:calc(8px + var(--safe-top)) max(8px,var(--safe-right)) calc(8px + var(--safe-bottom)) max(8px,var(--safe-left))}
+ .modal-card{max-height:100%;overflow-y:auto;overscroll-behavior:contain}
+ .chapter-card{width:min(94vw,720px);max-height:100%}
+}
+@media(min-width:480px) and (max-width:1000px) and (max-height:560px) and (orientation:landscape){
+ .game-layout{grid-template-columns:minmax(0,1.3fr) minmax(0,.9fr);grid-template-rows:minmax(0,1fr)}
+ .side-panel,.side-panel.tray-expanded{height:100%;max-height:none}
+ .side-panel .food-list,.side-panel .food-list.dense,.side-panel.tray-expanded .food-list,.side-panel.tray-expanded .food-list.dense{flex:1;grid-auto-flow:row;grid-auto-columns:auto;grid-template-columns:1fr;grid-template-rows:none;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;touch-action:pan-y}
+ .grouped-food{height:54px;touch-action:pan-y}.grouped-food img{width:30px;height:34px}
+ .fridge-top{height:16px;min-height:16px}.fridge-bottom{height:18px;min-height:18px}.drawer{height:16px}
+ .tray-toggle{min-height:28px}
+}
+@media(max-height:420px) and (orientation:landscape) and (max-width:1000px){
+ :root{--action-height:44px}
+ .app-shell{gap:3px;padding-top:calc(2px + var(--safe-top))}
+ .topbar{height:34px}.brand-mark{width:27px;height:27px}.icon-button,.mobile-chapter{height:32px;width:34px}
+ .mobile-actions button{min-height:34px}.fridge-top{display:none}.fridge-bottom{height:14px;min-height:14px}.drawer{height:13px;font-size:7px}
+ .freezer-zone,.chill-zone{padding-top:13px}.zone-label{font-size:8px}
+}
+
+
+@media(max-width:699px),(min-width:480px) and (max-width:1000px) and (max-height:560px) and (orientation:landscape){
+ .mobile-chapter{padding:0;white-space:nowrap;font-size:12px}
+}
+@media(min-width:700px) and (max-width:1000px) and (min-height:561px){
+ .intro-actions{flex-direction:row;align-items:center}
+ .chapter-button{min-height:40px;padding:6px 10px;font-size:13px}
+}
+
 </style>
 </head>
 <body>
   <main class="app-shell">
     <header class="topbar">
       <div class="brand"><span class="brand-mark">❄</span><div><strong>冰箱塞不下了</strong><small id="levelCaption">冰箱收纳 · 第 1 关</small></div></div>
-      <div class="top-actions"><button id="soundBtn" class="icon-button" aria-label="声音开关">♫</button><button id="restartBtn" class="icon-button" aria-label="重新开始">↻</button></div>
+      <div class="top-actions"><button id="mobileChapterBtn" class="mobile-chapter" aria-label="选择章节关卡">关卡</button><button id="soundBtn" class="icon-button" aria-label="声音开关">♫</button><button id="restartBtn" class="icon-button" aria-label="重新开始">↻</button></div>
     </header>
     <section class="intro-row"><div><div class="eyebrow">周末采购 · 收纳挑战</div><h1>把新鲜食材放进冰箱</h1><p>旋转食材，找到刚刚好的位置。</p></div><div class="intro-actions"><button id="chapterBtn" class="chapter-button">章节 · 第 1 关</button><div class="move-pill"><span id="moveCount">0</span><small>次摆放</small></div></div></section>
     <section class="game-layout">
@@ -212,10 +314,15 @@ body:has(#chapterModal:not(.hidden)){overflow:hidden}
         <div class="fridge-bottom"><div class="drawer"><span>果蔬保鲜抽屉</span><i></i><i></i><i></i></div><div class="door-handle"></div></div>
         <div class="fridge-feet"><i></i><i></i></div>
       </div>
-      <aside class="side-panel"><div class="panel-title"><div><span class="eyebrow">收纳任务</span><h2>收纳清单</h2></div><span id="foodProgress" class="list-icon">0/8</span></div><p class="mission-copy">把下面 8 件食材放进对应区域，避开货架和其他食材。</p><div id="foodList" class="food-list"></div><div class="legend"><span class="legend-dot"></span>绿色格位表示可放置 <button id="hintBtn" class="hint-button">使用提示</button></div><div class="action-row"><button id="undoBtn" class="secondary-button" disabled><span>↶</span> 撤销上一步</button><button id="rotateBtn" class="secondary-button"><span>⟳</span> 旋转 90°</button></div><div class="tip-box"><span>✧</span><div><b>小提示</b><p>冰箱里的食材也可以移动。点选后旋转，或按 R 键旋转。</p></div></div><p id="scoreRules" class="score-rules"></p></aside>
+      <aside class="side-panel"><div class="panel-title"><div><span class="eyebrow">收纳任务</span><h2>收纳清单</h2></div><div class="tray-heading-actions"><span id="foodProgress" class="list-icon">0/8</span><button id="trayToggle" class="tray-toggle" aria-expanded="false" aria-controls="foodList">展开清单</button></div></div><p class="mission-copy">把下面 8 件食材放进对应区域，避开货架和其他食材。</p><div id="foodList" class="food-list"></div><div class="legend"><span class="legend-dot"></span>绿色格位表示可放置 <button id="hintBtn" class="hint-button">使用提示</button></div><div class="action-row"><button id="undoBtn" class="secondary-button" disabled><span>↶</span> 撤销上一步</button><button id="rotateBtn" class="secondary-button"><span>⟳</span> 旋转 90°</button></div><div class="tip-box"><span>✧</span><div><b>小提示</b><p>冰箱里的食材也可以移动。点选后旋转，或按 R 键旋转。</p></div></div><p id="scoreRules" class="score-rules"></p></aside>
     </section>
     <footer class="footer-note"><span>✧</span> 慢慢摆放，给每份新鲜留一点空间 <span>✧</span></footer>
   </main>
+  <nav class="mobile-actions" aria-label="游戏操作">
+    <button type="button" data-target="undoBtn"><span aria-hidden="true">↶</span>撤销</button>
+    <button type="button" data-target="rotateBtn"><span aria-hidden="true">⟳</span>旋转</button>
+    <button type="button" data-target="hintBtn"><span aria-hidden="true">✧</span>提示</button>
+  </nav>
   <div id="toast" class="toast" role="status"></div>
   <div id="chapterModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="chapterTitle">
     <div class="modal-card chapter-card">
@@ -1984,8 +2091,13 @@ function groupInstance(group){
   const remaining=group.items.filter(item=>!state.placed.some(p=>p.id===item.id));
   return {remaining,instance:remaining.find(i=>i.id===state.selected)||remaining[0]||group.items.find(i=>i.id===state.selected)||group.items.at(-1)};
 }
+function syncMobileActions(){
+  for(const button of document.querySelectorAll('.mobile-actions [data-target]')){
+    const source=document.getElementById(button.dataset.target);button.disabled=!!source?.disabled;
+  }
+}
 function renderList(){
-  const list=document.querySelector('#foodList'),scroll=list.scrollTop,groups=foodGroups();
+  const list=document.querySelector('#foodList'),scroll=list.scrollTop,scrollX=list.scrollLeft,groups=foodGroups();
   list.replaceChildren();list.classList.toggle('dense',groups.length>8);
   for(const group of groups){
     const {food,items}=group,{remaining,instance}=groupInstance(group),complete=remaining.length===0,selected=items.some(i=>i.id===state.selected);
@@ -2006,8 +2118,9 @@ function renderList(){
     item.addEventListener('click',()=>selectFood(instance.id));
     item.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();selectFood(instance.id)}});list.append(item);
   }
-  list.scrollTop=scroll;
+  list.scrollTop=scroll;list.scrollLeft=scrollX;
   document.querySelector('#moveCount').textContent=state.moves;document.querySelector('#undoBtn').disabled=!state.undo.length;
+  syncMobileActions();
   const count=document.querySelector('#foodProgress');if(count)count.textContent=state.placed.length+'/'+activeFoods().length;
   const hintButton=document.querySelector('#hintBtn');if(hintButton)hintButton.textContent='使用提示 · '+state.hints;
 }
@@ -2078,7 +2191,7 @@ function beginDrag(event,id,anchor=null){
   document.body.append(ghost);state.ghost=ghost;updateGhost(event.clientX,event.clientY);
   window.addEventListener('pointermove',moveDrag);
   window.addEventListener('pointerup',endDrag);
-  window.addEventListener('pointercancel',cancelDrag);
+  window.addEventListener('pointercancel',cancelDrag);document.body.addEventListener('lostpointercapture',cancelDrag);
   renderList();draw();
 }
 function startDrag(event){beginDrag(event,event.currentTarget.dataset.id)}
@@ -2094,7 +2207,7 @@ function startBoardDrag(event,zone){
 function scrollDuringDrag(){
   scrollFrame=0;if(!state.drag||!dragPointer)return;
   const y=dragPointer.clientY,edge=52,delta=y<edge?-Math.ceil((edge-y)/5):y>window.innerHeight-edge?Math.ceil((y-window.innerHeight+edge)/5):0;
-  if(delta){window.scrollBy?.(0,delta);moveDrag(dragPointer)}
+  if(delta&&document.documentElement.scrollHeight>window.innerHeight+1){window.scrollBy?.(0,delta);moveDrag(dragPointer)}
   scrollFrame=requestAnimationFrame(scrollDuringDrag);
 }
 function moveDrag(event){
@@ -2115,10 +2228,12 @@ function moveDrag(event){
 function removeGhost(){state.ghost?.remove();state.ghost=null}
 function clearDrag(){
   window.removeEventListener('pointermove',moveDrag);window.removeEventListener('pointerup',endDrag);
-  window.removeEventListener('pointercancel',cancelDrag);removeGhost();
+  window.removeEventListener('pointercancel',cancelDrag);document.body.removeEventListener('lostpointercapture',cancelDrag);
+  const pointerId=state.drag?.pointerId;try{if(pointerId!=null&&document.body.hasPointerCapture(pointerId))document.body.releasePointerCapture(pointerId)}catch{}
+  if(scrollFrame){cancelAnimationFrame(scrollFrame);scrollFrame=0}removeGhost();
   state.drag=null;state.hover=null;dragPointer=null;
 }
-function cancelDrag(){clearDrag();renderList();draw()}
+function cancelDrag(event){if(event?.pointerId!=null&&state.drag&&event.pointerId!==state.drag.pointerId)return;clearDrag();renderList();draw()}
 function endDrag(event){
   if(!state.drag||(event?.pointerId!=null&&state.drag.pointerId!=null&&event.pointerId!==state.drag.pointerId))return;
   if(Number.isFinite(event?.clientX)&&Number.isFinite(event?.clientY))moveDrag(event);
@@ -2222,6 +2337,40 @@ function restart(){
   document.querySelector('#winModal').classList.add('hidden');renderList();draw();saveSession();
   playTone(450,.07);showToast('已恢复本关初始布局');
 }
+// Touch releases activate controls even after a captured drag in WebViews.
+for(const button of document.querySelectorAll('#rotateBtn,#undoBtn,#hintBtn,#trayToggle,#mobileChapterBtn,#chapterBtn,#closeChapterBtn')){
+  let touchId=null,lastTouch=-Infinity;
+  button.addEventListener('pointerdown',event=>{if(event.pointerType==='touch'){touchId=event.pointerId;try{button.setPointerCapture(touchId)}catch{}}});
+  button.addEventListener('pointercancel',()=>{touchId=null});
+  button.addEventListener('pointerup',event=>{
+    if(event.pointerType!=='touch'||event.pointerId!==touchId)return;touchId=null;lastTouch=performance.now();
+    const r=button.getBoundingClientRect();if(event.clientX>=r.left&&event.clientX<=r.right&&event.clientY>=r.top&&event.clientY<=r.bottom)button.click();
+  });
+  button.addEventListener('click',event=>{if((event.detail||event.pointerType==='touch')&&performance.now()-lastTouch<700){event.preventDefault();event.stopImmediatePropagation()}},true);
+}
+// Mobile controls call the same actions used by the desktop panel.
+const trayToggle=document.querySelector('#trayToggle'),panel=document.querySelector('.side-panel');
+trayToggle?.addEventListener('click',()=>{
+  const expanded=panel.classList.toggle('tray-expanded');trayToggle.setAttribute('aria-expanded',String(expanded));trayToggle.textContent=expanded?'收起清单':'展开清单';
+});
+document.querySelector('#mobileChapterBtn')?.addEventListener('click',()=>document.querySelector('#chapterBtn').click());
+for(const button of document.querySelectorAll('.mobile-actions [data-target]')){
+  let touchId=null,lastTouch=-Infinity;const activate=()=>document.getElementById(button.dataset.target)?.click();
+  button.addEventListener('pointerdown',event=>{if(event.pointerType==='touch'){touchId=event.pointerId;try{button.setPointerCapture(touchId)}catch{}}});
+  button.addEventListener('pointercancel',()=>{touchId=null});
+  button.addEventListener('pointerup',event=>{
+    if(event.pointerType!=='touch'||event.pointerId!==touchId)return;touchId=null;lastTouch=performance.now();
+    const r=button.getBoundingClientRect();if(event.clientX>=r.left&&event.clientX<=r.right&&event.clientY>=r.top&&event.clientY<=r.bottom)activate();
+  });
+  button.addEventListener('click',event=>{if((event.detail||event.pointerType==='touch')&&performance.now()-lastTouch<700){event.preventDefault();return}activate()});
+}
+window.addEventListener('blur',()=>{if(state.drag)cancelDrag()});
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&state.drag)cancelDrag()});
+// Older WebViews without dvh use the live inner viewport height.
+if(!window.CSS?.supports?.('height','100dvh')){
+  const updateHeight=()=>document.documentElement.style.setProperty('--viewport-height',window.innerHeight+'px');
+  updateHeight();window.addEventListener('resize',updateHeight);
+}
 for(const [zone,canvas] of Object.entries(canvases))canvas.addEventListener('pointerdown',event=>startBoardDrag(event,zone));
 document.querySelector('#rotateBtn').addEventListener('click',rotate);
 document.querySelector('#undoBtn').addEventListener('click',undo);
@@ -2233,6 +2382,10 @@ document.querySelector('#hintBtn')?.addEventListener('click',requestHint);
 document.querySelector('#nextLevelBtn')?.addEventListener('click',()=>openLevel(LEVELS.findIndex(l=>l.id===level.id)+1));
 document.querySelector('#closeChapterBtn')?.addEventListener('click',()=>document.querySelector('#chapterModal').classList.add('hidden'));
 document.querySelector('#soundBtn').addEventListener('click',event=>{state.muted=!state.muted;event.currentTarget.style.opacity=state.muted?'.45':'1';event.currentTarget.textContent=state.muted?'♫̸':'♫';if(!state.muted)playTone(500,.05)});
+if('ResizeObserver' in window){
+  let resizeFrame=0;const observer=new ResizeObserver(()=>{if(resizeFrame)cancelAnimationFrame(resizeFrame);resizeFrame=requestAnimationFrame(()=>{resizeFrame=0;draw()})});
+  for(const canvas of Object.values(canvases))observer.observe(canvas);
+}
 window.addEventListener('resize',draw);window.addEventListener('keydown',event=>{
   if(event.key==='Escape'&&!document.querySelector('#chapterModal')?.classList.contains('hidden')){document.querySelector('#chapterModal')?.classList.add('hidden');return}
   if(!document.querySelector('#winModal').classList.contains('hidden'))return;
