@@ -1,0 +1,232 @@
+{
+  "id": 86,
+  "chapter": 9,
+  "chapterTitle": "节日派对",
+  "title": "沙拉时间",
+  "description": "两筐蔬菜和两碗沙拉：容器装满小菜，大碗保持独立空间。",
+  "difficulty": 4,
+  "items": [
+    {
+      "id": "crate",
+      "food": "crate",
+      "w": 3,
+      "h": 2,
+      "zone": "cold",
+      "container": true
+    },
+    {
+      "id": "crate-2",
+      "food": "crate",
+      "w": 3,
+      "h": 2,
+      "zone": "cold",
+      "container": true
+    },
+    {
+      "id": "mushrooms",
+      "food": "mushrooms",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "mushrooms-2",
+      "food": "mushrooms",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "mushrooms-3",
+      "food": "mushrooms",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "mushrooms-4",
+      "food": "mushrooms",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "pepper",
+      "food": "pepper",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "pepper-2",
+      "food": "pepper",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "saladBowl",
+      "food": "saladBowl",
+      "w": 3,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "saladBowl-2",
+      "food": "saladBowl",
+      "w": 3,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "drinkCase",
+      "food": "drinkCase",
+      "w": 3,
+      "h": 3,
+      "zone": "cold"
+    },
+    {
+      "id": "cheeseBoard",
+      "food": "cheeseBoard",
+      "w": 3,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "sushiTray",
+      "food": "sushiTray",
+      "w": 4,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "steakPack",
+      "food": "steakPack",
+      "w": 3,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "ice",
+      "food": "ice",
+      "w": 1,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "ice-2",
+      "food": "ice",
+      "w": 1,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "butter",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-2",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-3",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-4",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-5",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-6",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "dumpling",
+      "food": "dumpling",
+      "w": 2,
+      "h": 1,
+      "zone": "freezer"
+    },
+    {
+      "id": "dumpling-2",
+      "food": "dumpling",
+      "w": 2,
+      "h": 1,
+      "zone": "freezer"
+    }
+  ],
+  "zones": {
+    "cold": {
+      "cols": 7,
+      "rows": 7,
+      "shelves": [
+        2,
+        4
+      ],
+      "blocked": []
+    },
+    "freezer": {
+      "cols": 6,
+      "rows": 4,
+      "shelves": [],
+      "blocked": []
+    }
+  },
+  "initial": [],
+  "goal": {
+    "type": "allPlaced"
+  },
+  "scoring": {
+    "threeMaxHints": 0,
+    "twoMaxHints": 2,
+    "conditions": [
+      {
+        "type": "stored",
+        "count": 6
+      }
+    ],
+    "threeMaxMoves": 27,
+    "twoMaxMoves": 33
+  },
+  "mechanics": {
+    "basket": {
+      "capacity": 3,
+      "innerW": 2,
+      "innerH": 1,
+      "allowedFoods": [
+        "pepper",
+        "mushrooms"
+      ]
+    }
+  },
+  "design": {
+    "theme": "节日派对",
+    "challenge": "两筐蔬菜和两碗沙拉：容器装满小菜，大碗保持独立空间。",
+    "targetDensity": 0.91,
+    "relief": false,
+    "coldDensity": 0.9183673469387755,
+    "freezerDensity": 0.9166666666666666
+  }
+}

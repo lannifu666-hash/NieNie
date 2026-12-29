@@ -1,0 +1,107 @@
+[
+  {
+    "id": "cucumber",
+    "zone": "cold",
+    "x": 0,
+    "y": 4,
+    "rotation": 90
+  },
+  {
+    "id": "cucumber-2",
+    "zone": "cold",
+    "x": 0,
+    "y": 0,
+    "rotation": 90
+  },
+  {
+    "id": "pepper",
+    "zone": "cold",
+    "x": 5,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "pepper-2",
+    "zone": "cold",
+    "x": 1,
+    "y": 3,
+    "rotation": 0
+  },
+  {
+    "id": "mushrooms",
+    "zone": "cold",
+    "x": 0,
+    "y": 5,
+    "rotation": 0
+  },
+  {
+    "id": "mushrooms-2",
+    "zone": "cold",
+    "x": 1,
+    "y": 1,
+    "rotation": 90
+  },
+  {
+    "id": "pumpkin",
+    "zone": "cold",
+    "x": 3,
+    "y": 1,
+    "rotation": 0
+  },
+  {
+    "id": "cabbage",
+    "zone": "cold",
+    "x": 4,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "avocado",
+    "zone": "cold",
+    "x": 2,
+    "y": 5,
+    "rotation": 0
+  },
+  {
+    "id": "corn",
+    "zone": "cold",
+    "x": 0,
+    "y": 1,
+    "rotation": 0
+  },
+  {
+    "id": "carrot",
+    "zone": "cold",
+    "x": 2,
+    "y": 1,
+    "rotation": 0
+  },
+  {
+    "id": "wontonBag",
+    "zone": "freezer",
+    "x": 2,
+    "y": 1,
+    "rotation": 90
+  },
+  {
+    "id": "shrimp",
+    "zone": "freezer",
+    "x": 0,
+    "y": 1,
+    "rotation": 90
+  },
+  {
+    "id": "fish",
+    "zone": "freezer",
+    "x": 3,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "iceCubeTray",
+    "zone": "freezer",
+    "x": 4,
+    "y": 1,
+    "rotation": 90
+  }
+]

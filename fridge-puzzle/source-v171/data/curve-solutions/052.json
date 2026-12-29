@@ -1,0 +1,135 @@
+[
+  {
+    "id": "corn",
+    "zone": "cold",
+    "x": 1,
+    "y": 2,
+    "rotation": 90
+  },
+  {
+    "id": "corn-2",
+    "zone": "cold",
+    "x": 4,
+    "y": 2,
+    "rotation": 90
+  },
+  {
+    "id": "corn-3",
+    "zone": "cold",
+    "x": 0,
+    "y": 3,
+    "rotation": 90
+  },
+  {
+    "id": "corn-4",
+    "zone": "cold",
+    "x": 3,
+    "y": 3,
+    "rotation": 0
+  },
+  {
+    "id": "pepper",
+    "zone": "cold",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "pepper-2",
+    "zone": "cold",
+    "x": 4,
+    "y": 5,
+    "rotation": 0
+  },
+  {
+    "id": "pepper-3",
+    "zone": "cold",
+    "x": 5,
+    "y": 5,
+    "rotation": 0
+  },
+  {
+    "id": "mushrooms",
+    "zone": "cold",
+    "x": 5,
+    "y": 1,
+    "rotation": 0
+  },
+  {
+    "id": "mushrooms-2",
+    "zone": "cold",
+    "x": 5,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "cabbage",
+    "zone": "cold",
+    "x": 1,
+    "y": 0,
+    "rotation": 90
+  },
+  {
+    "id": "cabbage-2",
+    "zone": "cold",
+    "x": 0,
+    "y": 4,
+    "rotation": 90
+  },
+  {
+    "id": "butter",
+    "zone": "cold",
+    "x": 0,
+    "y": 1,
+    "rotation": 0
+  },
+  {
+    "id": "butter-2",
+    "zone": "cold",
+    "x": 0,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "cheese",
+    "zone": "cold",
+    "x": 4,
+    "y": 3,
+    "rotation": 0
+  },
+  {
+    "id": "tub",
+    "zone": "freezer",
+    "x": 3,
+    "y": 1,
+    "rotation": 0
+  },
+  {
+    "id": "iceSandwich",
+    "zone": "freezer",
+    "x": 1,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "dumpling",
+    "zone": "freezer",
+    "x": 5,
+    "y": 1,
+    "rotation": 0
+  },
+  {
+    "id": "iceCubeTray",
+    "zone": "freezer",
+    "x": 0,
+    "y": 1,
+    "rotation": 0
+  },
+  {
+    "id": "pops",
+    "zone": "freezer",
+    "x": 4,
+    "y": 0,
+    "rotation": 0
+  }
+]

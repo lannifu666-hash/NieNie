@@ -1,0 +1,142 @@
+[
+  {
+    "id": "kiwi",
+    "zone": "cold",
+    "x": 1,
+    "y": 7,
+    "rotation": 0
+  },
+  {
+    "id": "kiwi-2",
+    "zone": "cold",
+    "x": 5,
+    "y": 5,
+    "rotation": 0
+  },
+  {
+    "id": "kiwi-3",
+    "zone": "cold",
+    "x": 5,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "cherries",
+    "zone": "cold",
+    "x": 3,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "waterPack",
+    "zone": "cold",
+    "x": 1,
+    "y": 5,
+    "rotation": 0
+  },
+  {
+    "id": "waterPack-2",
+    "zone": "cold",
+    "x": 2,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "wholeHam",
+    "zone": "cold",
+    "x": 0,
+    "y": 2,
+    "rotation": 90
+  },
+  {
+    "id": "nutTin",
+    "zone": "cold",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "cheeseSlices",
+    "zone": "cold",
+    "x": 2,
+    "y": 7,
+    "rotation": 0
+  },
+  {
+    "id": "cheeseSlices-2",
+    "zone": "cold",
+    "x": 2,
+    "y": 7,
+    "rotation": 0
+  },
+  {
+    "id": "cheeseSlices-3",
+    "zone": "cold",
+    "x": 2,
+    "y": 7,
+    "rotation": 0
+  },
+  {
+    "id": "tofuBag",
+    "zone": "cold",
+    "x": 4,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "tofuBag-2",
+    "zone": "cold",
+    "x": 2,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "butter",
+    "zone": "cold",
+    "x": 0,
+    "y": 5,
+    "rotation": 0
+  },
+  {
+    "id": "butter-2",
+    "zone": "cold",
+    "x": 0,
+    "y": 6,
+    "rotation": 0
+  },
+  {
+    "id": "butter-3",
+    "zone": "cold",
+    "x": 2,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "steakPack",
+    "zone": "freezer",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "steakPack-2",
+    "zone": "freezer",
+    "x": 4,
+    "y": 1,
+    "rotation": 90
+  },
+  {
+    "id": "prawnTray",
+    "zone": "freezer",
+    "x": 0,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "iceSandwich",
+    "zone": "freezer",
+    "x": 3,
+    "y": 0,
+    "rotation": 0
+  }
+]

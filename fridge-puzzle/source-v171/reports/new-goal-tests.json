@@ -1,0 +1,25 @@
+{
+  "result": "PASS",
+  "tests": [
+    {
+      "test": "pair",
+      "legalGoal": "PASS",
+      "rejectFilledButWrongGoal": "PASS",
+      "preferredSolver": "PASS"
+    },
+    {
+      "test": "separate",
+      "legalGoal": "PASS",
+      "rejectFilledButWrongGoal": "PASS",
+      "preferredSolver": "PASS"
+    },
+    {
+      "test": "access",
+      "legalGoal": "PASS",
+      "rejectFilledButWrongGoal": "PASS",
+      "preferredSolver": "PASS"
+    }
+  ],
+  "dualZoneAlternativeLevels": 6,
+  "all90SecondSolutions": "PASS"
+}

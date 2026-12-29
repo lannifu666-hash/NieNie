@@ -1,0 +1,121 @@
+[
+  {
+    "id": "melon",
+    "zone": "cold",
+    "x": 1,
+    "y": 1,
+    "rotation": 0
+  },
+  {
+    "id": "avocado",
+    "zone": "cold",
+    "x": 0,
+    "y": 6,
+    "rotation": 0
+  },
+  {
+    "id": "avocado-2",
+    "zone": "cold",
+    "x": 0,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "dragonfruit",
+    "zone": "cold",
+    "x": 4,
+    "y": 1,
+    "rotation": 0
+  },
+  {
+    "id": "pineapple",
+    "zone": "cold",
+    "x": 2,
+    "y": 6,
+    "rotation": 90
+  },
+  {
+    "id": "grapes",
+    "zone": "cold",
+    "x": 2,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "strawberryBox",
+    "zone": "cold",
+    "x": 4,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "banana",
+    "zone": "cold",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "box",
+    "zone": "cold",
+    "x": 3,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "orange",
+    "zone": "cold",
+    "x": 5,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "orange-2",
+    "zone": "cold",
+    "x": 0,
+    "y": 3,
+    "rotation": 0
+  },
+  {
+    "id": "orange-3",
+    "zone": "cold",
+    "x": 0,
+    "y": 1,
+    "rotation": 0
+  },
+  {
+    "id": "fries",
+    "zone": "freezer",
+    "x": 2,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "fish",
+    "zone": "freezer",
+    "x": 2,
+    "y": 1,
+    "rotation": 0
+  },
+  {
+    "id": "frozenPeas",
+    "zone": "freezer",
+    "x": 0,
+    "y": 3,
+    "rotation": 0
+  },
+  {
+    "id": "mackerelPack",
+    "zone": "freezer",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "buns",
+    "zone": "freezer",
+    "x": 0,
+    "y": 1,
+    "rotation": 0
+  }
+]

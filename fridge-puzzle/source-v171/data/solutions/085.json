@@ -1,0 +1,156 @@
+[
+  {
+    "id": "cheeseBoard",
+    "zone": "cold",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "cheeseBoard-2",
+    "zone": "cold",
+    "x": 3,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "cheeseSlices",
+    "zone": "cold",
+    "x": 3,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "cheeseSlices-2",
+    "zone": "cold",
+    "x": 3,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "cheeseSlices-3",
+    "zone": "cold",
+    "x": 3,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "cheeseSlices-4",
+    "zone": "cold",
+    "x": 3,
+    "y": 5,
+    "rotation": 0
+  },
+  {
+    "id": "creamCheese",
+    "zone": "cold",
+    "x": 5,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "creamCheese-2",
+    "zone": "cold",
+    "x": 5,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "creamCheese-3",
+    "zone": "cold",
+    "x": 5,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "nutTin",
+    "zone": "cold",
+    "x": 0,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "donutBox",
+    "zone": "cold",
+    "x": 2,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "drinkCase",
+    "zone": "cold",
+    "x": 0,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "sushiTray",
+    "zone": "freezer",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "sushiTray-2",
+    "zone": "freezer",
+    "x": 0,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "puffBox",
+    "zone": "freezer",
+    "x": 4,
+    "y": 0,
+    "rotation": 90
+  },
+  {
+    "id": "butter",
+    "zone": "cold",
+    "x": 6,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "butter-2",
+    "zone": "cold",
+    "x": 6,
+    "y": 1,
+    "rotation": 0
+  },
+  {
+    "id": "butter-3",
+    "zone": "cold",
+    "x": 5,
+    "y": 3,
+    "rotation": 0
+  },
+  {
+    "id": "butter-4",
+    "zone": "cold",
+    "x": 6,
+    "y": 3,
+    "rotation": 0
+  },
+  {
+    "id": "butter-5",
+    "zone": "cold",
+    "x": 6,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "butter-6",
+    "zone": "cold",
+    "x": 6,
+    "y": 5,
+    "rotation": 0
+  },
+  {
+    "id": "butter-7",
+    "zone": "cold",
+    "x": 3,
+    "y": 6,
+    "rotation": 0
+  }
+]

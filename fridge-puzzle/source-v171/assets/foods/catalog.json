@@ -1,0 +1,254 @@
+[
+  {
+    "id": "waterPack",
+    "name": "矿泉水整箱",
+    "w": 4,
+    "h": 2,
+    "chapter": 7
+  },
+  {
+    "id": "wholeHam",
+    "name": "整块火腿",
+    "w": 3,
+    "h": 2,
+    "chapter": 7
+  },
+  {
+    "id": "steakPack",
+    "name": "真空牛排",
+    "w": 3,
+    "h": 2,
+    "chapter": 7
+  },
+  {
+    "id": "tofuBag",
+    "name": "袋装嫩豆腐",
+    "w": 2,
+    "h": 2,
+    "chapter": 7
+  },
+  {
+    "id": "prawnTray",
+    "name": "鲜虾拼盘",
+    "w": 4,
+    "h": 2,
+    "chapter": 7
+  },
+  {
+    "id": "duckEggs",
+    "name": "鸭蛋礼盒",
+    "w": 3,
+    "h": 2,
+    "chapter": 7
+  },
+  {
+    "id": "nutTin",
+    "name": "混合坚果罐",
+    "w": 2,
+    "h": 2,
+    "chapter": 7
+  },
+  {
+    "id": "cheeseSlices",
+    "name": "奶酪片家庭装",
+    "w": 3,
+    "h": 1,
+    "chapter": 7
+  },
+  {
+    "id": "cakeBox",
+    "name": "手提蛋糕盒",
+    "w": 3,
+    "h": 3,
+    "chapter": 8
+  },
+  {
+    "id": "cookieBox",
+    "name": "曲奇饼干铁盒",
+    "w": 3,
+    "h": 2,
+    "chapter": 8
+  },
+  {
+    "id": "creamCheese",
+    "name": "奶油芝士盒",
+    "w": 2,
+    "h": 1,
+    "chapter": 8
+  },
+  {
+    "id": "chocolateBar",
+    "name": "榛香巧克力",
+    "w": 3,
+    "h": 1,
+    "chapter": 8
+  },
+  {
+    "id": "cocoaTin",
+    "name": "可可粉罐",
+    "w": 1,
+    "h": 2,
+    "chapter": 8
+  },
+  {
+    "id": "yeastSachet",
+    "name": "酵母小袋",
+    "w": 1,
+    "h": 1,
+    "chapter": 8
+  },
+  {
+    "id": "flourBag",
+    "name": "烘焙面粉袋",
+    "w": 2,
+    "h": 3,
+    "chapter": 8
+  },
+  {
+    "id": "puffBox",
+    "name": "奶油泡芙盒",
+    "w": 4,
+    "h": 2,
+    "chapter": 8
+  },
+  {
+    "id": "turkeyRoast",
+    "name": "节日烤火鸡",
+    "w": 4,
+    "h": 3,
+    "chapter": 9
+  },
+  {
+    "id": "sushiTray",
+    "name": "寿司拼盘",
+    "w": 4,
+    "h": 2,
+    "chapter": 9
+  },
+  {
+    "id": "pizzaBox",
+    "name": "现烤披萨盒",
+    "w": 4,
+    "h": 2,
+    "chapter": 9
+  },
+  {
+    "id": "partyCake",
+    "name": "派对小蛋糕",
+    "w": 3,
+    "h": 2,
+    "chapter": 9
+  },
+  {
+    "id": "drinkCase",
+    "name": "派对饮料提篮",
+    "w": 3,
+    "h": 3,
+    "chapter": 9
+  },
+  {
+    "id": "cheeseBoard",
+    "name": "芝士分享盘",
+    "w": 3,
+    "h": 2,
+    "chapter": 9
+  },
+  {
+    "id": "saladBowl",
+    "name": "蔬果沙拉碗",
+    "w": 3,
+    "h": 2,
+    "chapter": 9
+  },
+  {
+    "id": "donutBox",
+    "name": "甜甜圈礼盒",
+    "w": 3,
+    "h": 2,
+    "chapter": 9
+  },
+  {
+    "id": "kingCrab",
+    "name": "帝王蟹礼箱",
+    "w": 4,
+    "h": 3,
+    "chapter": 10
+  },
+  {
+    "id": "seafoodPlatter",
+    "name": "海鲜盛宴拼盘",
+    "w": 4,
+    "h": 2,
+    "chapter": 10
+  },
+  {
+    "id": "birthdayTower",
+    "name": "双层生日蛋糕",
+    "w": 3,
+    "h": 4,
+    "chapter": 10
+  },
+  {
+    "id": "fruitGift",
+    "name": "缤纷水果礼盒",
+    "w": 4,
+    "h": 2,
+    "chapter": 10
+  },
+  {
+    "id": "festivalGift",
+    "name": "节日点心礼盒",
+    "w": 3,
+    "h": 3,
+    "chapter": 10
+  },
+  {
+    "id": "deliPlatter",
+    "name": "熟食分享拼盘",
+    "w": 4,
+    "h": 2,
+    "chapter": 10
+  },
+  {
+    "id": "frozenPeas",
+    "name": "速冻豌豆袋",
+    "w": 2,
+    "h": 2,
+    "chapter": 0
+  },
+  {
+    "id": "frozenBerries",
+    "name": "冷冻莓果盒",
+    "w": 2,
+    "h": 2,
+    "chapter": 0
+  },
+  {
+    "id": "iceSandwich",
+    "name": "冰淇淋夹心砖",
+    "w": 3,
+    "h": 1,
+    "chapter": 0
+  },
+  {
+    "id": "wontonBag",
+    "name": "鲜肉馄饨袋",
+    "w": 3,
+    "h": 2,
+    "chapter": 0
+  },
+  {
+    "id": "mackerelPack",
+    "name": "整条鲭鱼包装",
+    "w": 4,
+    "h": 1,
+    "chapter": 0
+  },
+  {
+    "id": "iceCubeTray",
+    "name": "带盖制冰格",
+    "w": 3,
+    "h": 2,
+    "chapter": 0
+  }
+]

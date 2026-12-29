@@ -1,0 +1,296 @@
+{
+  "id": 99,
+  "chapter": 10,
+  "chapterTitle": "终极收纳大师",
+  "title": "最后一格",
+  "description": "最后的空隙留给小袋原料；先移动挡路小件，再将每块空间利用好。",
+  "difficulty": 4,
+  "items": [
+    {
+      "id": "festivalGift",
+      "food": "festivalGift",
+      "w": 3,
+      "h": 3,
+      "zone": "cold"
+    },
+    {
+      "id": "deliPlatter",
+      "food": "deliPlatter",
+      "w": 4,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "saladBowl",
+      "food": "saladBowl",
+      "w": 3,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "donutBox",
+      "food": "donutBox",
+      "w": 3,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "donutBox-2",
+      "food": "donutBox",
+      "w": 3,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "cheeseSlices",
+      "food": "cheeseSlices",
+      "w": 3,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "cheeseSlices-2",
+      "food": "cheeseSlices",
+      "w": 3,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "cheeseSlices-3",
+      "food": "cheeseSlices",
+      "w": 3,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "creamCheese",
+      "food": "creamCheese",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "creamCheese-2",
+      "food": "creamCheese",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "creamCheese-3",
+      "food": "creamCheese",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "kingCrab",
+      "food": "kingCrab",
+      "w": 4,
+      "h": 3,
+      "zone": "freezer"
+    },
+    {
+      "id": "seafoodPlatter",
+      "food": "seafoodPlatter",
+      "w": 4,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "steakPack",
+      "food": "steakPack",
+      "w": 3,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "steakPack-2",
+      "food": "steakPack",
+      "w": 3,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "yeastSachet",
+      "food": "yeastSachet",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "yeastSachet-2",
+      "food": "yeastSachet",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "yeastSachet-3",
+      "food": "yeastSachet",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "yeastSachet-4",
+      "food": "yeastSachet",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "yeastSachet-5",
+      "food": "yeastSachet",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "yeastSachet-6",
+      "food": "yeastSachet",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "yeastSachet-7",
+      "food": "yeastSachet",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "yeastSachet-8",
+      "food": "yeastSachet",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "yeastSachet-9",
+      "food": "yeastSachet",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "yeastSachet-10",
+      "food": "yeastSachet",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "yeastSachet-11",
+      "food": "yeastSachet",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "yeastSachet-12",
+      "food": "yeastSachet",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "yeastSachet-13",
+      "food": "yeastSachet",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "yeastSachet-14",
+      "food": "yeastSachet",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "yeastSachet-15",
+      "food": "yeastSachet",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "dumpling",
+      "food": "dumpling",
+      "w": 2,
+      "h": 1,
+      "zone": "freezer"
+    },
+    {
+      "id": "dumpling-2",
+      "food": "dumpling",
+      "w": 2,
+      "h": 1,
+      "zone": "freezer"
+    },
+    {
+      "id": "dumpling-3",
+      "food": "dumpling",
+      "w": 2,
+      "h": 1,
+      "zone": "freezer"
+    }
+  ],
+  "zones": {
+    "cold": {
+      "cols": 7,
+      "rows": 7,
+      "shelves": [
+        2,
+        4
+      ],
+      "blocked": []
+    },
+    "freezer": {
+      "cols": 8,
+      "rows": 4,
+      "shelves": [],
+      "blocked": []
+    }
+  },
+  "initial": [
+    {
+      "id": "yeastSachet",
+      "rotation": 0,
+      "zone": "cold",
+      "x": 0,
+      "y": 0
+    }
+  ],
+  "goal": {
+    "type": "allPlaced"
+  },
+  "scoring": {
+    "threeMaxHints": 0,
+    "twoMaxHints": 2,
+    "conditions": [],
+    "threeMaxMoves": 36,
+    "twoMaxMoves": 42
+  },
+  "mechanics": {
+    "stack": {
+      "foods": [
+        "donutBox",
+        "cheeseSlices",
+        "creamCheese",
+        "steakPack"
+      ],
+      "max": 3
+    }
+  },
+  "design": {
+    "theme": "终极收纳大师",
+    "challenge": "最后的空隙留给小袋原料；先移动挡路小件，再将每块空间利用好。",
+    "targetDensity": 0.99,
+    "relief": false,
+    "coldDensity": 1,
+    "freezerDensity": 1
+  }
+}

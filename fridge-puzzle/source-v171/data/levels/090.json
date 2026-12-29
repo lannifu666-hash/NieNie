@@ -1,0 +1,200 @@
+{
+  "id": 90,
+  "chapter": 9,
+  "chapterTitle": "节日派对",
+  "title": "派对收纳王",
+  "description": "派对章挑战：整层火鸡、双叠包装、蔬菜筐和冷冻拼盘一起规划。",
+  "difficulty": 5,
+  "items": [
+    {
+      "id": "crate",
+      "food": "crate",
+      "w": 3,
+      "h": 2,
+      "zone": "cold",
+      "container": true
+    },
+    {
+      "id": "mushrooms",
+      "food": "mushrooms",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "mushrooms-2",
+      "food": "mushrooms",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "mushrooms-3",
+      "food": "mushrooms",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "turkeyRoast",
+      "food": "turkeyRoast",
+      "w": 4,
+      "h": 3,
+      "zone": "cold"
+    },
+    {
+      "id": "drinkCase",
+      "food": "drinkCase",
+      "w": 3,
+      "h": 3,
+      "zone": "cold"
+    },
+    {
+      "id": "pizzaBox",
+      "food": "pizzaBox",
+      "w": 4,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "pizzaBox-2",
+      "food": "pizzaBox",
+      "w": 4,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "donutBox",
+      "food": "donutBox",
+      "w": 3,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "donutBox-2",
+      "food": "donutBox",
+      "w": 3,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "cheeseBoard",
+      "food": "cheeseBoard",
+      "w": 3,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "sushiTray",
+      "food": "sushiTray",
+      "w": 4,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "sushiTray-2",
+      "food": "sushiTray",
+      "w": 4,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "puffBox",
+      "food": "puffBox",
+      "w": 4,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "puffBox-2",
+      "food": "puffBox",
+      "w": 4,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "butter",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-2",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    }
+  ],
+  "zones": {
+    "cold": {
+      "cols": 7,
+      "rows": 7,
+      "shelves": [
+        2,
+        4
+      ],
+      "blocked": []
+    },
+    "freezer": {
+      "cols": 6,
+      "rows": 4,
+      "shelves": [],
+      "blocked": []
+    }
+  },
+  "initial": [],
+  "goal": {
+    "type": "allPlaced"
+  },
+  "scoring": {
+    "threeMaxHints": 0,
+    "twoMaxHints": 2,
+    "conditions": [
+      {
+        "type": "stored",
+        "count": 3
+      }
+    ],
+    "threeMaxMoves": 19,
+    "twoMaxMoves": 25
+  },
+  "mechanics": {
+    "stack": {
+      "foods": [
+        "pizzaBox",
+        "donutBox",
+        "puffBox"
+      ],
+      "max": 2
+    },
+    "basket": {
+      "capacity": 3,
+      "innerW": 2,
+      "innerH": 1,
+      "allowedFoods": [
+        "pepper",
+        "mushrooms"
+      ]
+    }
+  },
+  "design": {
+    "theme": "节日派对",
+    "challenge": "派对章挑战：整层火鸡、双叠包装、蔬菜筐和冷冻拼盘一起规划。",
+    "targetDensity": 0.98,
+    "relief": false,
+    "coldDensity": 1,
+    "freezerDensity": 1
+  },
+  "shelfOptions": [
+    [
+      2,
+      4
+    ],
+    [
+      3
+    ]
+  ],
+  "solutionRow": 3
+}

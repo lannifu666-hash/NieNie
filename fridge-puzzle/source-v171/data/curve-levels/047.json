@@ -1,0 +1,147 @@
+{
+  "id": 47,
+  "chapter": 5,
+  "chapterTitle": "冷冻食品库",
+  "title": "雪天小点心",
+  "description": "复习大冷冻包装与长条冰品的混排，保留合理操作余量。",
+  "difficulty": 3.21,
+  "items": [
+    {
+      "id": "milk",
+      "food": "milk",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "bagel",
+      "food": "bagel",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "box",
+      "food": "box",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "box-2",
+      "food": "box",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "yogurt",
+      "food": "yogurt",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "apple",
+      "food": "apple",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "orange",
+      "food": "orange",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "orange-2",
+      "food": "orange",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "orange-3",
+      "food": "orange",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "fish",
+      "food": "fish",
+      "w": 3,
+      "h": 1,
+      "zone": "freezer"
+    },
+    {
+      "id": "dumpling",
+      "food": "dumpling",
+      "w": 2,
+      "h": 1,
+      "zone": "freezer"
+    },
+    {
+      "id": "ice",
+      "food": "ice",
+      "w": 1,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "wontonBag",
+      "food": "wontonBag",
+      "w": 3,
+      "h": 2,
+      "zone": "freezer"
+    }
+  ],
+  "zones": {
+    "cold": {
+      "cols": 5,
+      "rows": 5,
+      "shelves": [
+        2,
+        4
+      ],
+      "blocked": [
+        {
+          "x": 4,
+          "y": 4,
+          "w": 1,
+          "h": 1
+        }
+      ]
+    },
+    "freezer": {
+      "cols": 5,
+      "rows": 3,
+      "shelves": [
+        2
+      ],
+      "blocked": []
+    }
+  },
+  "initial": [],
+  "goal": {
+    "type": "allPlaced",
+    "rules": []
+  },
+  "scoring": {
+    "threeMaxHints": 0,
+    "twoMaxHints": 2,
+    "threeMaxMoves": 17,
+    "twoMaxMoves": 22,
+    "conditions": []
+  },
+  "design": {
+    "revision": "curve-1",
+    "targetDensity": 0.9608000000000001,
+    "coldDensity": 0.9583333333333334,
+    "freezerDensity": 0.8666666666666667,
+    "planningStage": "章节组合进阶",
+    "initialNeedsRelocation": false
+  }
+}

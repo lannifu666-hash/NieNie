@@ -1,0 +1,9623 @@
+[
+  {
+    "id": 61,
+    "chapter": 7,
+    "chapterTitle": "家庭大采购",
+    "title": "采购车满了",
+    "description": "整箱水和火腿先留整块空间；奶酪片可以两层叠放。",
+    "difficulty": 3,
+    "items": [
+      {
+        "id": "waterPack",
+        "food": "waterPack",
+        "w": 4,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "wholeHam",
+        "food": "wholeHam",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "tofuBag",
+        "food": "tofuBag",
+        "w": 2,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "tofuBag-2",
+        "food": "tofuBag",
+        "w": 2,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "duckEggs",
+        "food": "duckEggs",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices-2",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "milk",
+        "food": "milk",
+        "w": 2,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "apple",
+        "food": "apple",
+        "w": 2,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "steakPack",
+        "food": "steakPack",
+        "w": 3,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "prawnTray",
+        "food": "prawnTray",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-2",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "butter",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "freezer"
+      }
+    ],
+    "zones": {
+      "cold": {
+        "cols": 7,
+        "rows": 7,
+        "shelves": [
+          2,
+          4
+        ],
+        "blocked": []
+      },
+      "freezer": {
+        "cols": 6,
+        "rows": 4,
+        "shelves": [],
+        "blocked": []
+      }
+    },
+    "initial": [],
+    "goal": {
+      "type": "allPlaced"
+    },
+    "scoring": {
+      "threeMaxHints": 0,
+      "twoMaxHints": 2,
+      "conditions": [],
+      "threeMaxMoves": 17,
+      "twoMaxMoves": 23
+    },
+    "mechanics": {
+      "stack": {
+        "foods": [
+          "cheeseSlices"
+        ],
+        "max": 2
+      }
+    },
+    "design": {
+      "theme": "家庭大采购",
+      "challenge": "整箱水和火腿先留整块空间；奶酪片可以两层叠放。",
+      "targetDensity": 0.78,
+      "relief": false,
+      "coldDensity": 0.7959183673469388,
+      "freezerDensity": 0.7916666666666666
+    }
+  },
+  {
+    "id": 62,
+    "chapter": 7,
+    "chapterTitle": "家庭大采购",
+    "title": "家庭囤货日",
+    "description": "家庭补货分层放：小菜装筐，奶酪片叠放，大件留在完整层。",
+    "difficulty": 3,
+    "items": [
+      {
+        "id": "waterPack",
+        "food": "waterPack",
+        "w": 4,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "duckEggs",
+        "food": "duckEggs",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "tofuBag",
+        "food": "tofuBag",
+        "w": 2,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "tofuBag-2",
+        "food": "tofuBag",
+        "w": 2,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "nutTin",
+        "food": "nutTin",
+        "w": 2,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "nutTin-2",
+        "food": "nutTin",
+        "w": 2,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices-2",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices-3",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "milk",
+        "food": "milk",
+        "w": 2,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "crate",
+        "food": "crate",
+        "w": 3,
+        "h": 2,
+        "zone": "cold",
+        "container": true
+      },
+      {
+        "id": "pepper",
+        "food": "pepper",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "pepper-2",
+        "food": "pepper",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "mushrooms",
+        "food": "mushrooms",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "mushrooms-2",
+        "food": "mushrooms",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "steakPack",
+        "food": "steakPack",
+        "w": 3,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "steakPack-2",
+        "food": "steakPack",
+        "w": 3,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "shrimp",
+        "food": "shrimp",
+        "w": 3,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "butter",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "freezer"
+      }
+    ],
+    "zones": {
+      "cold": {
+        "cols": 7,
+        "rows": 7,
+        "shelves": [
+          2,
+          4
+        ],
+        "blocked": []
+      },
+      "freezer": {
+        "cols": 6,
+        "rows": 4,
+        "shelves": [],
+        "blocked": []
+      }
+    },
+    "initial": [],
+    "goal": {
+      "type": "allPlaced"
+    },
+    "scoring": {
+      "threeMaxHints": 0,
+      "twoMaxHints": 2,
+      "conditions": [
+        {
+          "type": "stored",
+          "count": 3
+        }
+      ],
+      "threeMaxMoves": 23,
+      "twoMaxMoves": 29
+    },
+    "mechanics": {
+      "stack": {
+        "foods": [
+          "cheeseSlices"
+        ],
+        "max": 2
+      },
+      "basket": {
+        "capacity": 3,
+        "innerW": 2,
+        "innerH": 1,
+        "allowedFoods": [
+          "pepper",
+          "mushrooms"
+        ]
+      }
+    },
+    "design": {
+      "theme": "家庭大采购",
+      "challenge": "家庭补货分层放：小菜装筐，奶酪片叠放，大件留在完整层。",
+      "targetDensity": 0.85,
+      "relief": false,
+      "coldDensity": 0.9591836734693877,
+      "freezerDensity": 0.875
+    }
+  },
+  {
+    "id": 63,
+    "chapter": 7,
+    "chapterTitle": "家庭大采购",
+    "title": "大包装危机",
+    "description": "两箱矿泉水占去大块空间，试着改变包装方向再补齐空隙。",
+    "difficulty": 3,
+    "items": [
+      {
+        "id": "waterPack",
+        "food": "waterPack",
+        "w": 4,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "waterPack-2",
+        "food": "waterPack",
+        "w": 4,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "wholeHam",
+        "food": "wholeHam",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "duckEggs",
+        "food": "duckEggs",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "nutTin",
+        "food": "nutTin",
+        "w": 2,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices-2",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yogurt",
+        "food": "yogurt",
+        "w": 2,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "prawnTray",
+        "food": "prawnTray",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "steakPack",
+        "food": "steakPack",
+        "w": 3,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-2",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "butter",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-2",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-3",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-4",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-5",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "dumpling-3",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-4",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      }
+    ],
+    "zones": {
+      "cold": {
+        "cols": 7,
+        "rows": 7,
+        "shelves": [
+          2,
+          4
+        ],
+        "blocked": []
+      },
+      "freezer": {
+        "cols": 6,
+        "rows": 4,
+        "shelves": [],
+        "blocked": []
+      }
+    },
+    "initial": [],
+    "goal": {
+      "type": "allPlaced"
+    },
+    "scoring": {
+      "threeMaxHints": 0,
+      "twoMaxHints": 2,
+      "conditions": [],
+      "threeMaxMoves": 22,
+      "twoMaxMoves": 28
+    },
+    "mechanics": {
+      "stack": {
+        "foods": [
+          "cheeseSlices"
+        ],
+        "max": 2
+      }
+    },
+    "design": {
+      "theme": "家庭大采购",
+      "challenge": "两箱矿泉水占去大块空间，试着改变包装方向再补齐空隙。",
+      "targetDensity": 0.89,
+      "relief": false,
+      "coldDensity": 0.8979591836734694,
+      "freezerDensity": 0.9166666666666666
+    }
+  },
+  {
+    "id": 64,
+    "chapter": 7,
+    "chapterTitle": "家庭大采购",
+    "title": "冷藏补给",
+    "description": "轻松补给：先把挡路的小包装挪开，再整齐补入冷藏食品。",
+    "difficulty": 3,
+    "items": [
+      {
+        "id": "wholeHam",
+        "food": "wholeHam",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "tofuBag",
+        "food": "tofuBag",
+        "w": 2,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "tofuBag-2",
+        "food": "tofuBag",
+        "w": 2,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "duckEggs",
+        "food": "duckEggs",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "nutTin",
+        "food": "nutTin",
+        "w": 2,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "nutTin-2",
+        "food": "nutTin",
+        "w": 2,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices-2",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "milk",
+        "food": "milk",
+        "w": 2,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "cream",
+        "food": "cream",
+        "w": 1,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "box",
+        "food": "box",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "steakPack",
+        "food": "steakPack",
+        "w": 3,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "steakPack-2",
+        "food": "steakPack",
+        "w": 3,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "ice",
+        "food": "ice",
+        "w": 1,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "ice-2",
+        "food": "ice",
+        "w": 1,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "butter",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "freezer"
+      }
+    ],
+    "zones": {
+      "cold": {
+        "cols": 7,
+        "rows": 7,
+        "shelves": [
+          2,
+          4
+        ],
+        "blocked": []
+      },
+      "freezer": {
+        "cols": 6,
+        "rows": 4,
+        "shelves": [],
+        "blocked": []
+      }
+    },
+    "initial": [
+      {
+        "id": "cream",
+        "rotation": 0,
+        "zone": "cold",
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "goal": {
+      "type": "allPlaced"
+    },
+    "scoring": {
+      "threeMaxHints": 0,
+      "twoMaxHints": 2,
+      "conditions": [],
+      "threeMaxMoves": 22,
+      "twoMaxMoves": 28
+    },
+    "mechanics": {
+      "stack": {
+        "foods": [
+          "cheeseSlices"
+        ],
+        "max": 2
+      }
+    },
+    "design": {
+      "theme": "家庭大采购",
+      "challenge": "轻松补给：先把挡路的小包装挪开，再整齐补入冷藏食品。",
+      "targetDensity": 0.78,
+      "relief": true,
+      "coldDensity": 0.7959183673469388,
+      "freezerDensity": 0.7916666666666666
+    }
+  },
+  {
+    "id": 65,
+    "chapter": 7,
+    "chapterTitle": "家庭大采购",
+    "title": "奶酪堆成山",
+    "description": "六包奶酪最多三层一叠；拆开或整叠移动都能重新规划。",
+    "difficulty": 4,
+    "items": [
+      {
+        "id": "cheeseSlices",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices-2",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices-3",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices-4",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices-5",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices-6",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "waterPack",
+        "food": "waterPack",
+        "w": 4,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "duckEggs",
+        "food": "duckEggs",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "tofuBag",
+        "food": "tofuBag",
+        "w": 2,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "nutTin",
+        "food": "nutTin",
+        "w": 2,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "milk",
+        "food": "milk",
+        "w": 2,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "apple",
+        "food": "apple",
+        "w": 2,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "yogurt",
+        "food": "yogurt",
+        "w": 2,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "prawnTray",
+        "food": "prawnTray",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "steakPack",
+        "food": "steakPack",
+        "w": 3,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "steakPack-2",
+        "food": "steakPack",
+        "w": 3,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "butter",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-2",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-3",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-4",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-5",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "dumpling",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      }
+    ],
+    "zones": {
+      "cold": {
+        "cols": 7,
+        "rows": 7,
+        "shelves": [
+          2,
+          4
+        ],
+        "blocked": []
+      },
+      "freezer": {
+        "cols": 6,
+        "rows": 4,
+        "shelves": [],
+        "blocked": []
+      }
+    },
+    "initial": [],
+    "goal": {
+      "type": "allPlaced"
+    },
+    "scoring": {
+      "threeMaxHints": 0,
+      "twoMaxHints": 2,
+      "conditions": [],
+      "threeMaxMoves": 25,
+      "twoMaxMoves": 31
+    },
+    "mechanics": {
+      "stack": {
+        "foods": [
+          "cheeseSlices"
+        ],
+        "max": 3
+      }
+    },
+    "design": {
+      "theme": "家庭大采购",
+      "challenge": "六包奶酪最多三层一叠；拆开或整叠移动都能重新规划。",
+      "targetDensity": 0.91,
+      "relief": false,
+      "coldDensity": 0.9183673469387755,
+      "freezerDensity": 0.9166666666666666
+    }
+  },
+  {
+    "id": 66,
+    "chapter": 7,
+    "chapterTitle": "家庭大采购",
+    "title": "肉类收纳挑战",
+    "description": "冷冻区需要叠放真空牛排，冷藏区则要为两块火腿分配空间。",
+    "difficulty": 4,
+    "items": [
+      {
+        "id": "wholeHam",
+        "food": "wholeHam",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "wholeHam-2",
+        "food": "wholeHam",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "tofuBag",
+        "food": "tofuBag",
+        "w": 2,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "duckEggs",
+        "food": "duckEggs",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "waterPack",
+        "food": "waterPack",
+        "w": 4,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices-2",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "nutTin",
+        "food": "nutTin",
+        "w": 2,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "steakPack",
+        "food": "steakPack",
+        "w": 3,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "steakPack-2",
+        "food": "steakPack",
+        "w": 3,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "prawnTray",
+        "food": "prawnTray",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "prawnTray-2",
+        "food": "prawnTray",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "butter",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-2",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-3",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-4",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-5",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-6",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-7",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-8",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      }
+    ],
+    "zones": {
+      "cold": {
+        "cols": 7,
+        "rows": 7,
+        "shelves": [
+          2,
+          4
+        ],
+        "blocked": []
+      },
+      "freezer": {
+        "cols": 6,
+        "rows": 4,
+        "shelves": [],
+        "blocked": []
+      }
+    },
+    "initial": [],
+    "goal": {
+      "type": "allPlaced"
+    },
+    "scoring": {
+      "threeMaxHints": 0,
+      "twoMaxHints": 2,
+      "conditions": [],
+      "threeMaxMoves": 23,
+      "twoMaxMoves": 29
+    },
+    "mechanics": {
+      "stack": {
+        "foods": [
+          "steakPack",
+          "cheeseSlices"
+        ],
+        "max": 2
+      }
+    },
+    "design": {
+      "theme": "家庭大采购",
+      "challenge": "冷冻区需要叠放真空牛排，冷藏区则要为两块火腿分配空间。",
+      "targetDensity": 0.9,
+      "relief": false,
+      "coldDensity": 0.9183673469387755,
+      "freezerDensity": 0.9166666666666666
+    }
+  },
+  {
+    "id": 67,
+    "chapter": 7,
+    "chapterTitle": "家庭大采购",
+    "title": "冰箱大扫荡",
+    "description": "两只蔬菜筐各收三件；重新安置小包装，为采购大件腾位。",
+    "difficulty": 3,
+    "items": [
+      {
+        "id": "crate",
+        "food": "crate",
+        "w": 3,
+        "h": 2,
+        "zone": "cold",
+        "container": true
+      },
+      {
+        "id": "crate-2",
+        "food": "crate",
+        "w": 3,
+        "h": 2,
+        "zone": "cold",
+        "container": true
+      },
+      {
+        "id": "mushrooms",
+        "food": "mushrooms",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "mushrooms-2",
+        "food": "mushrooms",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "mushrooms-3",
+        "food": "mushrooms",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "mushrooms-4",
+        "food": "mushrooms",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "pepper",
+        "food": "pepper",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "pepper-2",
+        "food": "pepper",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "wholeHam",
+        "food": "wholeHam",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "duckEggs",
+        "food": "duckEggs",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "waterPack",
+        "food": "waterPack",
+        "w": 4,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "tofuBag",
+        "food": "tofuBag",
+        "w": 2,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "nutTin",
+        "food": "nutTin",
+        "w": 2,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "prawnTray",
+        "food": "prawnTray",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "steakPack",
+        "food": "steakPack",
+        "w": 3,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "buns",
+        "food": "buns",
+        "w": 2,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "butter",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-2",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-3",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-4",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-5",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "dumpling",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-2",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      }
+    ],
+    "zones": {
+      "cold": {
+        "cols": 7,
+        "rows": 7,
+        "shelves": [
+          2,
+          4
+        ],
+        "blocked": []
+      },
+      "freezer": {
+        "cols": 6,
+        "rows": 4,
+        "shelves": [],
+        "blocked": []
+      }
+    },
+    "initial": [
+      {
+        "id": "butter",
+        "rotation": 0,
+        "zone": "cold",
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "goal": {
+      "type": "allPlaced"
+    },
+    "scoring": {
+      "threeMaxHints": 0,
+      "twoMaxHints": 2,
+      "conditions": [
+        {
+          "type": "stored",
+          "count": 6
+        }
+      ],
+      "threeMaxMoves": 28,
+      "twoMaxMoves": 34
+    },
+    "mechanics": {
+      "basket": {
+        "capacity": 3,
+        "innerW": 2,
+        "innerH": 1,
+        "allowedFoods": [
+          "pepper",
+          "mushrooms"
+        ]
+      }
+    },
+    "design": {
+      "theme": "家庭大采购",
+      "challenge": "两只蔬菜筐各收三件；重新安置小包装，为采购大件腾位。",
+      "targetDensity": 0.91,
+      "relief": true,
+      "coldDensity": 0.9183673469387755,
+      "freezerDensity": 0.9166666666666666
+    }
+  },
+  {
+    "id": 68,
+    "chapter": 7,
+    "chapterTitle": "家庭大采购",
+    "title": "满载而归",
+    "description": "水果入篮，奶酪成叠。调整隔板，让成箱饮水和大件共同入柜。",
+    "difficulty": 4,
+    "items": [
+      {
+        "id": "basket",
+        "food": "basket",
+        "w": 3,
+        "h": 2,
+        "zone": "cold",
+        "container": true
+      },
+      {
+        "id": "kiwi",
+        "food": "kiwi",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "kiwi-2",
+        "food": "kiwi",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "kiwi-3",
+        "food": "kiwi",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cherries",
+        "food": "cherries",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "waterPack",
+        "food": "waterPack",
+        "w": 4,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "waterPack-2",
+        "food": "waterPack",
+        "w": 4,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "wholeHam",
+        "food": "wholeHam",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "nutTin",
+        "food": "nutTin",
+        "w": 2,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices-2",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices-3",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "steakPack",
+        "food": "steakPack",
+        "w": 3,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "steakPack-2",
+        "food": "steakPack",
+        "w": 3,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "prawnTray",
+        "food": "prawnTray",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "tofuBag",
+        "food": "tofuBag",
+        "w": 2,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "tofuBag-2",
+        "food": "tofuBag",
+        "w": 2,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "butter",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-2",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-3",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "dumpling",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "butter-4",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "freezer"
+      }
+    ],
+    "zones": {
+      "cold": {
+        "cols": 7,
+        "rows": 7,
+        "shelves": [
+          2,
+          4
+        ],
+        "blocked": []
+      },
+      "freezer": {
+        "cols": 6,
+        "rows": 4,
+        "shelves": [],
+        "blocked": []
+      }
+    },
+    "initial": [],
+    "goal": {
+      "type": "allPlaced"
+    },
+    "scoring": {
+      "threeMaxHints": 0,
+      "twoMaxHints": 2,
+      "conditions": [
+        {
+          "type": "stored",
+          "count": 4
+        }
+      ],
+      "threeMaxMoves": 26,
+      "twoMaxMoves": 32
+    },
+    "mechanics": {
+      "stack": {
+        "foods": [
+          "cheeseSlices"
+        ],
+        "max": 3
+      },
+      "basket": {
+        "capacity": 4,
+        "innerW": 2,
+        "innerH": 1,
+        "allowedFoods": [
+          "kiwi",
+          "cherries"
+        ]
+      }
+    },
+    "design": {
+      "theme": "家庭大采购",
+      "challenge": "水果入篮，奶酪成叠。调整隔板，让成箱饮水和大件共同入柜。",
+      "targetDensity": 0.92,
+      "relief": false,
+      "coldDensity": 0.9387755102040817,
+      "freezerDensity": 0.9583333333333334
+    },
+    "shelfOptions": [
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "solutionRow": 3
+  },
+  {
+    "id": 69,
+    "chapter": 7,
+    "chapterTitle": "家庭大采购",
+    "title": "家庭采购清单",
+    "description": "采购清单三线规划：蔬菜装筐、奶酪叠放、冷冻大包装并排。",
+    "difficulty": 4,
+    "items": [
+      {
+        "id": "crate",
+        "food": "crate",
+        "w": 3,
+        "h": 2,
+        "zone": "cold",
+        "container": true
+      },
+      {
+        "id": "mushrooms",
+        "food": "mushrooms",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "mushrooms-2",
+        "food": "mushrooms",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "mushrooms-3",
+        "food": "mushrooms",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "pepper",
+        "food": "pepper",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "waterPack",
+        "food": "waterPack",
+        "w": 4,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "wholeHam",
+        "food": "wholeHam",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "duckEggs",
+        "food": "duckEggs",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "tofuBag",
+        "food": "tofuBag",
+        "w": 2,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "tofuBag-2",
+        "food": "tofuBag",
+        "w": 2,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices-2",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices-3",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "nutTin",
+        "food": "nutTin",
+        "w": 2,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "steakPack",
+        "food": "steakPack",
+        "w": 3,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "steakPack-2",
+        "food": "steakPack",
+        "w": 3,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "prawnTray",
+        "food": "prawnTray",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "ice",
+        "food": "ice",
+        "w": 1,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "butter",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-2",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-3",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-4",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-5",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-6",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "freezer"
+      }
+    ],
+    "zones": {
+      "cold": {
+        "cols": 7,
+        "rows": 7,
+        "shelves": [
+          2,
+          4
+        ],
+        "blocked": []
+      },
+      "freezer": {
+        "cols": 6,
+        "rows": 4,
+        "shelves": [],
+        "blocked": []
+      }
+    },
+    "initial": [],
+    "goal": {
+      "type": "allPlaced"
+    },
+    "scoring": {
+      "threeMaxHints": 0,
+      "twoMaxHints": 2,
+      "conditions": [
+        {
+          "type": "stored",
+          "count": 3
+        }
+      ],
+      "threeMaxMoves": 27,
+      "twoMaxMoves": 33
+    },
+    "mechanics": {
+      "stack": {
+        "foods": [
+          "cheeseSlices"
+        ],
+        "max": 3
+      },
+      "basket": {
+        "capacity": 3,
+        "innerW": 2,
+        "innerH": 1,
+        "allowedFoods": [
+          "pepper",
+          "mushrooms"
+        ]
+      }
+    },
+    "design": {
+      "theme": "家庭大采购",
+      "challenge": "采购清单三线规划：蔬菜装筐、奶酪叠放、冷冻大包装并排。",
+      "targetDensity": 0.94,
+      "relief": false,
+      "coldDensity": 0.9591836734693877,
+      "freezerDensity": 0.9583333333333334
+    }
+  },
+  {
+    "id": 70,
+    "chapter": 7,
+    "chapterTitle": "家庭大采购",
+    "title": "超级采购王",
+    "description": "章节挑战：调隔板安排大件，再利用筐与叠放消化整车采购。",
+    "difficulty": 5,
+    "items": [
+      {
+        "id": "crate",
+        "food": "crate",
+        "w": 3,
+        "h": 2,
+        "zone": "cold",
+        "container": true
+      },
+      {
+        "id": "mushrooms",
+        "food": "mushrooms",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "mushrooms-2",
+        "food": "mushrooms",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "mushrooms-3",
+        "food": "mushrooms",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "waterPack",
+        "food": "waterPack",
+        "w": 4,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "waterPack-2",
+        "food": "waterPack",
+        "w": 4,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "wholeHam",
+        "food": "wholeHam",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "duckEggs",
+        "food": "duckEggs",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "tofuBag",
+        "food": "tofuBag",
+        "w": 2,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices-2",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices-3",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "nutTin",
+        "food": "nutTin",
+        "w": 2,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "prawnTray",
+        "food": "prawnTray",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "prawnTray-2",
+        "food": "prawnTray",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "steakPack",
+        "food": "steakPack",
+        "w": 3,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "steakPack-2",
+        "food": "steakPack",
+        "w": 3,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "butter",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-2",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-3",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "dumpling",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      }
+    ],
+    "zones": {
+      "cold": {
+        "cols": 7,
+        "rows": 7,
+        "shelves": [
+          2,
+          4
+        ],
+        "blocked": []
+      },
+      "freezer": {
+        "cols": 6,
+        "rows": 4,
+        "shelves": [],
+        "blocked": []
+      }
+    },
+    "initial": [],
+    "goal": {
+      "type": "allPlaced"
+    },
+    "scoring": {
+      "threeMaxHints": 0,
+      "twoMaxHints": 2,
+      "conditions": [
+        {
+          "type": "stored",
+          "count": 3
+        }
+      ],
+      "threeMaxMoves": 23,
+      "twoMaxMoves": 29
+    },
+    "mechanics": {
+      "stack": {
+        "foods": [
+          "cheeseSlices",
+          "steakPack"
+        ],
+        "max": 3
+      },
+      "basket": {
+        "capacity": 3,
+        "innerW": 2,
+        "innerH": 1,
+        "allowedFoods": [
+          "pepper",
+          "mushrooms"
+        ]
+      }
+    },
+    "design": {
+      "theme": "家庭大采购",
+      "challenge": "章节挑战：调隔板安排大件，再利用筐与叠放消化整车采购。",
+      "targetDensity": 0.96,
+      "relief": false,
+      "coldDensity": 0.9795918367346939,
+      "freezerDensity": 1
+    },
+    "shelfOptions": [
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "solutionRow": 3
+  },
+  {
+    "id": 71,
+    "chapter": 8,
+    "chapterTitle": "烘焙实验室",
+    "title": "烘焙开始",
+    "description": "蛋糕盒需要完整高层；可叠奶油芝士，小袋酵母适合补空隙。",
+    "difficulty": 3,
+    "items": [
+      {
+        "id": "cakeBox",
+        "food": "cakeBox",
+        "w": 3,
+        "h": 3,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese-2",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "chocolateBar",
+        "food": "chocolateBar",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cocoaTin",
+        "food": "cocoaTin",
+        "w": 1,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-2",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "flourBag",
+        "food": "flourBag",
+        "w": 2,
+        "h": 3,
+        "zone": "cold"
+      },
+      {
+        "id": "cookieBox",
+        "food": "cookieBox",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "milk",
+        "food": "milk",
+        "w": 2,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "puffBox",
+        "food": "puffBox",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "butter",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "butter-2",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "yogurt",
+        "food": "yogurt",
+        "w": 2,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-3",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "dumpling",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-2",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-3",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-4",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "butter-4",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "freezer"
+      }
+    ],
+    "zones": {
+      "cold": {
+        "cols": 7,
+        "rows": 7,
+        "shelves": [
+          2,
+          4
+        ],
+        "blocked": []
+      },
+      "freezer": {
+        "cols": 6,
+        "rows": 4,
+        "shelves": [],
+        "blocked": []
+      }
+    },
+    "initial": [],
+    "goal": {
+      "type": "allPlaced"
+    },
+    "scoring": {
+      "threeMaxHints": 0,
+      "twoMaxHints": 2,
+      "conditions": [],
+      "threeMaxMoves": 23,
+      "twoMaxMoves": 29
+    },
+    "mechanics": {
+      "stack": {
+        "foods": [
+          "creamCheese"
+        ],
+        "max": 2
+      }
+    },
+    "design": {
+      "theme": "烘焙实验室",
+      "challenge": "蛋糕盒需要完整高层；可叠奶油芝士，小袋酵母适合补空隙。",
+      "targetDensity": 0.79,
+      "relief": false,
+      "coldDensity": 0.7959183673469388,
+      "freezerDensity": 0.7916666666666666
+    }
+  },
+  {
+    "id": 72,
+    "chapter": 8,
+    "chapterTitle": "烘焙实验室",
+    "title": "曲奇小屋",
+    "description": "曲奇铁盒最多两层，旁边还要容纳面粉袋与长条巧克力。",
+    "difficulty": 3,
+    "items": [
+      {
+        "id": "cookieBox",
+        "food": "cookieBox",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "cookieBox-2",
+        "food": "cookieBox",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "cookieBox-3",
+        "food": "cookieBox",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "flourBag",
+        "food": "flourBag",
+        "w": 2,
+        "h": 3,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese-2",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "chocolateBar",
+        "food": "chocolateBar",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "chocolateBar-2",
+        "food": "chocolateBar",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cocoaTin",
+        "food": "cocoaTin",
+        "w": 1,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "milk",
+        "food": "milk",
+        "w": 2,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "eggCarton",
+        "food": "eggCarton",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "puffBox",
+        "food": "puffBox",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "ice",
+        "food": "ice",
+        "w": 1,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "ice-2",
+        "food": "ice",
+        "w": 1,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "yeastSachet",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-2",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-3",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-4",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-5",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "dumpling",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-2",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-3",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-4",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "butter",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "freezer"
+      }
+    ],
+    "zones": {
+      "cold": {
+        "cols": 7,
+        "rows": 7,
+        "shelves": [
+          2,
+          4
+        ],
+        "blocked": []
+      },
+      "freezer": {
+        "cols": 6,
+        "rows": 4,
+        "shelves": [],
+        "blocked": []
+      }
+    },
+    "initial": [],
+    "goal": {
+      "type": "allPlaced"
+    },
+    "scoring": {
+      "threeMaxHints": 0,
+      "twoMaxHints": 2,
+      "conditions": [],
+      "threeMaxMoves": 27,
+      "twoMaxMoves": 33
+    },
+    "mechanics": {
+      "stack": {
+        "foods": [
+          "cookieBox",
+          "creamCheese"
+        ],
+        "max": 2
+      }
+    },
+    "design": {
+      "theme": "烘焙实验室",
+      "challenge": "曲奇铁盒最多两层，旁边还要容纳面粉袋与长条巧克力。",
+      "targetDensity": 0.86,
+      "relief": false,
+      "coldDensity": 0.8775510204081632,
+      "freezerDensity": 0.875
+    }
+  },
+  {
+    "id": 73,
+    "chapter": 8,
+    "chapterTitle": "烘焙实验室",
+    "title": "巧克力时间",
+    "description": "长条巧克力转向与三层叠放组合，给蛋糕盒留一整块位置。",
+    "difficulty": 3,
+    "items": [
+      {
+        "id": "chocolateBar",
+        "food": "chocolateBar",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "chocolateBar-2",
+        "food": "chocolateBar",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "chocolateBar-3",
+        "food": "chocolateBar",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "chocolateBar-4",
+        "food": "chocolateBar",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "chocolateBar-5",
+        "food": "chocolateBar",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "chocolateBar-6",
+        "food": "chocolateBar",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cocoaTin",
+        "food": "cocoaTin",
+        "w": 1,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "cocoaTin-2",
+        "food": "cocoaTin",
+        "w": 1,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "cakeBox",
+        "food": "cakeBox",
+        "w": 3,
+        "h": 3,
+        "zone": "cold"
+      },
+      {
+        "id": "flourBag",
+        "food": "flourBag",
+        "w": 2,
+        "h": 3,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese-2",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "milk",
+        "food": "milk",
+        "w": 2,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-2",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-3",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "puffBox",
+        "food": "puffBox",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "puffBox-2",
+        "food": "puffBox",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "ice",
+        "food": "ice",
+        "w": 1,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "butter",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-2",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-3",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-4",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-5",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-6",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-7",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-8",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-9",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-10",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-11",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "dumpling",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-2",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      }
+    ],
+    "zones": {
+      "cold": {
+        "cols": 7,
+        "rows": 7,
+        "shelves": [
+          2,
+          4
+        ],
+        "blocked": []
+      },
+      "freezer": {
+        "cols": 6,
+        "rows": 4,
+        "shelves": [],
+        "blocked": []
+      }
+    },
+    "initial": [],
+    "goal": {
+      "type": "allPlaced"
+    },
+    "scoring": {
+      "threeMaxHints": 0,
+      "twoMaxHints": 2,
+      "conditions": [],
+      "threeMaxMoves": 35,
+      "twoMaxMoves": 41
+    },
+    "mechanics": {
+      "stack": {
+        "foods": [
+          "chocolateBar",
+          "creamCheese"
+        ],
+        "max": 3
+      }
+    },
+    "design": {
+      "theme": "烘焙实验室",
+      "challenge": "长条巧克力转向与三层叠放组合，给蛋糕盒留一整块位置。",
+      "targetDensity": 0.9,
+      "relief": false,
+      "coldDensity": 0.9183673469387755,
+      "freezerDensity": 0.9166666666666666
+    }
+  },
+  {
+    "id": 74,
+    "chapter": 8,
+    "chapterTitle": "烘焙实验室",
+    "title": "奶油危机",
+    "description": "缓一口气：分散的奶油芝士可合为两叠，再移动挡路的小袋。",
+    "difficulty": 3,
+    "items": [
+      {
+        "id": "creamCheese",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese-2",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese-3",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese-4",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cream",
+        "food": "cream",
+        "w": 1,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "cream-2",
+        "food": "cream",
+        "w": 1,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "cream-3",
+        "food": "cream",
+        "w": 1,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "flourBag",
+        "food": "flourBag",
+        "w": 2,
+        "h": 3,
+        "zone": "cold"
+      },
+      {
+        "id": "cookieBox",
+        "food": "cookieBox",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "chocolateBar",
+        "food": "chocolateBar",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cakeBox",
+        "food": "cakeBox",
+        "w": 3,
+        "h": 3,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-2",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "puffBox",
+        "food": "puffBox",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "butter",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "butter-2",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "butter-3",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "cocoaTin",
+        "food": "cocoaTin",
+        "w": 1,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "cocoaTin-2",
+        "food": "cocoaTin",
+        "w": 1,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "dumpling",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-2",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-3",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-4",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "butter-4",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "freezer"
+      }
+    ],
+    "zones": {
+      "cold": {
+        "cols": 7,
+        "rows": 7,
+        "shelves": [
+          2,
+          4
+        ],
+        "blocked": []
+      },
+      "freezer": {
+        "cols": 6,
+        "rows": 4,
+        "shelves": [],
+        "blocked": []
+      }
+    },
+    "initial": [
+      {
+        "id": "cream",
+        "rotation": 0,
+        "zone": "cold",
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "goal": {
+      "type": "allPlaced"
+    },
+    "scoring": {
+      "threeMaxHints": 0,
+      "twoMaxHints": 2,
+      "conditions": [],
+      "threeMaxMoves": 29,
+      "twoMaxMoves": 35
+    },
+    "mechanics": {
+      "stack": {
+        "foods": [
+          "creamCheese"
+        ],
+        "max": 2
+      }
+    },
+    "design": {
+      "theme": "烘焙实验室",
+      "challenge": "缓一口气：分散的奶油芝士可合为两叠，再移动挡路的小袋。",
+      "targetDensity": 0.8,
+      "relief": true,
+      "coldDensity": 0.8163265306122449,
+      "freezerDensity": 0.8333333333333334
+    }
+  },
+  {
+    "id": 75,
+    "chapter": 8,
+    "chapterTitle": "烘焙实验室",
+    "title": "蛋糕盒去哪了",
+    "description": "两个蛋糕盒都需要高层，先调隔板，再用原料填补细缝。",
+    "difficulty": 4,
+    "items": [
+      {
+        "id": "cakeBox",
+        "food": "cakeBox",
+        "w": 3,
+        "h": 3,
+        "zone": "cold"
+      },
+      {
+        "id": "cakeBox-2",
+        "food": "cakeBox",
+        "w": 3,
+        "h": 3,
+        "zone": "cold"
+      },
+      {
+        "id": "flourBag",
+        "food": "flourBag",
+        "w": 2,
+        "h": 3,
+        "zone": "cold"
+      },
+      {
+        "id": "cocoaTin",
+        "food": "cocoaTin",
+        "w": 1,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese-2",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese-3",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "chocolateBar",
+        "food": "chocolateBar",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "chocolateBar-2",
+        "food": "chocolateBar",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-2",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-3",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "puffBox",
+        "food": "puffBox",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "puffBox-2",
+        "food": "puffBox",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "butter",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "butter-2",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "yeastSachet-4",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-5",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-6",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-7",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-8",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-9",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-10",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-11",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-12",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "dumpling",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-2",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "butter-3",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "freezer"
+      }
+    ],
+    "zones": {
+      "cold": {
+        "cols": 7,
+        "rows": 7,
+        "shelves": [
+          2,
+          4
+        ],
+        "blocked": []
+      },
+      "freezer": {
+        "cols": 6,
+        "rows": 4,
+        "shelves": [],
+        "blocked": []
+      }
+    },
+    "initial": [],
+    "goal": {
+      "type": "allPlaced"
+    },
+    "scoring": {
+      "threeMaxHints": 0,
+      "twoMaxHints": 2,
+      "conditions": [],
+      "threeMaxMoves": 32,
+      "twoMaxMoves": 38
+    },
+    "mechanics": {
+      "stack": {
+        "foods": [
+          "creamCheese"
+        ],
+        "max": 3
+      }
+    },
+    "design": {
+      "theme": "烘焙实验室",
+      "challenge": "两个蛋糕盒都需要高层，先调隔板，再用原料填补细缝。",
+      "targetDensity": 0.92,
+      "relief": false,
+      "coldDensity": 0.9387755102040817,
+      "freezerDensity": 0.9583333333333334
+    },
+    "shelfOptions": [
+      [
+        2,
+        4
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    "solutionRow": 1
+  },
+  {
+    "id": 76,
+    "chapter": 8,
+    "chapterTitle": "烘焙实验室",
+    "title": "面粉大作战",
+    "description": "三个面粉袋可转向排列；巧克力叠放后，把小罐小袋嵌入余隙。",
+    "difficulty": 4,
+    "items": [
+      {
+        "id": "flourBag",
+        "food": "flourBag",
+        "w": 2,
+        "h": 3,
+        "zone": "cold"
+      },
+      {
+        "id": "flourBag-2",
+        "food": "flourBag",
+        "w": 2,
+        "h": 3,
+        "zone": "cold"
+      },
+      {
+        "id": "flourBag-3",
+        "food": "flourBag",
+        "w": 2,
+        "h": 3,
+        "zone": "cold"
+      },
+      {
+        "id": "cookieBox",
+        "food": "cookieBox",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "chocolateBar",
+        "food": "chocolateBar",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "chocolateBar-2",
+        "food": "chocolateBar",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "chocolateBar-3",
+        "food": "chocolateBar",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese-2",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cocoaTin",
+        "food": "cocoaTin",
+        "w": 1,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "cocoaTin-2",
+        "food": "cocoaTin",
+        "w": 1,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-2",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "puffBox",
+        "food": "puffBox",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "puffBox-2",
+        "food": "puffBox",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "ice",
+        "food": "ice",
+        "w": 1,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "butter",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-2",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-3",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-4",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-5",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-6",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-7",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-8",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-9",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-10",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-11",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "dumpling",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-2",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "butter-12",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "freezer"
+      }
+    ],
+    "zones": {
+      "cold": {
+        "cols": 7,
+        "rows": 7,
+        "shelves": [
+          2,
+          4
+        ],
+        "blocked": []
+      },
+      "freezer": {
+        "cols": 6,
+        "rows": 4,
+        "shelves": [],
+        "blocked": []
+      }
+    },
+    "initial": [],
+    "goal": {
+      "type": "allPlaced"
+    },
+    "scoring": {
+      "threeMaxHints": 0,
+      "twoMaxHints": 2,
+      "conditions": [],
+      "threeMaxMoves": 33,
+      "twoMaxMoves": 39
+    },
+    "mechanics": {
+      "stack": {
+        "foods": [
+          "chocolateBar",
+          "creamCheese"
+        ],
+        "max": 3
+      }
+    },
+    "design": {
+      "theme": "烘焙实验室",
+      "challenge": "三个面粉袋可转向排列；巧克力叠放后，把小罐小袋嵌入余隙。",
+      "targetDensity": 0.93,
+      "relief": false,
+      "coldDensity": 0.9387755102040817,
+      "freezerDensity": 0.9583333333333334
+    }
+  },
+  {
+    "id": 77,
+    "chapter": 8,
+    "chapterTitle": "烘焙实验室",
+    "title": "泡芙派对",
+    "description": "水果篮为烘焙装饰收纳配料；冷冻泡芙盒可以两层叠放。",
+    "difficulty": 3,
+    "items": [
+      {
+        "id": "basket",
+        "food": "basket",
+        "w": 3,
+        "h": 2,
+        "zone": "cold",
+        "container": true
+      },
+      {
+        "id": "kiwi",
+        "food": "kiwi",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "kiwi-2",
+        "food": "kiwi",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cherries",
+        "food": "cherries",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cherries-2",
+        "food": "cherries",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cakeBox",
+        "food": "cakeBox",
+        "w": 3,
+        "h": 3,
+        "zone": "cold"
+      },
+      {
+        "id": "flourBag",
+        "food": "flourBag",
+        "w": 2,
+        "h": 3,
+        "zone": "cold"
+      },
+      {
+        "id": "cocoaTin",
+        "food": "cocoaTin",
+        "w": 1,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "cookieBox",
+        "food": "cookieBox",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese-2",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "puffBox",
+        "food": "puffBox",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "puffBox-2",
+        "food": "puffBox",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "puffBox-3",
+        "food": "puffBox",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "butter",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "butter-2",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "chocolateBar",
+        "food": "chocolateBar",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "chocolateBar-2",
+        "food": "chocolateBar",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "chocolateBar-3",
+        "food": "chocolateBar",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "chocolateBar-4",
+        "food": "chocolateBar",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "dumpling",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "butter-3",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "freezer"
+      }
+    ],
+    "zones": {
+      "cold": {
+        "cols": 7,
+        "rows": 7,
+        "shelves": [
+          2,
+          4
+        ],
+        "blocked": []
+      },
+      "freezer": {
+        "cols": 6,
+        "rows": 4,
+        "shelves": [],
+        "blocked": []
+      }
+    },
+    "initial": [],
+    "goal": {
+      "type": "allPlaced"
+    },
+    "scoring": {
+      "threeMaxHints": 0,
+      "twoMaxHints": 2,
+      "conditions": [
+        {
+          "type": "stored",
+          "count": 4
+        }
+      ],
+      "threeMaxMoves": 27,
+      "twoMaxMoves": 33
+    },
+    "mechanics": {
+      "stack": {
+        "foods": [
+          "puffBox",
+          "creamCheese"
+        ],
+        "max": 2
+      },
+      "basket": {
+        "capacity": 4,
+        "innerW": 2,
+        "innerH": 1,
+        "allowedFoods": [
+          "kiwi",
+          "cherries"
+        ]
+      }
+    },
+    "design": {
+      "theme": "烘焙实验室",
+      "challenge": "水果篮为烘焙装饰收纳配料；冷冻泡芙盒可以两层叠放。",
+      "targetDensity": 0.86,
+      "relief": true,
+      "coldDensity": 0.8775510204081632,
+      "freezerDensity": 0.875
+    }
+  },
+  {
+    "id": 78,
+    "chapter": 8,
+    "chapterTitle": "烘焙实验室",
+    "title": "烘焙大采购",
+    "description": "先挪开原料，再调隔板；三类包装可叠，选好叠放地点很关键。",
+    "difficulty": 4,
+    "items": [
+      {
+        "id": "cakeBox",
+        "food": "cakeBox",
+        "w": 3,
+        "h": 3,
+        "zone": "cold"
+      },
+      {
+        "id": "cookieBox",
+        "food": "cookieBox",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "cookieBox-2",
+        "food": "cookieBox",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "flourBag",
+        "food": "flourBag",
+        "w": 2,
+        "h": 3,
+        "zone": "cold"
+      },
+      {
+        "id": "flourBag-2",
+        "food": "flourBag",
+        "w": 2,
+        "h": 3,
+        "zone": "cold"
+      },
+      {
+        "id": "chocolateBar",
+        "food": "chocolateBar",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "chocolateBar-2",
+        "food": "chocolateBar",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "chocolateBar-3",
+        "food": "chocolateBar",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese-2",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese-3",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cocoaTin",
+        "food": "cocoaTin",
+        "w": 1,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "puffBox",
+        "food": "puffBox",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "puffBox-2",
+        "food": "puffBox",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "butter",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "butter-2",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "yeastSachet",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-2",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-3",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-4",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-5",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-6",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-7",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-8",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-9",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-10",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-11",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-12",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-13",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "dumpling",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-2",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "butter-3",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "freezer"
+      }
+    ],
+    "zones": {
+      "cold": {
+        "cols": 7,
+        "rows": 7,
+        "shelves": [
+          2,
+          4
+        ],
+        "blocked": []
+      },
+      "freezer": {
+        "cols": 6,
+        "rows": 4,
+        "shelves": [],
+        "blocked": []
+      }
+    },
+    "initial": [
+      {
+        "id": "cocoaTin",
+        "rotation": 0,
+        "zone": "cold",
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "goal": {
+      "type": "allPlaced"
+    },
+    "scoring": {
+      "threeMaxHints": 0,
+      "twoMaxHints": 2,
+      "conditions": [],
+      "threeMaxMoves": 36,
+      "twoMaxMoves": 42
+    },
+    "mechanics": {
+      "stack": {
+        "foods": [
+          "cookieBox",
+          "chocolateBar",
+          "creamCheese"
+        ],
+        "max": 3
+      }
+    },
+    "design": {
+      "theme": "烘焙实验室",
+      "challenge": "先挪开原料，再调隔板；三类包装可叠，选好叠放地点很关键。",
+      "targetDensity": 0.94,
+      "relief": false,
+      "coldDensity": 0.9591836734693877,
+      "freezerDensity": 0.9583333333333334
+    },
+    "shelfOptions": [
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "solutionRow": 3
+  },
+  {
+    "id": 79,
+    "chapter": 8,
+    "chapterTitle": "烘焙实验室",
+    "title": "甜品收纳挑战",
+    "description": "水果篮与两种叠放一起使用；长条巧克力要与高包装错开。",
+    "difficulty": 4,
+    "items": [
+      {
+        "id": "basket",
+        "food": "basket",
+        "w": 3,
+        "h": 2,
+        "zone": "cold",
+        "container": true
+      },
+      {
+        "id": "kiwi",
+        "food": "kiwi",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "kiwi-2",
+        "food": "kiwi",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cherries",
+        "food": "cherries",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cherries-2",
+        "food": "cherries",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cakeBox",
+        "food": "cakeBox",
+        "w": 3,
+        "h": 3,
+        "zone": "cold"
+      },
+      {
+        "id": "flourBag",
+        "food": "flourBag",
+        "w": 2,
+        "h": 3,
+        "zone": "cold"
+      },
+      {
+        "id": "cookieBox",
+        "food": "cookieBox",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "cookieBox-2",
+        "food": "cookieBox",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "cocoaTin",
+        "food": "cocoaTin",
+        "w": 1,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "cocoaTin-2",
+        "food": "cocoaTin",
+        "w": 1,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "chocolateBar",
+        "food": "chocolateBar",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "chocolateBar-2",
+        "food": "chocolateBar",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese-2",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "puffBox",
+        "food": "puffBox",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "puffBox-2",
+        "food": "puffBox",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "ice",
+        "food": "ice",
+        "w": 1,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "ice-2",
+        "food": "ice",
+        "w": 1,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "yeastSachet",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-2",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-3",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-4",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-5",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-6",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-7",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-8",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "dumpling",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "butter",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "freezer"
+      }
+    ],
+    "zones": {
+      "cold": {
+        "cols": 7,
+        "rows": 7,
+        "shelves": [
+          2,
+          4
+        ],
+        "blocked": []
+      },
+      "freezer": {
+        "cols": 6,
+        "rows": 4,
+        "shelves": [],
+        "blocked": []
+      }
+    },
+    "initial": [],
+    "goal": {
+      "type": "allPlaced"
+    },
+    "scoring": {
+      "threeMaxHints": 0,
+      "twoMaxHints": 2,
+      "conditions": [
+        {
+          "type": "stored",
+          "count": 4
+        }
+      ],
+      "threeMaxMoves": 32,
+      "twoMaxMoves": 38
+    },
+    "mechanics": {
+      "stack": {
+        "foods": [
+          "cookieBox",
+          "creamCheese"
+        ],
+        "max": 2
+      },
+      "basket": {
+        "capacity": 4,
+        "innerW": 2,
+        "innerH": 1,
+        "allowedFoods": [
+          "kiwi",
+          "cherries"
+        ]
+      }
+    },
+    "design": {
+      "theme": "烘焙实验室",
+      "challenge": "水果篮与两种叠放一起使用；长条巧克力要与高包装错开。",
+      "targetDensity": 0.95,
+      "relief": false,
+      "coldDensity": 0.9591836734693877,
+      "freezerDensity": 0.9583333333333334
+    }
+  },
+  {
+    "id": 80,
+    "chapter": 8,
+    "chapterTitle": "烘焙实验室",
+    "title": "烘焙大师",
+    "description": "烘焙毕业挑战：双蛋糕、装饰水果和原料叠放，共享有限层高。",
+    "difficulty": 5,
+    "items": [
+      {
+        "id": "cakeBox",
+        "food": "cakeBox",
+        "w": 3,
+        "h": 3,
+        "zone": "cold"
+      },
+      {
+        "id": "cakeBox-2",
+        "food": "cakeBox",
+        "w": 3,
+        "h": 3,
+        "zone": "cold"
+      },
+      {
+        "id": "basket",
+        "food": "basket",
+        "w": 3,
+        "h": 2,
+        "zone": "cold",
+        "container": true
+      },
+      {
+        "id": "kiwi",
+        "food": "kiwi",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "kiwi-2",
+        "food": "kiwi",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cherries",
+        "food": "cherries",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cherries-2",
+        "food": "cherries",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "flourBag",
+        "food": "flourBag",
+        "w": 2,
+        "h": 3,
+        "zone": "cold"
+      },
+      {
+        "id": "cookieBox",
+        "food": "cookieBox",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "cookieBox-2",
+        "food": "cookieBox",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese-2",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese-3",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "chocolateBar",
+        "food": "chocolateBar",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "chocolateBar-2",
+        "food": "chocolateBar",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "chocolateBar-3",
+        "food": "chocolateBar",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cocoaTin",
+        "food": "cocoaTin",
+        "w": 1,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "puffBox",
+        "food": "puffBox",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "puffBox-2",
+        "food": "puffBox",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "puffBox-3",
+        "food": "puffBox",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "butter",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "butter-2",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "yeastSachet",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-2",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-3",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-4",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-5",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "dumpling",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-2",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-3",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-4",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-5",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-6",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-7",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      }
+    ],
+    "zones": {
+      "cold": {
+        "cols": 7,
+        "rows": 7,
+        "shelves": [
+          2,
+          4
+        ],
+        "blocked": []
+      },
+      "freezer": {
+        "cols": 6,
+        "rows": 4,
+        "shelves": [],
+        "blocked": []
+      }
+    },
+    "initial": [],
+    "goal": {
+      "type": "allPlaced"
+    },
+    "scoring": {
+      "threeMaxHints": 0,
+      "twoMaxHints": 2,
+      "conditions": [
+        {
+          "type": "stored",
+          "count": 4
+        }
+      ],
+      "threeMaxMoves": 36,
+      "twoMaxMoves": 42
+    },
+    "mechanics": {
+      "stack": {
+        "foods": [
+          "cookieBox",
+          "creamCheese",
+          "chocolateBar",
+          "puffBox"
+        ],
+        "max": 3
+      },
+      "basket": {
+        "capacity": 4,
+        "innerW": 2,
+        "innerH": 1,
+        "allowedFoods": [
+          "kiwi",
+          "cherries"
+        ]
+      }
+    },
+    "design": {
+      "theme": "烘焙实验室",
+      "challenge": "烘焙毕业挑战：双蛋糕、装饰水果和原料叠放，共享有限层高。",
+      "targetDensity": 0.97,
+      "relief": false,
+      "coldDensity": 0.9795918367346939,
+      "freezerDensity": 1
+    },
+    "shelfOptions": [
+      [
+        2,
+        4
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    "solutionRow": 1
+  },
+  {
+    "id": 81,
+    "chapter": 9,
+    "chapterTitle": "节日派对",
+    "title": "派对准备中",
+    "description": "节日前的热身：火鸡盒占大块，饮料提篮与沙拉碗错层收纳。",
+    "difficulty": 3,
+    "items": [
+      {
+        "id": "turkeyRoast",
+        "food": "turkeyRoast",
+        "w": 4,
+        "h": 3,
+        "zone": "cold"
+      },
+      {
+        "id": "saladBowl",
+        "food": "saladBowl",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "drinkCase",
+        "food": "drinkCase",
+        "w": 3,
+        "h": 3,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseBoard",
+        "food": "cheeseBoard",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "donutBox",
+        "food": "donutBox",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese-2",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "sushiTray",
+        "food": "sushiTray",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "fish",
+        "food": "fish",
+        "w": 3,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "ice",
+        "food": "ice",
+        "w": 1,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-2",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-3",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "butter",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "freezer"
+      }
+    ],
+    "zones": {
+      "cold": {
+        "cols": 7,
+        "rows": 7,
+        "shelves": [
+          2,
+          4
+        ],
+        "blocked": []
+      },
+      "freezer": {
+        "cols": 6,
+        "rows": 4,
+        "shelves": [],
+        "blocked": []
+      }
+    },
+    "initial": [],
+    "goal": {
+      "type": "allPlaced"
+    },
+    "scoring": {
+      "threeMaxHints": 0,
+      "twoMaxHints": 2,
+      "conditions": [],
+      "threeMaxMoves": 17,
+      "twoMaxMoves": 23
+    },
+    "mechanics": {
+      "stack": {
+        "foods": [
+          "creamCheese"
+        ],
+        "max": 2
+      }
+    },
+    "design": {
+      "theme": "节日派对",
+      "challenge": "节日前的热身：火鸡盒占大块，饮料提篮与沙拉碗错层收纳。",
+      "targetDensity": 0.81,
+      "relief": false,
+      "coldDensity": 0.8367346938775511,
+      "freezerDensity": 0.8333333333333334
+    }
+  },
+  {
+    "id": 82,
+    "chapter": 9,
+    "chapterTitle": "节日派对",
+    "title": "寿司派对",
+    "description": "寿司拼盘留在冷冻区，冷藏区的水果先装篮，给派对餐点让位。",
+    "difficulty": 3,
+    "items": [
+      {
+        "id": "basket",
+        "food": "basket",
+        "w": 3,
+        "h": 2,
+        "zone": "cold",
+        "container": true
+      },
+      {
+        "id": "kiwi",
+        "food": "kiwi",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "kiwi-2",
+        "food": "kiwi",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cherries",
+        "food": "cherries",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cherries-2",
+        "food": "cherries",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "saladBowl",
+        "food": "saladBowl",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseBoard",
+        "food": "cheeseBoard",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "drinkCase",
+        "food": "drinkCase",
+        "w": 3,
+        "h": 3,
+        "zone": "cold"
+      },
+      {
+        "id": "donutBox",
+        "food": "donutBox",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese-2",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "sushiTray",
+        "food": "sushiTray",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "sushiTray-2",
+        "food": "sushiTray",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "steakPack",
+        "food": "steakPack",
+        "w": 3,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "orange",
+        "food": "orange",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "orange-2",
+        "food": "orange",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "orange-3",
+        "food": "orange",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "orange-4",
+        "food": "orange",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "orange-5",
+        "food": "orange",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "orange-6",
+        "food": "orange",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "orange-7",
+        "food": "orange",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "orange-8",
+        "food": "orange",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "orange-9",
+        "food": "orange",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      }
+    ],
+    "zones": {
+      "cold": {
+        "cols": 7,
+        "rows": 7,
+        "shelves": [
+          2,
+          4
+        ],
+        "blocked": []
+      },
+      "freezer": {
+        "cols": 6,
+        "rows": 4,
+        "shelves": [],
+        "blocked": []
+      }
+    },
+    "initial": [],
+    "goal": {
+      "type": "allPlaced"
+    },
+    "scoring": {
+      "threeMaxHints": 0,
+      "twoMaxHints": 2,
+      "conditions": [
+        {
+          "type": "stored",
+          "count": 4
+        }
+      ],
+      "threeMaxMoves": 26,
+      "twoMaxMoves": 32
+    },
+    "mechanics": {
+      "stack": {
+        "foods": [
+          "creamCheese"
+        ],
+        "max": 2
+      },
+      "basket": {
+        "capacity": 4,
+        "innerW": 2,
+        "innerH": 1,
+        "allowedFoods": [
+          "kiwi",
+          "cherries"
+        ]
+      }
+    },
+    "design": {
+      "theme": "节日派对",
+      "challenge": "寿司拼盘留在冷冻区，冷藏区的水果先装篮，给派对餐点让位。",
+      "targetDensity": 0.88,
+      "relief": false,
+      "coldDensity": 0.8979591836734694,
+      "freezerDensity": 0.9166666666666666
+    }
+  },
+  {
+    "id": 83,
+    "chapter": 9,
+    "chapterTitle": "节日派对",
+    "title": "披萨之夜",
+    "description": "披萨盒最多两层叠放；宽盒与饮料提篮之间的空间要互相配合。",
+    "difficulty": 3,
+    "items": [
+      {
+        "id": "pizzaBox",
+        "food": "pizzaBox",
+        "w": 4,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "pizzaBox-2",
+        "food": "pizzaBox",
+        "w": 4,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "pizzaBox-3",
+        "food": "pizzaBox",
+        "w": 4,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "drinkCase",
+        "food": "drinkCase",
+        "w": 3,
+        "h": 3,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseBoard",
+        "food": "cheeseBoard",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "saladBowl",
+        "food": "saladBowl",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "chocolateBar",
+        "food": "chocolateBar",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "chocolateBar-2",
+        "food": "chocolateBar",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "sushiTray",
+        "food": "sushiTray",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "pops",
+        "food": "pops",
+        "w": 3,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "pops-2",
+        "food": "pops",
+        "w": 3,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "ice",
+        "food": "ice",
+        "w": 1,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "butter",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-2",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-3",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-4",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-5",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "dumpling",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-2",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-3",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      }
+    ],
+    "zones": {
+      "cold": {
+        "cols": 7,
+        "rows": 7,
+        "shelves": [
+          2,
+          4
+        ],
+        "blocked": []
+      },
+      "freezer": {
+        "cols": 6,
+        "rows": 4,
+        "shelves": [],
+        "blocked": []
+      }
+    },
+    "initial": [],
+    "goal": {
+      "type": "allPlaced"
+    },
+    "scoring": {
+      "threeMaxHints": 0,
+      "twoMaxHints": 2,
+      "conditions": [],
+      "threeMaxMoves": 23,
+      "twoMaxMoves": 29
+    },
+    "mechanics": {
+      "stack": {
+        "foods": [
+          "pizzaBox",
+          "chocolateBar"
+        ],
+        "max": 2
+      }
+    },
+    "design": {
+      "theme": "节日派对",
+      "challenge": "披萨盒最多两层叠放；宽盒与饮料提篮之间的空间要互相配合。",
+      "targetDensity": 0.91,
+      "relief": false,
+      "coldDensity": 0.9183673469387755,
+      "freezerDensity": 0.9166666666666666
+    }
+  },
+  {
+    "id": 84,
+    "chapter": 9,
+    "chapterTitle": "节日派对",
+    "title": "饮料大集合",
+    "description": "派对补饮料：移动小袋、调节层高，为两个提篮预留位置。",
+    "difficulty": 3,
+    "items": [
+      {
+        "id": "drinkCase",
+        "food": "drinkCase",
+        "w": 3,
+        "h": 3,
+        "zone": "cold"
+      },
+      {
+        "id": "drinkCase-2",
+        "food": "drinkCase",
+        "w": 3,
+        "h": 3,
+        "zone": "cold"
+      },
+      {
+        "id": "waterPack",
+        "food": "waterPack",
+        "w": 4,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "juice",
+        "food": "juice",
+        "w": 1,
+        "h": 3,
+        "zone": "cold"
+      },
+      {
+        "id": "juice-2",
+        "food": "juice",
+        "w": 1,
+        "h": 3,
+        "zone": "cold"
+      },
+      {
+        "id": "soda",
+        "food": "soda",
+        "w": 1,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "soda-2",
+        "food": "soda",
+        "w": 1,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseBoard",
+        "food": "cheeseBoard",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese-2",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "sushiTray",
+        "food": "sushiTray",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "puffBox",
+        "food": "puffBox",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-2",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      }
+    ],
+    "zones": {
+      "cold": {
+        "cols": 7,
+        "rows": 7,
+        "shelves": [
+          2,
+          4
+        ],
+        "blocked": []
+      },
+      "freezer": {
+        "cols": 6,
+        "rows": 4,
+        "shelves": [],
+        "blocked": []
+      }
+    },
+    "initial": [
+      {
+        "id": "soda",
+        "rotation": 0,
+        "zone": "cold",
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "goal": {
+      "type": "allPlaced"
+    },
+    "scoring": {
+      "threeMaxHints": 0,
+      "twoMaxHints": 2,
+      "conditions": [],
+      "threeMaxMoves": 20,
+      "twoMaxMoves": 26
+    },
+    "mechanics": {
+      "stack": {
+        "foods": [
+          "creamCheese"
+        ],
+        "max": 2
+      }
+    },
+    "design": {
+      "theme": "节日派对",
+      "challenge": "派对补饮料：移动小袋、调节层高，为两个提篮预留位置。",
+      "targetDensity": 0.82,
+      "relief": true,
+      "coldDensity": 0.8979591836734694,
+      "freezerDensity": 0.8333333333333334
+    },
+    "shelfOptions": [
+      [
+        2,
+        4
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    "solutionRow": 1
+  },
+  {
+    "id": 85,
+    "chapter": 9,
+    "chapterTitle": "节日派对",
+    "title": "芝士盛宴",
+    "description": "芝士盛宴保留两块完整拼盘位；片装和盒装芝士各自叠放。",
+    "difficulty": 4,
+    "items": [
+      {
+        "id": "cheeseBoard",
+        "food": "cheeseBoard",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseBoard-2",
+        "food": "cheeseBoard",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices-2",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices-3",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices-4",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese-2",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese-3",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "nutTin",
+        "food": "nutTin",
+        "w": 2,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "donutBox",
+        "food": "donutBox",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "drinkCase",
+        "food": "drinkCase",
+        "w": 3,
+        "h": 3,
+        "zone": "cold"
+      },
+      {
+        "id": "sushiTray",
+        "food": "sushiTray",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "sushiTray-2",
+        "food": "sushiTray",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "puffBox",
+        "food": "puffBox",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "butter",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-2",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-3",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-4",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-5",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-6",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-7",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      }
+    ],
+    "zones": {
+      "cold": {
+        "cols": 7,
+        "rows": 7,
+        "shelves": [
+          2,
+          4
+        ],
+        "blocked": []
+      },
+      "freezer": {
+        "cols": 6,
+        "rows": 4,
+        "shelves": [],
+        "blocked": []
+      }
+    },
+    "initial": [],
+    "goal": {
+      "type": "allPlaced"
+    },
+    "scoring": {
+      "threeMaxHints": 0,
+      "twoMaxHints": 2,
+      "conditions": [],
+      "threeMaxMoves": 25,
+      "twoMaxMoves": 31
+    },
+    "mechanics": {
+      "stack": {
+        "foods": [
+          "cheeseSlices",
+          "creamCheese",
+          "puffBox"
+        ],
+        "max": 3
+      }
+    },
+    "design": {
+      "theme": "节日派对",
+      "challenge": "芝士盛宴保留两块完整拼盘位；片装和盒装芝士各自叠放。",
+      "targetDensity": 0.93,
+      "relief": false,
+      "coldDensity": 0.9387755102040817,
+      "freezerDensity": 1
+    }
+  },
+  {
+    "id": 86,
+    "chapter": 9,
+    "chapterTitle": "节日派对",
+    "title": "沙拉时间",
+    "description": "两筐蔬菜和两碗沙拉：容器装满小菜，大碗保持独立空间。",
+    "difficulty": 4,
+    "items": [
+      {
+        "id": "crate",
+        "food": "crate",
+        "w": 3,
+        "h": 2,
+        "zone": "cold",
+        "container": true
+      },
+      {
+        "id": "crate-2",
+        "food": "crate",
+        "w": 3,
+        "h": 2,
+        "zone": "cold",
+        "container": true
+      },
+      {
+        "id": "mushrooms",
+        "food": "mushrooms",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "mushrooms-2",
+        "food": "mushrooms",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "mushrooms-3",
+        "food": "mushrooms",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "mushrooms-4",
+        "food": "mushrooms",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "pepper",
+        "food": "pepper",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "pepper-2",
+        "food": "pepper",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "saladBowl",
+        "food": "saladBowl",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "saladBowl-2",
+        "food": "saladBowl",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "drinkCase",
+        "food": "drinkCase",
+        "w": 3,
+        "h": 3,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseBoard",
+        "food": "cheeseBoard",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "sushiTray",
+        "food": "sushiTray",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "steakPack",
+        "food": "steakPack",
+        "w": 3,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "ice",
+        "food": "ice",
+        "w": 1,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "ice-2",
+        "food": "ice",
+        "w": 1,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "butter",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-2",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-3",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-4",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-5",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-6",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "dumpling",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-2",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      }
+    ],
+    "zones": {
+      "cold": {
+        "cols": 7,
+        "rows": 7,
+        "shelves": [
+          2,
+          4
+        ],
+        "blocked": []
+      },
+      "freezer": {
+        "cols": 6,
+        "rows": 4,
+        "shelves": [],
+        "blocked": []
+      }
+    },
+    "initial": [],
+    "goal": {
+      "type": "allPlaced"
+    },
+    "scoring": {
+      "threeMaxHints": 0,
+      "twoMaxHints": 2,
+      "conditions": [
+        {
+          "type": "stored",
+          "count": 6
+        }
+      ],
+      "threeMaxMoves": 27,
+      "twoMaxMoves": 33
+    },
+    "mechanics": {
+      "basket": {
+        "capacity": 3,
+        "innerW": 2,
+        "innerH": 1,
+        "allowedFoods": [
+          "pepper",
+          "mushrooms"
+        ]
+      }
+    },
+    "design": {
+      "theme": "节日派对",
+      "challenge": "两筐蔬菜和两碗沙拉：容器装满小菜，大碗保持独立空间。",
+      "targetDensity": 0.91,
+      "relief": false,
+      "coldDensity": 0.9183673469387755,
+      "freezerDensity": 0.9166666666666666
+    }
+  },
+  {
+    "id": 87,
+    "chapter": 9,
+    "chapterTitle": "节日派对",
+    "title": "甜甜圈派对",
+    "description": "甜甜圈盒可以叠，派对蛋糕不能叠；为两个蛋糕分别留位。",
+    "difficulty": 3,
+    "items": [
+      {
+        "id": "donutBox",
+        "food": "donutBox",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "donutBox-2",
+        "food": "donutBox",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "donutBox-3",
+        "food": "donutBox",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "partyCake",
+        "food": "partyCake",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "partyCake-2",
+        "food": "partyCake",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "drinkCase",
+        "food": "drinkCase",
+        "w": 3,
+        "h": 3,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese-2",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese-3",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "chocolateBar",
+        "food": "chocolateBar",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "chocolateBar-2",
+        "food": "chocolateBar",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "puffBox",
+        "food": "puffBox",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "puffBox-2",
+        "food": "puffBox",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "ice",
+        "food": "ice",
+        "w": 1,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "ice-2",
+        "food": "ice",
+        "w": 1,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "yeastSachet",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-2",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-3",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-4",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-5",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-6",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-7",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-8",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-9",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-10",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-11",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-12",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "dumpling",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      }
+    ],
+    "zones": {
+      "cold": {
+        "cols": 7,
+        "rows": 7,
+        "shelves": [
+          2,
+          4
+        ],
+        "blocked": []
+      },
+      "freezer": {
+        "cols": 6,
+        "rows": 4,
+        "shelves": [],
+        "blocked": []
+      }
+    },
+    "initial": [],
+    "goal": {
+      "type": "allPlaced"
+    },
+    "scoring": {
+      "threeMaxHints": 0,
+      "twoMaxHints": 2,
+      "conditions": [],
+      "threeMaxMoves": 33,
+      "twoMaxMoves": 39
+    },
+    "mechanics": {
+      "stack": {
+        "foods": [
+          "donutBox",
+          "creamCheese",
+          "chocolateBar"
+        ],
+        "max": 3
+      }
+    },
+    "design": {
+      "theme": "节日派对",
+      "challenge": "甜甜圈盒可以叠，派对蛋糕不能叠；为两个蛋糕分别留位。",
+      "targetDensity": 0.88,
+      "relief": true,
+      "coldDensity": 0.8979591836734694,
+      "freezerDensity": 0.9166666666666666
+    }
+  },
+  {
+    "id": 88,
+    "chapter": 9,
+    "chapterTitle": "节日派对",
+    "title": "节日大采购",
+    "description": "节日大采购：火鸡、披萨、水果篮同时入柜，调整隔板打通高层。",
+    "difficulty": 4,
+    "items": [
+      {
+        "id": "turkeyRoast",
+        "food": "turkeyRoast",
+        "w": 4,
+        "h": 3,
+        "zone": "cold"
+      },
+      {
+        "id": "basket",
+        "food": "basket",
+        "w": 3,
+        "h": 2,
+        "zone": "cold",
+        "container": true
+      },
+      {
+        "id": "kiwi",
+        "food": "kiwi",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "kiwi-2",
+        "food": "kiwi",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cherries",
+        "food": "cherries",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cherries-2",
+        "food": "cherries",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "pizzaBox",
+        "food": "pizzaBox",
+        "w": 4,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "pizzaBox-2",
+        "food": "pizzaBox",
+        "w": 4,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "drinkCase",
+        "food": "drinkCase",
+        "w": 3,
+        "h": 3,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseBoard",
+        "food": "cheeseBoard",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "sushiTray",
+        "food": "sushiTray",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "sushiTray-2",
+        "food": "sushiTray",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "prawnTray",
+        "food": "prawnTray",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "butter",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-2",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-3",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-4",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-5",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-6",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      }
+    ],
+    "zones": {
+      "cold": {
+        "cols": 7,
+        "rows": 7,
+        "shelves": [
+          2,
+          4
+        ],
+        "blocked": []
+      },
+      "freezer": {
+        "cols": 6,
+        "rows": 4,
+        "shelves": [],
+        "blocked": []
+      }
+    },
+    "initial": [
+      {
+        "id": "butter",
+        "rotation": 0,
+        "zone": "cold",
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "goal": {
+      "type": "allPlaced"
+    },
+    "scoring": {
+      "threeMaxHints": 0,
+      "twoMaxHints": 2,
+      "conditions": [
+        {
+          "type": "stored",
+          "count": 4
+        }
+      ],
+      "threeMaxMoves": 23,
+      "twoMaxMoves": 29
+    },
+    "mechanics": {
+      "stack": {
+        "foods": [
+          "pizzaBox"
+        ],
+        "max": 2
+      },
+      "basket": {
+        "capacity": 4,
+        "innerW": 2,
+        "innerH": 1,
+        "allowedFoods": [
+          "kiwi",
+          "cherries"
+        ]
+      }
+    },
+    "design": {
+      "theme": "节日派对",
+      "challenge": "节日大采购：火鸡、披萨、水果篮同时入柜，调整隔板打通高层。",
+      "targetDensity": 0.95,
+      "relief": false,
+      "coldDensity": 0.9591836734693877,
+      "freezerDensity": 1
+    },
+    "shelfOptions": [
+      [
+        2,
+        4
+      ],
+      [
+        3
+      ]
+    ],
+    "solutionRow": 3
+  },
+  {
+    "id": 89,
+    "chapter": 9,
+    "chapterTitle": "节日派对",
+    "title": "冰箱快爆了",
+    "description": "空间逼近极限：拼盘不能互叠，只有标明可叠的包装能合并占位。",
+    "difficulty": 4,
+    "items": [
+      {
+        "id": "turkeyRoast",
+        "food": "turkeyRoast",
+        "w": 4,
+        "h": 3,
+        "zone": "cold"
+      },
+      {
+        "id": "saladBowl",
+        "food": "saladBowl",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "partyCake",
+        "food": "partyCake",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "donutBox",
+        "food": "donutBox",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "donutBox-2",
+        "food": "donutBox",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices-2",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices-3",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese-2",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "sushiTray",
+        "food": "sushiTray",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "sushiTray-2",
+        "food": "sushiTray",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "puffBox",
+        "food": "puffBox",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "puffBox-2",
+        "food": "puffBox",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "yeastSachet",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-2",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-3",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-4",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-5",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-6",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-7",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-8",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-9",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-10",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-11",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-12",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-13",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      }
+    ],
+    "zones": {
+      "cold": {
+        "cols": 7,
+        "rows": 7,
+        "shelves": [
+          2,
+          4
+        ],
+        "blocked": []
+      },
+      "freezer": {
+        "cols": 6,
+        "rows": 4,
+        "shelves": [],
+        "blocked": []
+      }
+    },
+    "initial": [],
+    "goal": {
+      "type": "allPlaced"
+    },
+    "scoring": {
+      "threeMaxHints": 0,
+      "twoMaxHints": 2,
+      "conditions": [],
+      "threeMaxMoves": 31,
+      "twoMaxMoves": 37
+    },
+    "mechanics": {
+      "stack": {
+        "foods": [
+          "donutBox",
+          "cheeseSlices",
+          "creamCheese",
+          "puffBox"
+        ],
+        "max": 3
+      }
+    },
+    "design": {
+      "theme": "节日派对",
+      "challenge": "空间逼近极限：拼盘不能互叠，只有标明可叠的包装能合并占位。",
+      "targetDensity": 0.96,
+      "relief": false,
+      "coldDensity": 0.9795918367346939,
+      "freezerDensity": 1
+    },
+    "shelfOptions": [
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "solutionRow": 3
+  },
+  {
+    "id": 90,
+    "chapter": 9,
+    "chapterTitle": "节日派对",
+    "title": "派对收纳王",
+    "description": "派对章挑战：整层火鸡、双叠包装、蔬菜筐和冷冻拼盘一起规划。",
+    "difficulty": 5,
+    "items": [
+      {
+        "id": "crate",
+        "food": "crate",
+        "w": 3,
+        "h": 2,
+        "zone": "cold",
+        "container": true
+      },
+      {
+        "id": "mushrooms",
+        "food": "mushrooms",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "mushrooms-2",
+        "food": "mushrooms",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "mushrooms-3",
+        "food": "mushrooms",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "turkeyRoast",
+        "food": "turkeyRoast",
+        "w": 4,
+        "h": 3,
+        "zone": "cold"
+      },
+      {
+        "id": "drinkCase",
+        "food": "drinkCase",
+        "w": 3,
+        "h": 3,
+        "zone": "cold"
+      },
+      {
+        "id": "pizzaBox",
+        "food": "pizzaBox",
+        "w": 4,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "pizzaBox-2",
+        "food": "pizzaBox",
+        "w": 4,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "donutBox",
+        "food": "donutBox",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "donutBox-2",
+        "food": "donutBox",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseBoard",
+        "food": "cheeseBoard",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "sushiTray",
+        "food": "sushiTray",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "sushiTray-2",
+        "food": "sushiTray",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "puffBox",
+        "food": "puffBox",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "puffBox-2",
+        "food": "puffBox",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "butter",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-2",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      }
+    ],
+    "zones": {
+      "cold": {
+        "cols": 7,
+        "rows": 7,
+        "shelves": [
+          2,
+          4
+        ],
+        "blocked": []
+      },
+      "freezer": {
+        "cols": 6,
+        "rows": 4,
+        "shelves": [],
+        "blocked": []
+      }
+    },
+    "initial": [],
+    "goal": {
+      "type": "allPlaced"
+    },
+    "scoring": {
+      "threeMaxHints": 0,
+      "twoMaxHints": 2,
+      "conditions": [
+        {
+          "type": "stored",
+          "count": 3
+        }
+      ],
+      "threeMaxMoves": 19,
+      "twoMaxMoves": 25
+    },
+    "mechanics": {
+      "stack": {
+        "foods": [
+          "pizzaBox",
+          "donutBox",
+          "puffBox"
+        ],
+        "max": 2
+      },
+      "basket": {
+        "capacity": 3,
+        "innerW": 2,
+        "innerH": 1,
+        "allowedFoods": [
+          "pepper",
+          "mushrooms"
+        ]
+      }
+    },
+    "design": {
+      "theme": "节日派对",
+      "challenge": "派对章挑战：整层火鸡、双叠包装、蔬菜筐和冷冻拼盘一起规划。",
+      "targetDensity": 0.98,
+      "relief": false,
+      "coldDensity": 1,
+      "freezerDensity": 1
+    },
+    "shelfOptions": [
+      [
+        2,
+        4
+      ],
+      [
+        3
+      ]
+    ],
+    "solutionRow": 3
+  },
+  {
+    "id": 91,
+    "chapter": 10,
+    "chapterTitle": "终极收纳大师",
+    "title": "最后的挑战",
+    "description": "终章开场：礼盒和熟食分层，帝王蟹需要冷冻区完整大块空间。",
+    "difficulty": 3,
+    "items": [
+      {
+        "id": "fruitGift",
+        "food": "fruitGift",
+        "w": 4,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "festivalGift",
+        "food": "festivalGift",
+        "w": 3,
+        "h": 3,
+        "zone": "cold"
+      },
+      {
+        "id": "deliPlatter",
+        "food": "deliPlatter",
+        "w": 4,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese-2",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "nutTin",
+        "food": "nutTin",
+        "w": 2,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices-2",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "kingCrab",
+        "food": "kingCrab",
+        "w": 4,
+        "h": 3,
+        "zone": "freezer"
+      },
+      {
+        "id": "seafoodPlatter",
+        "food": "seafoodPlatter",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "yeastSachet",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-2",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-3",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-4",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-5",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-6",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-7",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-8",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "dumpling",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-2",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-3",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-4",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      }
+    ],
+    "zones": {
+      "cold": {
+        "cols": 7,
+        "rows": 7,
+        "shelves": [
+          2,
+          4
+        ],
+        "blocked": []
+      },
+      "freezer": {
+        "cols": 8,
+        "rows": 4,
+        "shelves": [],
+        "blocked": []
+      }
+    },
+    "initial": [],
+    "goal": {
+      "type": "allPlaced"
+    },
+    "scoring": {
+      "threeMaxHints": 0,
+      "twoMaxHints": 2,
+      "conditions": [],
+      "threeMaxMoves": 25,
+      "twoMaxMoves": 31
+    },
+    "mechanics": {
+      "stack": {
+        "foods": [
+          "creamCheese",
+          "cheeseSlices"
+        ],
+        "max": 2
+      }
+    },
+    "design": {
+      "theme": "终极收纳大师",
+      "challenge": "终章开场：礼盒和熟食分层，帝王蟹需要冷冻区完整大块空间。",
+      "targetDensity": 0.85,
+      "relief": false,
+      "coldDensity": 0.8571428571428571,
+      "freezerDensity": 0.875
+    }
+  },
+  {
+    "id": 92,
+    "chapter": 10,
+    "chapterTitle": "终极收纳大师",
+    "title": "冰箱空间大师",
+    "description": "双层生日蛋糕需要四格层高，先调隔板，再规划其余盒装食品。",
+    "difficulty": 3,
+    "items": [
+      {
+        "id": "birthdayTower",
+        "food": "birthdayTower",
+        "w": 3,
+        "h": 4,
+        "zone": "cold"
+      },
+      {
+        "id": "fruitGift",
+        "food": "fruitGift",
+        "w": 4,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "cookieBox",
+        "food": "cookieBox",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "cookieBox-2",
+        "food": "cookieBox",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese-2",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese-3",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "chocolateBar",
+        "food": "chocolateBar",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "chocolateBar-2",
+        "food": "chocolateBar",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "seafoodPlatter",
+        "food": "seafoodPlatter",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "seafoodPlatter-2",
+        "food": "seafoodPlatter",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "steakPack",
+        "food": "steakPack",
+        "w": 3,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "steakPack-2",
+        "food": "steakPack",
+        "w": 3,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "butter",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-2",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-3",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-4",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-5",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-6",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-7",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-8",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-9",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-10",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-11",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-12",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-13",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-14",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-15",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-16",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "dumpling",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-2",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-3",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-4",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "butter-17",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "freezer"
+      }
+    ],
+    "zones": {
+      "cold": {
+        "cols": 7,
+        "rows": 7,
+        "shelves": [
+          2,
+          4
+        ],
+        "blocked": []
+      },
+      "freezer": {
+        "cols": 8,
+        "rows": 4,
+        "shelves": [],
+        "blocked": []
+      }
+    },
+    "initial": [],
+    "goal": {
+      "type": "allPlaced"
+    },
+    "scoring": {
+      "threeMaxHints": 0,
+      "twoMaxHints": 2,
+      "conditions": [],
+      "threeMaxMoves": 38,
+      "twoMaxMoves": 44
+    },
+    "mechanics": {
+      "stack": {
+        "foods": [
+          "cookieBox",
+          "creamCheese",
+          "chocolateBar",
+          "steakPack"
+        ],
+        "max": 3
+      }
+    },
+    "design": {
+      "theme": "终极收纳大师",
+      "challenge": "双层生日蛋糕需要四格层高，先调隔板，再规划其余盒装食品。",
+      "targetDensity": 0.94,
+      "relief": false,
+      "coldDensity": 0.9591836734693877,
+      "freezerDensity": 0.96875
+    },
+    "shelfOptions": [
+      [
+        2,
+        4
+      ],
+      [
+        1,
+        5
+      ]
+    ],
+    "solutionRow": 1
+  },
+  {
+    "id": 93,
+    "chapter": 10,
+    "chapterTitle": "终极收纳大师",
+    "title": "冷藏室危机",
+    "description": "冷藏紧张，熟食拼盘不能叠；移动零散原料，把宽位让给拼盘。",
+    "difficulty": 3,
+    "items": [
+      {
+        "id": "festivalGift",
+        "food": "festivalGift",
+        "w": 3,
+        "h": 3,
+        "zone": "cold"
+      },
+      {
+        "id": "deliPlatter",
+        "food": "deliPlatter",
+        "w": 4,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "deliPlatter-2",
+        "food": "deliPlatter",
+        "w": 4,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices-2",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices-3",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "nutTin",
+        "food": "nutTin",
+        "w": 2,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese-2",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "kingCrab",
+        "food": "kingCrab",
+        "w": 4,
+        "h": 3,
+        "zone": "freezer"
+      },
+      {
+        "id": "seafoodPlatter",
+        "food": "seafoodPlatter",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "ice",
+        "food": "ice",
+        "w": 1,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "butter",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-2",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-3",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-4",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-5",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-6",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-7",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-8",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-9",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-10",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-11",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-12",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-13",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-14",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "dumpling",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-2",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-3",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-4",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "butter-15",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "freezer"
+      }
+    ],
+    "zones": {
+      "cold": {
+        "cols": 7,
+        "rows": 7,
+        "shelves": [
+          2,
+          4
+        ],
+        "blocked": []
+      },
+      "freezer": {
+        "cols": 8,
+        "rows": 4,
+        "shelves": [],
+        "blocked": []
+      }
+    },
+    "initial": [
+      {
+        "id": "butter",
+        "rotation": 0,
+        "zone": "cold",
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "goal": {
+      "type": "allPlaced"
+    },
+    "scoring": {
+      "threeMaxHints": 0,
+      "twoMaxHints": 2,
+      "conditions": [],
+      "threeMaxMoves": 34,
+      "twoMaxMoves": 40
+    },
+    "mechanics": {
+      "stack": {
+        "foods": [
+          "cheeseSlices",
+          "creamCheese"
+        ],
+        "max": 3
+      }
+    },
+    "design": {
+      "theme": "终极收纳大师",
+      "challenge": "冷藏紧张，熟食拼盘不能叠；移动零散原料，把宽位让给拼盘。",
+      "targetDensity": 0.96,
+      "relief": false,
+      "coldDensity": 0.9795918367346939,
+      "freezerDensity": 0.96875
+    }
+  },
+  {
+    "id": 94,
+    "chapter": 10,
+    "chapterTitle": "终极收纳大师",
+    "title": "冷冻室挑战",
+    "description": "冷冻区总规划：蟹盒与海鲜盘不能互叠，牛排最多三层叠放。",
+    "difficulty": 3,
+    "items": [
+      {
+        "id": "fruitGift",
+        "food": "fruitGift",
+        "w": 4,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "saladBowl",
+        "food": "saladBowl",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "donutBox",
+        "food": "donutBox",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "donutBox-2",
+        "food": "donutBox",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "waterPack",
+        "food": "waterPack",
+        "w": 4,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices-2",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "kingCrab",
+        "food": "kingCrab",
+        "w": 4,
+        "h": 3,
+        "zone": "freezer"
+      },
+      {
+        "id": "seafoodPlatter",
+        "food": "seafoodPlatter",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "steakPack",
+        "food": "steakPack",
+        "w": 3,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "steakPack-2",
+        "food": "steakPack",
+        "w": 3,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "steakPack-3",
+        "food": "steakPack",
+        "w": 3,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "butter",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-2",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-3",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-4",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-5",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-6",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-7",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-8",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-9",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-10",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-11",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-12",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-13",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-14",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-15",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-16",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "dumpling",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-2",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "butter-17",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "freezer"
+      }
+    ],
+    "zones": {
+      "cold": {
+        "cols": 7,
+        "rows": 7,
+        "shelves": [
+          2,
+          4
+        ],
+        "blocked": []
+      },
+      "freezer": {
+        "cols": 8,
+        "rows": 4,
+        "shelves": [],
+        "blocked": []
+      }
+    },
+    "initial": [],
+    "goal": {
+      "type": "allPlaced"
+    },
+    "scoring": {
+      "threeMaxHints": 0,
+      "twoMaxHints": 2,
+      "conditions": [],
+      "threeMaxMoves": 36,
+      "twoMaxMoves": 42
+    },
+    "mechanics": {
+      "stack": {
+        "foods": [
+          "steakPack",
+          "donutBox",
+          "cheeseSlices"
+        ],
+        "max": 3
+      }
+    },
+    "design": {
+      "theme": "终极收纳大师",
+      "challenge": "冷冻区总规划：蟹盒与海鲜盘不能互叠，牛排最多三层叠放。",
+      "targetDensity": 0.94,
+      "relief": true,
+      "coldDensity": 0.9591836734693877,
+      "freezerDensity": 0.96875
+    }
+  },
+  {
+    "id": 95,
+    "chapter": 10,
+    "chapterTitle": "终极收纳大师",
+    "title": "隔板大考验",
+    "description": "隔板考试：四格蛋糕与三格礼盒需要不同方向，调整前检查跨层食材。",
+    "difficulty": 4,
+    "items": [
+      {
+        "id": "birthdayTower",
+        "food": "birthdayTower",
+        "w": 3,
+        "h": 4,
+        "zone": "cold"
+      },
+      {
+        "id": "festivalGift",
+        "food": "festivalGift",
+        "w": 3,
+        "h": 3,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese-2",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese-3",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "chocolateBar",
+        "food": "chocolateBar",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "chocolateBar-2",
+        "food": "chocolateBar",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "chocolateBar-3",
+        "food": "chocolateBar",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cocoaTin",
+        "food": "cocoaTin",
+        "w": 1,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-2",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-3",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "seafoodPlatter",
+        "food": "seafoodPlatter",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "seafoodPlatter-2",
+        "food": "seafoodPlatter",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "puffBox",
+        "food": "puffBox",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "puffBox-2",
+        "food": "puffBox",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "butter",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-2",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-3",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-4",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-5",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-6",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-7",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-8",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-9",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-10",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-11",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-12",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-13",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-14",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-15",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-16",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "dumpling",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-2",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-3",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "butter-17",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "freezer"
+      }
+    ],
+    "zones": {
+      "cold": {
+        "cols": 7,
+        "rows": 7,
+        "shelves": [
+          2,
+          4
+        ],
+        "blocked": []
+      },
+      "freezer": {
+        "cols": 8,
+        "rows": 4,
+        "shelves": [],
+        "blocked": []
+      }
+    },
+    "initial": [],
+    "goal": {
+      "type": "allPlaced"
+    },
+    "scoring": {
+      "threeMaxHints": 0,
+      "twoMaxHints": 2,
+      "conditions": [],
+      "threeMaxMoves": 40,
+      "twoMaxMoves": 46
+    },
+    "mechanics": {
+      "stack": {
+        "foods": [
+          "creamCheese",
+          "chocolateBar",
+          "puffBox"
+        ],
+        "max": 3
+      }
+    },
+    "design": {
+      "theme": "终极收纳大师",
+      "challenge": "隔板考试：四格蛋糕与三格礼盒需要不同方向，调整前检查跨层食材。",
+      "targetDensity": 0.95,
+      "relief": false,
+      "coldDensity": 0.9591836734693877,
+      "freezerDensity": 0.96875
+    },
+    "shelfOptions": [
+      [
+        2,
+        4
+      ],
+      [
+        3
+      ]
+    ],
+    "solutionRow": 3
+  },
+  {
+    "id": 96,
+    "chapter": 10,
+    "chapterTitle": "终极收纳大师",
+    "title": "全能收纳",
+    "description": "双水果篮综合练习：装入小水果后，可整篮搬动，再安排礼盒。",
+    "difficulty": 4,
+    "items": [
+      {
+        "id": "basket",
+        "food": "basket",
+        "w": 3,
+        "h": 2,
+        "zone": "cold",
+        "container": true
+      },
+      {
+        "id": "basket-2",
+        "food": "basket",
+        "w": 3,
+        "h": 2,
+        "zone": "cold",
+        "container": true
+      },
+      {
+        "id": "kiwi",
+        "food": "kiwi",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "kiwi-2",
+        "food": "kiwi",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "kiwi-3",
+        "food": "kiwi",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "kiwi-4",
+        "food": "kiwi",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cherries",
+        "food": "cherries",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cherries-2",
+        "food": "cherries",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cherries-3",
+        "food": "cherries",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cherries-4",
+        "food": "cherries",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "fruitGift",
+        "food": "fruitGift",
+        "w": 4,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "festivalGift",
+        "food": "festivalGift",
+        "w": 3,
+        "h": 3,
+        "zone": "cold"
+      },
+      {
+        "id": "cookieBox",
+        "food": "cookieBox",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "cookieBox-2",
+        "food": "cookieBox",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices-2",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices-3",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "kingCrab",
+        "food": "kingCrab",
+        "w": 4,
+        "h": 3,
+        "zone": "freezer"
+      },
+      {
+        "id": "seafoodPlatter",
+        "food": "seafoodPlatter",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "butter",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-2",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-3",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-4",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-5",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "butter-6",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "dumpling",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-2",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-3",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-4",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "butter-7",
+        "food": "butter",
+        "w": 1,
+        "h": 1,
+        "zone": "freezer"
+      }
+    ],
+    "zones": {
+      "cold": {
+        "cols": 7,
+        "rows": 7,
+        "shelves": [
+          2,
+          4
+        ],
+        "blocked": []
+      },
+      "freezer": {
+        "cols": 8,
+        "rows": 4,
+        "shelves": [],
+        "blocked": []
+      }
+    },
+    "initial": [
+      {
+        "id": "butter",
+        "rotation": 0,
+        "zone": "cold",
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "goal": {
+      "type": "allPlaced"
+    },
+    "scoring": {
+      "threeMaxHints": 0,
+      "twoMaxHints": 2,
+      "conditions": [
+        {
+          "type": "stored",
+          "count": 8
+        }
+      ],
+      "threeMaxMoves": 33,
+      "twoMaxMoves": 39
+    },
+    "mechanics": {
+      "stack": {
+        "foods": [
+          "cookieBox",
+          "cheeseSlices"
+        ],
+        "max": 3
+      },
+      "basket": {
+        "capacity": 4,
+        "innerW": 2,
+        "innerH": 1,
+        "allowedFoods": [
+          "kiwi",
+          "cherries"
+        ]
+      }
+    },
+    "design": {
+      "theme": "终极收纳大师",
+      "challenge": "双水果篮综合练习：装入小水果后，可整篮搬动，再安排礼盒。",
+      "targetDensity": 0.89,
+      "relief": false,
+      "coldDensity": 0.8979591836734694,
+      "freezerDensity": 0.90625
+    }
+  },
+  {
+    "id": 97,
+    "chapter": 10,
+    "chapterTitle": "终极收纳大师",
+    "title": "超级大采购",
+    "description": "超级采购集合：保留蔬菜筐、大熟食盘和礼盒的独立位置。",
+    "difficulty": 3,
+    "items": [
+      {
+        "id": "crate",
+        "food": "crate",
+        "w": 3,
+        "h": 2,
+        "zone": "cold",
+        "container": true
+      },
+      {
+        "id": "mushrooms",
+        "food": "mushrooms",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "mushrooms-2",
+        "food": "mushrooms",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "mushrooms-3",
+        "food": "mushrooms",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "waterPack",
+        "food": "waterPack",
+        "w": 4,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "deliPlatter",
+        "food": "deliPlatter",
+        "w": 4,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "festivalGift",
+        "food": "festivalGift",
+        "w": 3,
+        "h": 3,
+        "zone": "cold"
+      },
+      {
+        "id": "tofuBag",
+        "food": "tofuBag",
+        "w": 2,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices-2",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices-3",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese-2",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "seafoodPlatter",
+        "food": "seafoodPlatter",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "seafoodPlatter-2",
+        "food": "seafoodPlatter",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "steakPack",
+        "food": "steakPack",
+        "w": 3,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "steakPack-2",
+        "food": "steakPack",
+        "w": 3,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "steakPack-3",
+        "food": "steakPack",
+        "w": 3,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "yeastSachet",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-2",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-3",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-4",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-5",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-6",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-7",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-8",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "dumpling",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-2",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-3",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-4",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-5",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      }
+    ],
+    "zones": {
+      "cold": {
+        "cols": 7,
+        "rows": 7,
+        "shelves": [
+          2,
+          4
+        ],
+        "blocked": []
+      },
+      "freezer": {
+        "cols": 8,
+        "rows": 4,
+        "shelves": [],
+        "blocked": []
+      }
+    },
+    "initial": [],
+    "goal": {
+      "type": "allPlaced"
+    },
+    "scoring": {
+      "threeMaxHints": 0,
+      "twoMaxHints": 2,
+      "conditions": [
+        {
+          "type": "stored",
+          "count": 3
+        }
+      ],
+      "threeMaxMoves": 36,
+      "twoMaxMoves": 42
+    },
+    "mechanics": {
+      "stack": {
+        "foods": [
+          "cheeseSlices",
+          "creamCheese",
+          "steakPack"
+        ],
+        "max": 3
+      },
+      "basket": {
+        "capacity": 3,
+        "innerW": 2,
+        "innerH": 1,
+        "allowedFoods": [
+          "pepper",
+          "mushrooms"
+        ]
+      }
+    },
+    "design": {
+      "theme": "终极收纳大师",
+      "challenge": "超级采购集合：保留蔬菜筐、大熟食盘和礼盒的独立位置。",
+      "targetDensity": 0.97,
+      "relief": true,
+      "coldDensity": 0.9795918367346939,
+      "freezerDensity": 1
+    }
+  },
+  {
+    "id": 98,
+    "chapter": 10,
+    "chapterTitle": "终极收纳大师",
+    "title": "极限空间",
+    "description": "极限层高与空间：四格蛋糕、礼盒、装满的水果篮和冷冻蟹盒。",
+    "difficulty": 4,
+    "items": [
+      {
+        "id": "birthdayTower",
+        "food": "birthdayTower",
+        "w": 3,
+        "h": 4,
+        "zone": "cold"
+      },
+      {
+        "id": "fruitGift",
+        "food": "fruitGift",
+        "w": 4,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "basket",
+        "food": "basket",
+        "w": 3,
+        "h": 2,
+        "zone": "cold",
+        "container": true
+      },
+      {
+        "id": "kiwi",
+        "food": "kiwi",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "kiwi-2",
+        "food": "kiwi",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cherries",
+        "food": "cherries",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cherries-2",
+        "food": "cherries",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cookieBox",
+        "food": "cookieBox",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "cookieBox-2",
+        "food": "cookieBox",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "chocolateBar",
+        "food": "chocolateBar",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "chocolateBar-2",
+        "food": "chocolateBar",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "chocolateBar-3",
+        "food": "chocolateBar",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "kingCrab",
+        "food": "kingCrab",
+        "w": 4,
+        "h": 3,
+        "zone": "freezer"
+      },
+      {
+        "id": "seafoodPlatter",
+        "food": "seafoodPlatter",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "steakPack",
+        "food": "steakPack",
+        "w": 3,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "steakPack-2",
+        "food": "steakPack",
+        "w": 3,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "yeastSachet",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-2",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-3",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-4",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-5",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-6",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-7",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-8",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-9",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-10",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-11",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-12",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-13",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-14",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "dumpling",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-2",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-3",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      }
+    ],
+    "zones": {
+      "cold": {
+        "cols": 7,
+        "rows": 7,
+        "shelves": [
+          2,
+          4
+        ],
+        "blocked": []
+      },
+      "freezer": {
+        "cols": 8,
+        "rows": 4,
+        "shelves": [],
+        "blocked": []
+      }
+    },
+    "initial": [],
+    "goal": {
+      "type": "allPlaced"
+    },
+    "scoring": {
+      "threeMaxHints": 0,
+      "twoMaxHints": 2,
+      "conditions": [
+        {
+          "type": "stored",
+          "count": 4
+        }
+      ],
+      "threeMaxMoves": 37,
+      "twoMaxMoves": 43
+    },
+    "mechanics": {
+      "stack": {
+        "foods": [
+          "cookieBox",
+          "chocolateBar",
+          "steakPack"
+        ],
+        "max": 3
+      },
+      "basket": {
+        "capacity": 4,
+        "innerW": 2,
+        "innerH": 1,
+        "allowedFoods": [
+          "kiwi",
+          "cherries"
+        ]
+      }
+    },
+    "design": {
+      "theme": "终极收纳大师",
+      "challenge": "极限层高与空间：四格蛋糕、礼盒、装满的水果篮和冷冻蟹盒。",
+      "targetDensity": 0.98,
+      "relief": false,
+      "coldDensity": 1,
+      "freezerDensity": 1
+    },
+    "shelfOptions": [
+      [
+        2,
+        4
+      ],
+      [
+        3
+      ]
+    ],
+    "solutionRow": 3
+  },
+  {
+    "id": 99,
+    "chapter": 10,
+    "chapterTitle": "终极收纳大师",
+    "title": "最后一格",
+    "description": "最后的空隙留给小袋原料；先移动挡路小件，再将每块空间利用好。",
+    "difficulty": 4,
+    "items": [
+      {
+        "id": "festivalGift",
+        "food": "festivalGift",
+        "w": 3,
+        "h": 3,
+        "zone": "cold"
+      },
+      {
+        "id": "deliPlatter",
+        "food": "deliPlatter",
+        "w": 4,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "saladBowl",
+        "food": "saladBowl",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "donutBox",
+        "food": "donutBox",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "donutBox-2",
+        "food": "donutBox",
+        "w": 3,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices-2",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices-3",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese-2",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese-3",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "kingCrab",
+        "food": "kingCrab",
+        "w": 4,
+        "h": 3,
+        "zone": "freezer"
+      },
+      {
+        "id": "seafoodPlatter",
+        "food": "seafoodPlatter",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "steakPack",
+        "food": "steakPack",
+        "w": 3,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "steakPack-2",
+        "food": "steakPack",
+        "w": 3,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "yeastSachet",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-2",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-3",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-4",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-5",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-6",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-7",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-8",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-9",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-10",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-11",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-12",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-13",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-14",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-15",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "dumpling",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-2",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-3",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      }
+    ],
+    "zones": {
+      "cold": {
+        "cols": 7,
+        "rows": 7,
+        "shelves": [
+          2,
+          4
+        ],
+        "blocked": []
+      },
+      "freezer": {
+        "cols": 8,
+        "rows": 4,
+        "shelves": [],
+        "blocked": []
+      }
+    },
+    "initial": [
+      {
+        "id": "yeastSachet",
+        "rotation": 0,
+        "zone": "cold",
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "goal": {
+      "type": "allPlaced"
+    },
+    "scoring": {
+      "threeMaxHints": 0,
+      "twoMaxHints": 2,
+      "conditions": [],
+      "threeMaxMoves": 36,
+      "twoMaxMoves": 42
+    },
+    "mechanics": {
+      "stack": {
+        "foods": [
+          "donutBox",
+          "cheeseSlices",
+          "creamCheese",
+          "steakPack"
+        ],
+        "max": 3
+      }
+    },
+    "design": {
+      "theme": "终极收纳大师",
+      "challenge": "最后的空隙留给小袋原料；先移动挡路小件，再将每块空间利用好。",
+      "targetDensity": 0.99,
+      "relief": false,
+      "coldDensity": 1,
+      "freezerDensity": 1
+    }
+  },
+  {
+    "id": 100,
+    "chapter": 10,
+    "chapterTitle": "终极收纳大师",
+    "title": "冰箱收纳大师",
+    "description": "最终挑战：调隔板安置双层蛋糕；蔬菜装筐、包装叠放、海鲜分区，完成百关收纳。",
+    "difficulty": 5,
+    "items": [
+      {
+        "id": "birthdayTower",
+        "food": "birthdayTower",
+        "w": 3,
+        "h": 4,
+        "zone": "cold"
+      },
+      {
+        "id": "crate",
+        "food": "crate",
+        "w": 3,
+        "h": 2,
+        "zone": "cold",
+        "container": true
+      },
+      {
+        "id": "mushrooms",
+        "food": "mushrooms",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "mushrooms-2",
+        "food": "mushrooms",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "mushrooms-3",
+        "food": "mushrooms",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "fruitGift",
+        "food": "fruitGift",
+        "w": 4,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "deliPlatter",
+        "food": "deliPlatter",
+        "w": 4,
+        "h": 2,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices-2",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "cheeseSlices-3",
+        "food": "cheeseSlices",
+        "w": 3,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese-2",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "creamCheese-3",
+        "food": "creamCheese",
+        "w": 2,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "kingCrab",
+        "food": "kingCrab",
+        "w": 4,
+        "h": 3,
+        "zone": "freezer"
+      },
+      {
+        "id": "seafoodPlatter",
+        "food": "seafoodPlatter",
+        "w": 4,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "steakPack",
+        "food": "steakPack",
+        "w": 3,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "steakPack-2",
+        "food": "steakPack",
+        "w": 3,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "steakPack-3",
+        "food": "steakPack",
+        "w": 3,
+        "h": 2,
+        "zone": "freezer"
+      },
+      {
+        "id": "yeastSachet",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-2",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-3",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-4",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-5",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-6",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-7",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-8",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-9",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "yeastSachet-10",
+        "food": "yeastSachet",
+        "w": 1,
+        "h": 1,
+        "zone": "cold"
+      },
+      {
+        "id": "dumpling",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-2",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      },
+      {
+        "id": "dumpling-3",
+        "food": "dumpling",
+        "w": 2,
+        "h": 1,
+        "zone": "freezer"
+      }
+    ],
+    "zones": {
+      "cold": {
+        "cols": 7,
+        "rows": 7,
+        "shelves": [
+          2,
+          4
+        ],
+        "blocked": []
+      },
+      "freezer": {
+        "cols": 8,
+        "rows": 4,
+        "shelves": [],
+        "blocked": []
+      }
+    },
+    "initial": [],
+    "goal": {
+      "type": "allPlaced"
+    },
+    "scoring": {
+      "threeMaxHints": 0,
+      "twoMaxHints": 2,
+      "conditions": [
+        {
+          "type": "stored",
+          "count": 3
+        }
+      ],
+      "threeMaxMoves": 33,
+      "twoMaxMoves": 39
+    },
+    "mechanics": {
+      "stack": {
+        "foods": [
+          "cheeseSlices",
+          "creamCheese",
+          "steakPack"
+        ],
+        "max": 3
+      },
+      "basket": {
+        "capacity": 3,
+        "innerW": 2,
+        "innerH": 1,
+        "allowedFoods": [
+          "pepper",
+          "mushrooms"
+        ]
+      }
+    },
+    "design": {
+      "theme": "终极收纳大师",
+      "challenge": "最终挑战：调隔板安置双层蛋糕；蔬菜装筐、包装叠放、海鲜分区，完成百关收纳。",
+      "targetDensity": 1,
+      "relief": false,
+      "coldDensity": 1,
+      "freezerDensity": 1
+    },
+    "shelfOptions": [
+      [
+        2,
+        4
+      ],
+      [
+        3
+      ]
+    ],
+    "solutionRow": 3
+  }
+]

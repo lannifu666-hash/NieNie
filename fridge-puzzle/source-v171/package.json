@@ -1,0 +1,10 @@
+{
+  "name": "fridge-puzzle-v171",
+  "version": "1.7.1",
+  "private": true,
+  "scripts": {
+    "build": "node tools/foods.cjs && node tools/rebalance.cjs && node tools/build.cjs",
+    "test": "node tools/validate.cjs && node tools/goal-tests.cjs && node tools/curve-check.cjs",
+    "test:browser": "node tools/browser-curve.mjs"
+  }
+}

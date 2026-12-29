@@ -1,0 +1,93 @@
+[
+  {
+    "id": "milk",
+    "zone": "cold",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "bagel",
+    "zone": "cold",
+    "x": 1,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "box",
+    "zone": "cold",
+    "x": 2,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "box-2",
+    "zone": "cold",
+    "x": 0,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "yogurt",
+    "zone": "cold",
+    "x": 2,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "apple",
+    "zone": "cold",
+    "x": 3,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "orange",
+    "zone": "cold",
+    "x": 0,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "orange-2",
+    "zone": "cold",
+    "x": 4,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "orange-3",
+    "zone": "cold",
+    "x": 0,
+    "y": 3,
+    "rotation": 0
+  },
+  {
+    "id": "fish",
+    "zone": "freezer",
+    "x": 0,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "dumpling",
+    "zone": "freezer",
+    "x": 3,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "ice",
+    "zone": "freezer",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "wontonBag",
+    "zone": "freezer",
+    "x": 1,
+    "y": 0,
+    "rotation": 0
+  }
+]

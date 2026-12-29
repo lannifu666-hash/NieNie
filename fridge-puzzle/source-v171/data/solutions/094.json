@@ -1,0 +1,219 @@
+[
+  {
+    "id": "fruitGift",
+    "zone": "cold",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "saladBowl",
+    "zone": "cold",
+    "x": 4,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "donutBox",
+    "zone": "cold",
+    "x": 4,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "donutBox-2",
+    "zone": "cold",
+    "x": 4,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "waterPack",
+    "zone": "cold",
+    "x": 0,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "cheeseSlices",
+    "zone": "cold",
+    "x": 0,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "cheeseSlices-2",
+    "zone": "cold",
+    "x": 0,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "kingCrab",
+    "zone": "freezer",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "seafoodPlatter",
+    "zone": "freezer",
+    "x": 4,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "steakPack",
+    "zone": "freezer",
+    "x": 4,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "steakPack-2",
+    "zone": "freezer",
+    "x": 4,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "steakPack-3",
+    "zone": "freezer",
+    "x": 4,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "butter",
+    "zone": "cold",
+    "x": 3,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "butter-2",
+    "zone": "cold",
+    "x": 4,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "butter-3",
+    "zone": "cold",
+    "x": 5,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "butter-4",
+    "zone": "cold",
+    "x": 6,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "butter-5",
+    "zone": "cold",
+    "x": 0,
+    "y": 5,
+    "rotation": 0
+  },
+  {
+    "id": "butter-6",
+    "zone": "cold",
+    "x": 1,
+    "y": 5,
+    "rotation": 0
+  },
+  {
+    "id": "butter-7",
+    "zone": "cold",
+    "x": 2,
+    "y": 5,
+    "rotation": 0
+  },
+  {
+    "id": "butter-8",
+    "zone": "cold",
+    "x": 3,
+    "y": 5,
+    "rotation": 0
+  },
+  {
+    "id": "butter-9",
+    "zone": "cold",
+    "x": 4,
+    "y": 5,
+    "rotation": 0
+  },
+  {
+    "id": "butter-10",
+    "zone": "cold",
+    "x": 5,
+    "y": 5,
+    "rotation": 0
+  },
+  {
+    "id": "butter-11",
+    "zone": "cold",
+    "x": 6,
+    "y": 5,
+    "rotation": 0
+  },
+  {
+    "id": "butter-12",
+    "zone": "cold",
+    "x": 0,
+    "y": 6,
+    "rotation": 0
+  },
+  {
+    "id": "butter-13",
+    "zone": "cold",
+    "x": 1,
+    "y": 6,
+    "rotation": 0
+  },
+  {
+    "id": "butter-14",
+    "zone": "cold",
+    "x": 2,
+    "y": 6,
+    "rotation": 0
+  },
+  {
+    "id": "butter-15",
+    "zone": "cold",
+    "x": 3,
+    "y": 6,
+    "rotation": 0
+  },
+  {
+    "id": "butter-16",
+    "zone": "cold",
+    "x": 4,
+    "y": 6,
+    "rotation": 0
+  },
+  {
+    "id": "dumpling",
+    "zone": "freezer",
+    "x": 0,
+    "y": 3,
+    "rotation": 0
+  },
+  {
+    "id": "dumpling-2",
+    "zone": "freezer",
+    "x": 2,
+    "y": 3,
+    "rotation": 0
+  },
+  {
+    "id": "butter-17",
+    "zone": "freezer",
+    "x": 7,
+    "y": 2,
+    "rotation": 0
+  }
+]

@@ -1,0 +1,156 @@
+[
+  {
+    "id": "cheeseSlices",
+    "zone": "cold",
+    "x": 0,
+    "y": 6,
+    "rotation": 0
+  },
+  {
+    "id": "cheeseSlices-2",
+    "zone": "cold",
+    "x": 0,
+    "y": 6,
+    "rotation": 0
+  },
+  {
+    "id": "cheeseSlices-3",
+    "zone": "cold",
+    "x": 0,
+    "y": 6,
+    "rotation": 0
+  },
+  {
+    "id": "cheeseSlices-4",
+    "zone": "cold",
+    "x": 3,
+    "y": 6,
+    "rotation": 0
+  },
+  {
+    "id": "cheeseSlices-5",
+    "zone": "cold",
+    "x": 3,
+    "y": 6,
+    "rotation": 0
+  },
+  {
+    "id": "cheeseSlices-6",
+    "zone": "cold",
+    "x": 3,
+    "y": 6,
+    "rotation": 0
+  },
+  {
+    "id": "waterPack",
+    "zone": "cold",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "duckEggs",
+    "zone": "cold",
+    "x": 2,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "tofuBag",
+    "zone": "cold",
+    "x": 4,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "nutTin",
+    "zone": "cold",
+    "x": 0,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "milk",
+    "zone": "cold",
+    "x": 2,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "apple",
+    "zone": "cold",
+    "x": 4,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "yogurt",
+    "zone": "cold",
+    "x": 0,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "prawnTray",
+    "zone": "freezer",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "steakPack",
+    "zone": "freezer",
+    "x": 0,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "steakPack-2",
+    "zone": "freezer",
+    "x": 3,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "butter",
+    "zone": "cold",
+    "x": 6,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "butter-2",
+    "zone": "cold",
+    "x": 6,
+    "y": 1,
+    "rotation": 0
+  },
+  {
+    "id": "butter-3",
+    "zone": "cold",
+    "x": 6,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "butter-4",
+    "zone": "cold",
+    "x": 6,
+    "y": 3,
+    "rotation": 0
+  },
+  {
+    "id": "butter-5",
+    "zone": "cold",
+    "x": 5,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "dumpling",
+    "zone": "freezer",
+    "x": 4,
+    "y": 0,
+    "rotation": 0
+  }
+]

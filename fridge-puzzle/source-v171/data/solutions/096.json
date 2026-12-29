@@ -1,0 +1,220 @@
+[
+  {
+    "id": "basket",
+    "zone": "cold",
+    "x": 4,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "basket-2",
+    "zone": "cold",
+    "x": 0,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "fruitGift",
+    "zone": "cold",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "festivalGift",
+    "zone": "cold",
+    "x": 0,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "cookieBox",
+    "zone": "cold",
+    "x": 3,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "cookieBox-2",
+    "zone": "cold",
+    "x": 3,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "cheeseSlices",
+    "zone": "cold",
+    "x": 3,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "cheeseSlices-2",
+    "zone": "cold",
+    "x": 3,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "cheeseSlices-3",
+    "zone": "cold",
+    "x": 3,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "kingCrab",
+    "zone": "freezer",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "seafoodPlatter",
+    "zone": "freezer",
+    "x": 4,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "cherries",
+    "zone": "cold",
+    "x": 4,
+    "y": 0,
+    "rotation": 0,
+    "containedIn": "basket"
+  },
+  {
+    "id": "cherries-2",
+    "zone": "cold",
+    "x": 4,
+    "y": 0,
+    "rotation": 0,
+    "containedIn": "basket"
+  },
+  {
+    "id": "cherries-3",
+    "zone": "cold",
+    "x": 4,
+    "y": 0,
+    "rotation": 0,
+    "containedIn": "basket"
+  },
+  {
+    "id": "cherries-4",
+    "zone": "cold",
+    "x": 4,
+    "y": 0,
+    "rotation": 0,
+    "containedIn": "basket"
+  },
+  {
+    "id": "kiwi",
+    "zone": "cold",
+    "x": 0,
+    "y": 2,
+    "rotation": 0,
+    "containedIn": "basket-2"
+  },
+  {
+    "id": "kiwi-2",
+    "zone": "cold",
+    "x": 0,
+    "y": 2,
+    "rotation": 0,
+    "containedIn": "basket-2"
+  },
+  {
+    "id": "kiwi-3",
+    "zone": "cold",
+    "x": 0,
+    "y": 2,
+    "rotation": 0,
+    "containedIn": "basket-2"
+  },
+  {
+    "id": "kiwi-4",
+    "zone": "cold",
+    "x": 0,
+    "y": 2,
+    "rotation": 0,
+    "containedIn": "basket-2"
+  },
+  {
+    "id": "butter",
+    "zone": "cold",
+    "x": 6,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "butter-2",
+    "zone": "cold",
+    "x": 6,
+    "y": 3,
+    "rotation": 0
+  },
+  {
+    "id": "butter-3",
+    "zone": "cold",
+    "x": 6,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "butter-4",
+    "zone": "cold",
+    "x": 3,
+    "y": 5,
+    "rotation": 0
+  },
+  {
+    "id": "butter-5",
+    "zone": "cold",
+    "x": 4,
+    "y": 5,
+    "rotation": 0
+  },
+  {
+    "id": "butter-6",
+    "zone": "cold",
+    "x": 5,
+    "y": 5,
+    "rotation": 0
+  },
+  {
+    "id": "dumpling",
+    "zone": "freezer",
+    "x": 4,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "dumpling-2",
+    "zone": "freezer",
+    "x": 6,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "dumpling-3",
+    "zone": "freezer",
+    "x": 0,
+    "y": 3,
+    "rotation": 0
+  },
+  {
+    "id": "dumpling-4",
+    "zone": "freezer",
+    "x": 2,
+    "y": 3,
+    "rotation": 0
+  },
+  {
+    "id": "butter-7",
+    "zone": "freezer",
+    "x": 4,
+    "y": 3,
+    "rotation": 0
+  }
+]

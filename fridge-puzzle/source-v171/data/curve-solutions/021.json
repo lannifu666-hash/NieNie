@@ -1,0 +1,111 @@
+[
+  {
+    "id": "strawberryBox",
+    "zone": "cold",
+    "x": 4,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "pineapple",
+    "zone": "cold",
+    "x": 1,
+    "y": 0,
+    "rotation": 90
+  },
+  {
+    "id": "dragonfruit",
+    "zone": "cold",
+    "x": 0,
+    "y": 2,
+    "rotation": 90
+  },
+  {
+    "id": "avocado",
+    "zone": "cold",
+    "x": 3,
+    "y": 6,
+    "rotation": 0
+  },
+  {
+    "id": "banana",
+    "zone": "cold",
+    "x": 0,
+    "y": 7,
+    "rotation": 0
+  },
+  {
+    "id": "grapes",
+    "zone": "cold",
+    "x": 4,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "melon",
+    "zone": "cold",
+    "x": 0,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "basket",
+    "zone": "cold",
+    "x": 3,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "buns",
+    "zone": "freezer",
+    "x": 1,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "fish",
+    "zone": "freezer",
+    "x": 1,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "iceSandwich",
+    "zone": "freezer",
+    "x": 0,
+    "y": 0,
+    "rotation": 90
+  },
+  {
+    "id": "cherries",
+    "zone": "cold",
+    "x": 3,
+    "y": 2,
+    "rotation": 0,
+    "containedIn": "basket"
+  },
+  {
+    "id": "cherries-2",
+    "zone": "cold",
+    "x": 3,
+    "y": 2,
+    "rotation": 0,
+    "containedIn": "basket"
+  },
+  {
+    "id": "kiwi",
+    "zone": "cold",
+    "x": 3,
+    "y": 2,
+    "rotation": 0,
+    "containedIn": "basket"
+  },
+  {
+    "id": "kiwi-2",
+    "zone": "cold",
+    "x": 3,
+    "y": 2,
+    "rotation": 0,
+    "containedIn": "basket"
+  }
+]

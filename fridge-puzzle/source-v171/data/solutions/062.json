@@ -1,0 +1,145 @@
+[
+  {
+    "id": "waterPack",
+    "zone": "cold",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "duckEggs",
+    "zone": "cold",
+    "x": 4,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "tofuBag",
+    "zone": "cold",
+    "x": 4,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "tofuBag-2",
+    "zone": "cold",
+    "x": 0,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "nutTin",
+    "zone": "cold",
+    "x": 2,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "nutTin-2",
+    "zone": "cold",
+    "x": 0,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "cheeseSlices",
+    "zone": "cold",
+    "x": 0,
+    "y": 6,
+    "rotation": 0
+  },
+  {
+    "id": "cheeseSlices-2",
+    "zone": "cold",
+    "x": 0,
+    "y": 6,
+    "rotation": 0
+  },
+  {
+    "id": "cheeseSlices-3",
+    "zone": "cold",
+    "x": 3,
+    "y": 6,
+    "rotation": 0
+  },
+  {
+    "id": "milk",
+    "zone": "cold",
+    "x": 2,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "crate",
+    "zone": "cold",
+    "x": 4,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "pepper-2",
+    "zone": "cold",
+    "x": 6,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "steakPack",
+    "zone": "freezer",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "steakPack-2",
+    "zone": "freezer",
+    "x": 3,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "shrimp",
+    "zone": "freezer",
+    "x": 0,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "mushrooms",
+    "zone": "cold",
+    "x": 4,
+    "y": 4,
+    "rotation": 0,
+    "containedIn": "crate"
+  },
+  {
+    "id": "mushrooms-2",
+    "zone": "cold",
+    "x": 4,
+    "y": 4,
+    "rotation": 0,
+    "containedIn": "crate"
+  },
+  {
+    "id": "pepper",
+    "zone": "cold",
+    "x": 4,
+    "y": 4,
+    "rotation": 0,
+    "containedIn": "crate"
+  },
+  {
+    "id": "dumpling",
+    "zone": "freezer",
+    "x": 3,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "butter",
+    "zone": "freezer",
+    "x": 5,
+    "y": 2,
+    "rotation": 0
+  }
+]

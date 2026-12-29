@@ -1,0 +1,173 @@
+{
+  "id": 11,
+  "chapter": 2,
+  "chapterTitle": "早餐时光",
+  "title": "晨光厨房",
+  "difficulty": 2,
+  "description": "蛋盒先留完整矩形，奶盒和长条包装围绕它安排。",
+  "zones": {
+    "cold": {
+      "cols": 6,
+      "rows": 8,
+      "shelves": [
+        2,
+        5
+      ],
+      "blocked": []
+    },
+    "freezer": {
+      "cols": 4,
+      "rows": 3,
+      "shelves": [
+        1
+      ],
+      "blocked": [
+        {
+          "x": 3,
+          "y": 2,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 3,
+          "y": 1,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 3,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        }
+      ]
+    }
+  },
+  "items": [
+    {
+      "id": "toast",
+      "food": "toast",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "toast-2",
+      "food": "toast",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "eggCarton",
+      "food": "eggCarton",
+      "w": 3,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "cream",
+      "food": "cream",
+      "w": 1,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "milk",
+      "food": "milk",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "yogurt",
+      "food": "yogurt",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "box",
+      "food": "box",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "cheese",
+      "food": "cheese",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "sandwich",
+      "food": "sandwich",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "bagel",
+      "food": "bagel",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "juice",
+      "food": "juice",
+      "w": 1,
+      "h": 3,
+      "zone": "cold"
+    },
+    {
+      "id": "box-2",
+      "food": "box",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "fish",
+      "food": "fish",
+      "w": 3,
+      "h": 1,
+      "zone": "freezer"
+    },
+    {
+      "id": "dumpling",
+      "food": "dumpling",
+      "w": 2,
+      "h": 1,
+      "zone": "freezer"
+    },
+    {
+      "id": "ice",
+      "food": "ice",
+      "w": 1,
+      "h": 2,
+      "zone": "freezer"
+    }
+  ],
+  "initial": [],
+  "goal": {
+    "type": "allPlaced",
+    "rules": []
+  },
+  "scoring": {
+    "threeMaxHints": 0,
+    "twoMaxHints": 2,
+    "threeMaxMoves": 21,
+    "twoMaxMoves": 26,
+    "conditions": []
+  },
+  "design": {
+    "revision": "curve-1",
+    "targetDensity": 0.8,
+    "coldDensity": 0.8125,
+    "freezerDensity": 0.7777777777777778,
+    "planningStage": "长条与空间预留",
+    "initialNeedsRelocation": false
+  }
+}

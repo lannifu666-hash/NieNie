@@ -1,0 +1,149 @@
+[
+  {
+    "id": "soy",
+    "zone": "cold",
+    "x": 5,
+    "y": 5,
+    "rotation": 0
+  },
+  {
+    "id": "soy-2",
+    "zone": "cold",
+    "x": 1,
+    "y": 3,
+    "rotation": 0
+  },
+  {
+    "id": "soy-3",
+    "zone": "cold",
+    "x": 4,
+    "y": 1,
+    "rotation": 0
+  },
+  {
+    "id": "soy-4",
+    "zone": "cold",
+    "x": 3,
+    "y": 6,
+    "rotation": 90
+  },
+  {
+    "id": "soy-5",
+    "zone": "cold",
+    "x": 1,
+    "y": 5,
+    "rotation": 0
+  },
+  {
+    "id": "tea",
+    "zone": "cold",
+    "x": 3,
+    "y": 3,
+    "rotation": 0
+  },
+  {
+    "id": "tea-2",
+    "zone": "cold",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "spark",
+    "zone": "cold",
+    "x": 2,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "spark-2",
+    "zone": "cold",
+    "x": 5,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "spark-3",
+    "zone": "cold",
+    "x": 3,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "sport",
+    "zone": "cold",
+    "x": 2,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "sport-2",
+    "zone": "cold",
+    "x": 0,
+    "y": 3,
+    "rotation": 0
+  },
+  {
+    "id": "coffee",
+    "zone": "cold",
+    "x": 4,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "coffee-2",
+    "zone": "cold",
+    "x": 2,
+    "y": 3,
+    "rotation": 0
+  },
+  {
+    "id": "coffee-3",
+    "zone": "cold",
+    "x": 6,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "coffee-4",
+    "zone": "cold",
+    "x": 0,
+    "y": 6,
+    "rotation": 0
+  },
+  {
+    "id": "milk",
+    "zone": "cold",
+    "x": 5,
+    "y": 3,
+    "rotation": 0
+  },
+  {
+    "id": "pizza",
+    "zone": "freezer",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "frozenBerries",
+    "zone": "freezer",
+    "x": 3,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "pops",
+    "zone": "freezer",
+    "x": 5,
+    "y": 0,
+    "rotation": 90
+  },
+  {
+    "id": "frozenPeas",
+    "zone": "freezer",
+    "x": 3,
+    "y": 2,
+    "rotation": 0
+  }
+]

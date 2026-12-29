@@ -1,0 +1,257 @@
+{
+  "id": 89,
+  "chapter": 9,
+  "chapterTitle": "节日派对",
+  "title": "冰箱快爆了",
+  "description": "空间逼近极限：拼盘不能互叠，只有标明可叠的包装能合并占位。",
+  "difficulty": 4,
+  "items": [
+    {
+      "id": "turkeyRoast",
+      "food": "turkeyRoast",
+      "w": 4,
+      "h": 3,
+      "zone": "cold"
+    },
+    {
+      "id": "saladBowl",
+      "food": "saladBowl",
+      "w": 3,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "partyCake",
+      "food": "partyCake",
+      "w": 3,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "donutBox",
+      "food": "donutBox",
+      "w": 3,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "donutBox-2",
+      "food": "donutBox",
+      "w": 3,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "cheeseSlices",
+      "food": "cheeseSlices",
+      "w": 3,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "cheeseSlices-2",
+      "food": "cheeseSlices",
+      "w": 3,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "cheeseSlices-3",
+      "food": "cheeseSlices",
+      "w": 3,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "creamCheese",
+      "food": "creamCheese",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "creamCheese-2",
+      "food": "creamCheese",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "sushiTray",
+      "food": "sushiTray",
+      "w": 4,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "sushiTray-2",
+      "food": "sushiTray",
+      "w": 4,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "puffBox",
+      "food": "puffBox",
+      "w": 4,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "puffBox-2",
+      "food": "puffBox",
+      "w": 4,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "yeastSachet",
+      "food": "yeastSachet",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "yeastSachet-2",
+      "food": "yeastSachet",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "yeastSachet-3",
+      "food": "yeastSachet",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "yeastSachet-4",
+      "food": "yeastSachet",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "yeastSachet-5",
+      "food": "yeastSachet",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "yeastSachet-6",
+      "food": "yeastSachet",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "yeastSachet-7",
+      "food": "yeastSachet",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "yeastSachet-8",
+      "food": "yeastSachet",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "yeastSachet-9",
+      "food": "yeastSachet",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "yeastSachet-10",
+      "food": "yeastSachet",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "yeastSachet-11",
+      "food": "yeastSachet",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "yeastSachet-12",
+      "food": "yeastSachet",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "yeastSachet-13",
+      "food": "yeastSachet",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    }
+  ],
+  "zones": {
+    "cold": {
+      "cols": 7,
+      "rows": 7,
+      "shelves": [
+        2,
+        4
+      ],
+      "blocked": []
+    },
+    "freezer": {
+      "cols": 6,
+      "rows": 4,
+      "shelves": [],
+      "blocked": []
+    }
+  },
+  "initial": [],
+  "goal": {
+    "type": "allPlaced"
+  },
+  "scoring": {
+    "threeMaxHints": 0,
+    "twoMaxHints": 2,
+    "conditions": [],
+    "threeMaxMoves": 31,
+    "twoMaxMoves": 37
+  },
+  "mechanics": {
+    "stack": {
+      "foods": [
+        "donutBox",
+        "cheeseSlices",
+        "creamCheese",
+        "puffBox"
+      ],
+      "max": 3
+    }
+  },
+  "design": {
+    "theme": "节日派对",
+    "challenge": "空间逼近极限：拼盘不能互叠，只有标明可叠的包装能合并占位。",
+    "targetDensity": 0.96,
+    "relief": false,
+    "coldDensity": 0.9795918367346939,
+    "freezerDensity": 1
+  },
+  "shelfOptions": [
+    [
+      2,
+      4
+    ],
+    [
+      3,
+      5
+    ]
+  ],
+  "solutionRow": 3
+}

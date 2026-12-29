@@ -1,0 +1,181 @@
+{
+  "id": 64,
+  "chapter": 7,
+  "chapterTitle": "家庭大采购",
+  "title": "冷藏补给",
+  "description": "轻松补给：先把挡路的小包装挪开，再整齐补入冷藏食品。",
+  "difficulty": 3,
+  "items": [
+    {
+      "id": "wholeHam",
+      "food": "wholeHam",
+      "w": 3,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "tofuBag",
+      "food": "tofuBag",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "tofuBag-2",
+      "food": "tofuBag",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "duckEggs",
+      "food": "duckEggs",
+      "w": 3,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "nutTin",
+      "food": "nutTin",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "nutTin-2",
+      "food": "nutTin",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "cheeseSlices",
+      "food": "cheeseSlices",
+      "w": 3,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "cheeseSlices-2",
+      "food": "cheeseSlices",
+      "w": 3,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "milk",
+      "food": "milk",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "cream",
+      "food": "cream",
+      "w": 1,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "box",
+      "food": "box",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "steakPack",
+      "food": "steakPack",
+      "w": 3,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "steakPack-2",
+      "food": "steakPack",
+      "w": 3,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "ice",
+      "food": "ice",
+      "w": 1,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "ice-2",
+      "food": "ice",
+      "w": 1,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "dumpling",
+      "food": "dumpling",
+      "w": 2,
+      "h": 1,
+      "zone": "freezer"
+    },
+    {
+      "id": "butter",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "freezer"
+    }
+  ],
+  "zones": {
+    "cold": {
+      "cols": 7,
+      "rows": 7,
+      "shelves": [
+        2,
+        4
+      ],
+      "blocked": []
+    },
+    "freezer": {
+      "cols": 6,
+      "rows": 4,
+      "shelves": [],
+      "blocked": []
+    }
+  },
+  "initial": [
+    {
+      "id": "cream",
+      "rotation": 0,
+      "zone": "cold",
+      "x": 0,
+      "y": 0
+    }
+  ],
+  "goal": {
+    "type": "allPlaced"
+  },
+  "scoring": {
+    "threeMaxHints": 0,
+    "twoMaxHints": 2,
+    "conditions": [],
+    "threeMaxMoves": 22,
+    "twoMaxMoves": 28
+  },
+  "mechanics": {
+    "stack": {
+      "foods": [
+        "cheeseSlices"
+      ],
+      "max": 2
+    }
+  },
+  "design": {
+    "theme": "家庭大采购",
+    "challenge": "轻松补给：先把挡路的小包装挪开，再整齐补入冷藏食品。",
+    "targetDensity": 0.78,
+    "relief": true,
+    "coldDensity": 0.7959183673469388,
+    "freezerDensity": 0.7916666666666666
+  }
+}

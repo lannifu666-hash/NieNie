@@ -1,0 +1,234 @@
+{
+  "id": 95,
+  "chapter": 10,
+  "chapterTitle": "终极收纳大师",
+  "title": "隔板大考验",
+  "description": "四格高蛋糕与礼盒要先调层高，再考虑原料叠放。同类包装最多叠3件；先调隔板为高包装留层。",
+  "difficulty": 4.83,
+  "items": [
+    {
+      "id": "birthdayTower",
+      "food": "birthdayTower",
+      "w": 3,
+      "h": 4,
+      "zone": "cold"
+    },
+    {
+      "id": "festivalGift",
+      "food": "festivalGift",
+      "w": 3,
+      "h": 3,
+      "zone": "cold"
+    },
+    {
+      "id": "creamCheese",
+      "food": "creamCheese",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "creamCheese-2",
+      "food": "creamCheese",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "creamCheese-3",
+      "food": "creamCheese",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "chocolateBar",
+      "food": "chocolateBar",
+      "w": 3,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "chocolateBar-2",
+      "food": "chocolateBar",
+      "w": 3,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "chocolateBar-3",
+      "food": "chocolateBar",
+      "w": 3,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "cocoaTin",
+      "food": "cocoaTin",
+      "w": 1,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "yeastSachet",
+      "food": "yeastSachet",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "yeastSachet-2",
+      "food": "yeastSachet",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "seafoodPlatter",
+      "food": "seafoodPlatter",
+      "w": 4,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "seafoodPlatter-2",
+      "food": "seafoodPlatter",
+      "w": 4,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "puffBox",
+      "food": "puffBox",
+      "w": 4,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "puffBox-2",
+      "food": "puffBox",
+      "w": 4,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "butter",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-2",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "iceCubeTray",
+      "food": "iceCubeTray",
+      "w": 3,
+      "h": 2,
+      "zone": "freezer"
+    }
+  ],
+  "zones": {
+    "cold": {
+      "cols": 6,
+      "rows": 6,
+      "shelves": [
+        2,
+        4
+      ],
+      "blocked": [
+        {
+          "x": 5,
+          "y": 5,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 5,
+          "y": 4,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 5,
+          "y": 3,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 5,
+          "y": 2,
+          "w": 1,
+          "h": 1
+        }
+      ]
+    },
+    "freezer": {
+      "cols": 8,
+      "rows": 4,
+      "shelves": [],
+      "blocked": [
+        {
+          "x": 7,
+          "y": 3,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 7,
+          "y": 2,
+          "w": 1,
+          "h": 1
+        }
+      ]
+    }
+  },
+  "initial": [],
+  "goal": {
+    "type": "allPlaced",
+    "rules": []
+  },
+  "scoring": {
+    "threeMaxHints": 0,
+    "twoMaxHints": 2,
+    "threeMaxMoves": 21,
+    "twoMaxMoves": 26,
+    "conditions": []
+  },
+  "mechanics": {
+    "stack": {
+      "foods": [
+        "creamCheese",
+        "chocolateBar",
+        "puffBox"
+      ],
+      "max": 3
+    }
+  },
+  "design": {
+    "theme": "终极收纳大师",
+    "challenge": "隔板考试：四格蛋糕与三格礼盒需要不同方向，调整前检查跨层食材。",
+    "targetDensity": 0.9932000000000001,
+    "relief": false,
+    "coldDensity": 1,
+    "freezerDensity": 1,
+    "revision": "curve-1",
+    "planningStage": "章节组合进阶",
+    "initialNeedsRelocation": false
+  },
+  "shelfOptions": [
+    [
+      2,
+      4
+    ],
+    [
+      3
+    ]
+  ],
+  "solutionRow": 3
+}

@@ -1,0 +1,250 @@
+{
+  "id": 34,
+  "chapter": 4,
+  "chapterTitle": "饮料补给站",
+  "title": "跑步后的补给",
+  "description": "运动补给需要留出随手取用的位置，再排满周围高瓶。先调隔板为高包装留层；咖啡罐右侧留出取用通道。",
+  "difficulty": 2.78,
+  "items": [
+    {
+      "id": "sport",
+      "food": "sport",
+      "w": 1,
+      "h": 3,
+      "zone": "cold",
+      "rotations": [
+        0
+      ]
+    },
+    {
+      "id": "sport-2",
+      "food": "sport",
+      "w": 1,
+      "h": 3,
+      "zone": "cold",
+      "rotations": [
+        0
+      ]
+    },
+    {
+      "id": "sport-3",
+      "food": "sport",
+      "w": 1,
+      "h": 3,
+      "zone": "cold",
+      "rotations": [
+        0
+      ]
+    },
+    {
+      "id": "sport-4",
+      "food": "sport",
+      "w": 1,
+      "h": 3,
+      "zone": "cold",
+      "rotations": [
+        0
+      ]
+    },
+    {
+      "id": "spark",
+      "food": "spark",
+      "w": 1,
+      "h": 3,
+      "zone": "cold",
+      "rotations": [
+        0
+      ]
+    },
+    {
+      "id": "spark-2",
+      "food": "spark",
+      "w": 1,
+      "h": 3,
+      "zone": "cold",
+      "rotations": [
+        0
+      ]
+    },
+    {
+      "id": "spark-3",
+      "food": "spark",
+      "w": 1,
+      "h": 3,
+      "zone": "cold",
+      "rotations": [
+        0
+      ]
+    },
+    {
+      "id": "soy",
+      "food": "soy",
+      "w": 1,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "soy-2",
+      "food": "soy",
+      "w": 1,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "soy-3",
+      "food": "soy",
+      "w": 1,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "coffee",
+      "food": "coffee",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "coffee-2",
+      "food": "coffee",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "coffee-3",
+      "food": "coffee",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "coffee-4",
+      "food": "coffee",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "box",
+      "food": "box",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "box-2",
+      "food": "box",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "tub",
+      "food": "tub",
+      "w": 2,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "iceSandwich",
+      "food": "iceSandwich",
+      "w": 3,
+      "h": 1,
+      "zone": "freezer"
+    },
+    {
+      "id": "dumpling",
+      "food": "dumpling",
+      "w": 2,
+      "h": 1,
+      "zone": "freezer"
+    },
+    {
+      "id": "iceCubeTray",
+      "food": "iceCubeTray",
+      "w": 3,
+      "h": 2,
+      "zone": "freezer"
+    }
+  ],
+  "zones": {
+    "cold": {
+      "cols": 5,
+      "rows": 8,
+      "shelves": [
+        2,
+        4
+      ],
+      "blocked": [
+        {
+          "x": 0,
+          "y": 7,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 0,
+          "y": 6,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 0,
+          "y": 5,
+          "w": 1,
+          "h": 1
+        }
+      ]
+    },
+    "freezer": {
+      "cols": 4,
+      "rows": 4,
+      "shelves": [
+        1
+      ],
+      "blocked": []
+    }
+  },
+  "initial": [],
+  "goal": {
+    "type": "allPlaced",
+    "rules": [
+      {
+        "type": "access",
+        "id": "coffee"
+      }
+    ]
+  },
+  "scoring": {
+    "threeMaxHints": 0,
+    "twoMaxHints": 2,
+    "threeMaxMoves": 26,
+    "twoMaxMoves": 31,
+    "conditions": [
+      {
+        "type": "adjacent",
+        "id": "iceCubeTray",
+        "other": "tub"
+      }
+    ]
+  },
+  "shelfOptions": [
+    [
+      2,
+      4
+    ],
+    [
+      3
+    ]
+  ],
+  "solutionRow": 3,
+  "design": {
+    "revision": "curve-1",
+    "targetDensity": 0.9414,
+    "coldDensity": 0.9459459459459459,
+    "freezerDensity": 0.9375,
+    "planningStage": "章节组合进阶",
+    "initialNeedsRelocation": false
+  }
+}

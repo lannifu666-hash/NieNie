@@ -1,0 +1,259 @@
+{
+  "id": 18,
+  "chapter": 2,
+  "chapterTitle": "早餐时光",
+  "title": "培根满冰箱",
+  "difficulty": 2.24,
+  "description": "三层吐司与长培根组合，分隔要求会影响空隙利用。同类包装最多叠3件；培根盒与奶油罐之间至少隔一格。",
+  "zones": {
+    "cold": {
+      "cols": 7,
+      "rows": 8,
+      "shelves": [
+        2,
+        4
+      ],
+      "blocked": [
+        {
+          "x": 6,
+          "y": 7,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 6,
+          "y": 6,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 6,
+          "y": 5,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 6,
+          "y": 4,
+          "w": 1,
+          "h": 1
+        }
+      ]
+    },
+    "freezer": {
+      "cols": 5,
+      "rows": 4,
+      "shelves": [
+        1
+      ],
+      "blocked": [
+        {
+          "x": 4,
+          "y": 3,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 4,
+          "y": 2,
+          "w": 1,
+          "h": 1
+        }
+      ]
+    }
+  },
+  "items": [
+    {
+      "id": "bacon",
+      "food": "bacon",
+      "w": 3,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "bacon-2",
+      "food": "bacon",
+      "w": 3,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "bacon-3",
+      "food": "bacon",
+      "w": 3,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "oats",
+      "food": "oats",
+      "w": 2,
+      "h": 3,
+      "zone": "cold"
+    },
+    {
+      "id": "oats-2",
+      "food": "oats",
+      "w": 2,
+      "h": 3,
+      "zone": "cold"
+    },
+    {
+      "id": "cream",
+      "food": "cream",
+      "w": 1,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "cream-2",
+      "food": "cream",
+      "w": 1,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "box",
+      "food": "box",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "box-2",
+      "food": "box",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "orange",
+      "food": "orange",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "orange-2",
+      "food": "orange",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "orange-3",
+      "food": "orange",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "orange-4",
+      "food": "orange",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "toast",
+      "food": "toast",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "toast-2",
+      "food": "toast",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "milk",
+      "food": "milk",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "eggCarton",
+      "food": "eggCarton",
+      "w": 3,
+      "h": 2,
+      "zone": "cold",
+      "rotations": [
+        0
+      ]
+    },
+    {
+      "id": "toast-3",
+      "food": "toast",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "wontonBag",
+      "food": "wontonBag",
+      "w": 3,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "shrimp",
+      "food": "shrimp",
+      "w": 3,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "fish",
+      "food": "fish",
+      "w": 3,
+      "h": 1,
+      "zone": "freezer"
+    }
+  ],
+  "initial": [],
+  "goal": {
+    "type": "allPlaced",
+    "rules": [
+      {
+        "type": "separate",
+        "ids": [
+          "bacon",
+          "cream"
+        ]
+      }
+    ]
+  },
+  "scoring": {
+    "threeMaxHints": 0,
+    "twoMaxHints": 2,
+    "threeMaxMoves": 27,
+    "twoMaxMoves": 32,
+    "conditions": [
+      {
+        "type": "adjacent",
+        "id": "fish",
+        "other": "wontonBag"
+      }
+    ]
+  },
+  "mechanics": {
+    "stack": {
+      "foods": [
+        "toast"
+      ],
+      "max": 3
+    }
+  },
+  "design": {
+    "revision": "curve-1",
+    "targetDensity": 0.9,
+    "coldDensity": 0.8653846153846154,
+    "freezerDensity": 0.8333333333333334,
+    "planningStage": "叠放教学与组合",
+    "initialNeedsRelocation": false
+  }
+}

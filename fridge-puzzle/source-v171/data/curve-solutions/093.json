@@ -1,0 +1,100 @@
+[
+  {
+    "id": "festivalGift",
+    "zone": "cold",
+    "x": 4,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "deliPlatter",
+    "zone": "cold",
+    "x": 1,
+    "y": 3,
+    "rotation": 0
+  },
+  {
+    "id": "deliPlatter-2",
+    "zone": "cold",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "cheeseSlices",
+    "zone": "cold",
+    "x": 1,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "cheeseSlices-2",
+    "zone": "cold",
+    "x": 1,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "cheeseSlices-3",
+    "zone": "cold",
+    "x": 1,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "nutTin",
+    "zone": "cold",
+    "x": 5,
+    "y": 3,
+    "rotation": 0
+  },
+  {
+    "id": "creamCheese",
+    "zone": "cold",
+    "x": 3,
+    "y": 5,
+    "rotation": 0
+  },
+  {
+    "id": "creamCheese-2",
+    "zone": "cold",
+    "x": 3,
+    "y": 5,
+    "rotation": 0
+  },
+  {
+    "id": "butter",
+    "zone": "cold",
+    "x": 6,
+    "y": 5,
+    "rotation": 0
+  },
+  {
+    "id": "butter-2",
+    "zone": "cold",
+    "x": 1,
+    "y": 5,
+    "rotation": 0
+  },
+  {
+    "id": "kingCrab",
+    "zone": "freezer",
+    "x": 0,
+    "y": 0,
+    "rotation": 90
+  },
+  {
+    "id": "seafoodPlatter",
+    "zone": "freezer",
+    "x": 3,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "wontonBag",
+    "zone": "freezer",
+    "x": 3,
+    "y": 2,
+    "rotation": 0
+  }
+]

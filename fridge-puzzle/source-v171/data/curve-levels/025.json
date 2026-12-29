@@ -1,0 +1,236 @@
+{
+  "id": 25,
+  "chapter": 3,
+  "chapterTitle": "水果大采购",
+  "title": "奇异果拼盘",
+  "difficulty": 2.47,
+  "description": "篮子只有四个名额，优先选择省空间的小果，再放大哈密瓜。每篮容量4件。",
+  "zones": {
+    "cold": {
+      "cols": 7,
+      "rows": 7,
+      "shelves": [
+        2,
+        5
+      ],
+      "blocked": [
+        {
+          "x": 6,
+          "y": 6,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 6,
+          "y": 5,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 6,
+          "y": 4,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 6,
+          "y": 3,
+          "w": 1,
+          "h": 1
+        }
+      ]
+    },
+    "freezer": {
+      "cols": 4,
+      "rows": 3,
+      "shelves": [
+        1
+      ],
+      "blocked": [
+        {
+          "x": 3,
+          "y": 2,
+          "w": 1,
+          "h": 1
+        }
+      ]
+    }
+  },
+  "items": [
+    {
+      "id": "kiwi",
+      "food": "kiwi",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "kiwi-2",
+      "food": "kiwi",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "kiwi-3",
+      "food": "kiwi",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "kiwi-4",
+      "food": "kiwi",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "cherries",
+      "food": "cherries",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "cherries-2",
+      "food": "cherries",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "avocado",
+      "food": "avocado",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "avocado-2",
+      "food": "avocado",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "dragonfruit",
+      "food": "dragonfruit",
+      "w": 2,
+      "h": 3,
+      "zone": "cold"
+    },
+    {
+      "id": "basket",
+      "food": "basket",
+      "w": 3,
+      "h": 2,
+      "zone": "cold",
+      "container": true
+    },
+    {
+      "id": "banana",
+      "food": "banana",
+      "w": 3,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "orange",
+      "food": "orange",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "orange-2",
+      "food": "orange",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "strawberryBox",
+      "food": "strawberryBox",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "melon",
+      "food": "melon",
+      "w": 3,
+      "h": 3,
+      "zone": "cold"
+    },
+    {
+      "id": "box",
+      "food": "box",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "tub",
+      "food": "tub",
+      "w": 2,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "iceSandwich",
+      "food": "iceSandwich",
+      "w": 3,
+      "h": 1,
+      "zone": "freezer"
+    },
+    {
+      "id": "dumpling",
+      "food": "dumpling",
+      "w": 2,
+      "h": 1,
+      "zone": "freezer"
+    }
+  ],
+  "initial": [],
+  "goal": {
+    "type": "allPlaced",
+    "rules": []
+  },
+  "scoring": {
+    "threeMaxHints": 0,
+    "twoMaxHints": 2,
+    "threeMaxMoves": 25,
+    "twoMaxMoves": 30,
+    "conditions": [
+      {
+        "type": "turned",
+        "count": 1
+      }
+    ]
+  },
+  "mechanics": {
+    "basket": {
+      "capacity": 4,
+      "innerW": 2,
+      "innerH": 1,
+      "allowedFoods": [
+        "kiwi",
+        "cherries"
+      ],
+      "fill": [
+        "kiwi",
+        "kiwi",
+        "cherries"
+      ]
+    }
+  },
+  "design": {
+    "revision": "curve-1",
+    "targetDensity": 0.935,
+    "coldDensity": 0.9333333333333333,
+    "freezerDensity": 0.8181818181818182,
+    "planningStage": "容器容量规划",
+    "initialNeedsRelocation": false
+  }
+}

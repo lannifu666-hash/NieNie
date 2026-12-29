@@ -1,0 +1,128 @@
+[
+  {
+    "id": "birthdayTower",
+    "zone": "cold",
+    "x": 1,
+    "y": 0,
+    "rotation": 90
+  },
+  {
+    "id": "festivalGift",
+    "zone": "cold",
+    "x": 0,
+    "y": 3,
+    "rotation": 0
+  },
+  {
+    "id": "creamCheese",
+    "zone": "cold",
+    "x": 5,
+    "y": 0,
+    "rotation": 90
+  },
+  {
+    "id": "creamCheese-2",
+    "zone": "cold",
+    "x": 5,
+    "y": 0,
+    "rotation": 90
+  },
+  {
+    "id": "creamCheese-3",
+    "zone": "cold",
+    "x": 5,
+    "y": 0,
+    "rotation": 90
+  },
+  {
+    "id": "chocolateBar",
+    "zone": "cold",
+    "x": 3,
+    "y": 3,
+    "rotation": 90
+  },
+  {
+    "id": "chocolateBar-2",
+    "zone": "cold",
+    "x": 3,
+    "y": 3,
+    "rotation": 90
+  },
+  {
+    "id": "chocolateBar-3",
+    "zone": "cold",
+    "x": 3,
+    "y": 3,
+    "rotation": 90
+  },
+  {
+    "id": "cocoaTin",
+    "zone": "cold",
+    "x": 4,
+    "y": 3,
+    "rotation": 0
+  },
+  {
+    "id": "yeastSachet",
+    "zone": "cold",
+    "x": 4,
+    "y": 5,
+    "rotation": 0
+  },
+  {
+    "id": "yeastSachet-2",
+    "zone": "cold",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "butter",
+    "zone": "cold",
+    "x": 0,
+    "y": 1,
+    "rotation": 0
+  },
+  {
+    "id": "butter-2",
+    "zone": "cold",
+    "x": 0,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "seafoodPlatter",
+    "zone": "freezer",
+    "x": 3,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "seafoodPlatter-2",
+    "zone": "freezer",
+    "x": 4,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "puffBox",
+    "zone": "freezer",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "puffBox-2",
+    "zone": "freezer",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "iceCubeTray",
+    "zone": "freezer",
+    "x": 0,
+    "y": 2,
+    "rotation": 0
+  }
+]

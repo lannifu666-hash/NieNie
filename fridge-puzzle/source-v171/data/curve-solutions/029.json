@@ -1,0 +1,149 @@
+[
+  {
+    "id": "melon",
+    "zone": "cold",
+    "x": 3,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "pineapple",
+    "zone": "cold",
+    "x": 3,
+    "y": 0,
+    "rotation": 90
+  },
+  {
+    "id": "dragonfruit",
+    "zone": "cold",
+    "x": 1,
+    "y": 2,
+    "rotation": 90
+  },
+  {
+    "id": "kiwi",
+    "zone": "cold",
+    "x": 0,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "kiwi-2",
+    "zone": "cold",
+    "x": 0,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "kiwi-3",
+    "zone": "cold",
+    "x": 4,
+    "y": 7,
+    "rotation": 0
+  },
+  {
+    "id": "kiwi-4",
+    "zone": "cold",
+    "x": 2,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "cherries",
+    "zone": "cold",
+    "x": 4,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "cherries-2",
+    "zone": "cold",
+    "x": 0,
+    "y": 1,
+    "rotation": 0
+  },
+  {
+    "id": "cherries-3",
+    "zone": "cold",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "cherries-4",
+    "zone": "cold",
+    "x": 2,
+    "y": 6,
+    "rotation": 90
+  },
+  {
+    "id": "toast",
+    "zone": "cold",
+    "x": 4,
+    "y": 3,
+    "rotation": 0
+  },
+  {
+    "id": "toast-2",
+    "zone": "cold",
+    "x": 4,
+    "y": 3,
+    "rotation": 0
+  },
+  {
+    "id": "toast-3",
+    "zone": "cold",
+    "x": 4,
+    "y": 3,
+    "rotation": 0
+  },
+  {
+    "id": "orange",
+    "zone": "cold",
+    "x": 0,
+    "y": 3,
+    "rotation": 0
+  },
+  {
+    "id": "orange-2",
+    "zone": "cold",
+    "x": 2,
+    "y": 1,
+    "rotation": 0
+  },
+  {
+    "id": "avocado",
+    "zone": "cold",
+    "x": 1,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "avocado-2",
+    "zone": "cold",
+    "x": 0,
+    "y": 6,
+    "rotation": 0
+  },
+  {
+    "id": "fish",
+    "zone": "freezer",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "dumpling",
+    "zone": "freezer",
+    "x": 0,
+    "y": 1,
+    "rotation": 0
+  },
+  {
+    "id": "ice",
+    "zone": "freezer",
+    "x": 1,
+    "y": 2,
+    "rotation": 90
+  }
+]

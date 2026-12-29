@@ -1,0 +1,250 @@
+{
+  "id": 30,
+  "chapter": 3,
+  "chapterTitle": "水果大采购",
+  "title": "水果收纳王",
+  "difficulty": 2.64,
+  "description": "章节挑战。水果章挑战：双篮容量、三层叠放、旋转与重新腾挪一起使用。同类包装最多叠3件；每篮容量4件；先移动挡住大件的已放小包装。",
+  "zones": {
+    "cold": {
+      "cols": 7,
+      "rows": 7,
+      "shelves": [
+        3
+      ],
+      "blocked": []
+    },
+    "freezer": {
+      "cols": 4,
+      "rows": 3,
+      "shelves": [],
+      "blocked": []
+    }
+  },
+  "items": [
+    {
+      "id": "basket",
+      "food": "basket",
+      "w": 3,
+      "h": 2,
+      "zone": "cold",
+      "container": true
+    },
+    {
+      "id": "basket-2",
+      "food": "basket",
+      "w": 3,
+      "h": 2,
+      "zone": "cold",
+      "container": true
+    },
+    {
+      "id": "melon",
+      "food": "melon",
+      "w": 3,
+      "h": 3,
+      "zone": "cold"
+    },
+    {
+      "id": "pineapple",
+      "food": "pineapple",
+      "w": 2,
+      "h": 3,
+      "zone": "cold"
+    },
+    {
+      "id": "dragonfruit",
+      "food": "dragonfruit",
+      "w": 2,
+      "h": 3,
+      "zone": "cold"
+    },
+    {
+      "id": "strawberryBox",
+      "food": "strawberryBox",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "toast",
+      "food": "toast",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "kiwi",
+      "food": "kiwi",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "kiwi-2",
+      "food": "kiwi",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "kiwi-3",
+      "food": "kiwi",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "kiwi-4",
+      "food": "kiwi",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "cherries",
+      "food": "cherries",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "cherries-2",
+      "food": "cherries",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "cherries-3",
+      "food": "cherries",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "cherries-4",
+      "food": "cherries",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "juice",
+      "food": "juice",
+      "w": 1,
+      "h": 3,
+      "zone": "cold"
+    },
+    {
+      "id": "avocado",
+      "food": "avocado",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "orange",
+      "food": "orange",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "toast-2",
+      "food": "toast",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "toast-3",
+      "food": "toast",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "buns",
+      "food": "buns",
+      "w": 2,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "fish",
+      "food": "fish",
+      "w": 3,
+      "h": 1,
+      "zone": "freezer"
+    },
+    {
+      "id": "iceSandwich",
+      "food": "iceSandwich",
+      "w": 3,
+      "h": 1,
+      "zone": "freezer"
+    }
+  ],
+  "initial": [
+    {
+      "id": "orange",
+      "zone": "cold",
+      "rotation": 0,
+      "x": 4,
+      "y": 3
+    }
+  ],
+  "goal": {
+    "type": "allPlaced",
+    "rules": []
+  },
+  "scoring": {
+    "threeMaxHints": 0,
+    "twoMaxHints": 2,
+    "threeMaxMoves": 30,
+    "twoMaxMoves": 35,
+    "conditions": [
+      {
+        "type": "adjacent",
+        "id": "iceSandwich",
+        "other": "buns"
+      }
+    ]
+  },
+  "mechanics": {
+    "basket": {
+      "capacity": 4,
+      "innerW": 2,
+      "innerH": 1,
+      "allowedFoods": [
+        "kiwi",
+        "cherries"
+      ],
+      "fill": [
+        "kiwi",
+        "cherries",
+        "kiwi",
+        "cherries",
+        "kiwi",
+        "cherries",
+        "kiwi",
+        "cherries"
+      ]
+    },
+    "stack": {
+      "foods": [
+        "toast"
+      ],
+      "max": 3
+    }
+  },
+  "design": {
+    "revision": "curve-1",
+    "targetDensity": 0.96,
+    "coldDensity": 0.9591836734693877,
+    "freezerDensity": 0.8333333333333334,
+    "planningStage": "叠放容器综合",
+    "initialNeedsRelocation": true
+  }
+}

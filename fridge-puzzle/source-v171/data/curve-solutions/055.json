@@ -1,0 +1,135 @@
+[
+  {
+    "id": "pepper",
+    "zone": "cold",
+    "x": 0,
+    "y": 5,
+    "rotation": 0
+  },
+  {
+    "id": "pepper-2",
+    "zone": "cold",
+    "x": 0,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "pepper-3",
+    "zone": "cold",
+    "x": 2,
+    "y": 3,
+    "rotation": 0
+  },
+  {
+    "id": "pepper-4",
+    "zone": "cold",
+    "x": 0,
+    "y": 6,
+    "rotation": 0
+  },
+  {
+    "id": "pepper-5",
+    "zone": "cold",
+    "x": 2,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "mushrooms",
+    "zone": "cold",
+    "x": 5,
+    "y": 5,
+    "rotation": 90
+  },
+  {
+    "id": "mushrooms-2",
+    "zone": "cold",
+    "x": 5,
+    "y": 0,
+    "rotation": 90
+  },
+  {
+    "id": "mushrooms-3",
+    "zone": "cold",
+    "x": 3,
+    "y": 3,
+    "rotation": 90
+  },
+  {
+    "id": "cabbage",
+    "zone": "cold",
+    "x": 4,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "cabbage-2",
+    "zone": "cold",
+    "x": 2,
+    "y": 0,
+    "rotation": 90
+  },
+  {
+    "id": "cucumber",
+    "zone": "cold",
+    "x": 1,
+    "y": 5,
+    "rotation": 90
+  },
+  {
+    "id": "cucumber-2",
+    "zone": "cold",
+    "x": 1,
+    "y": 6,
+    "rotation": 90
+  },
+  {
+    "id": "corn",
+    "zone": "cold",
+    "x": 1,
+    "y": 2,
+    "rotation": 90
+  },
+  {
+    "id": "avocado",
+    "zone": "cold",
+    "x": 0,
+    "y": 3,
+    "rotation": 0
+  },
+  {
+    "id": "tomato",
+    "zone": "cold",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "pizza",
+    "zone": "freezer",
+    "x": 3,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "fries",
+    "zone": "freezer",
+    "x": 0,
+    "y": 0,
+    "rotation": 90
+  },
+  {
+    "id": "mackerelPack",
+    "zone": "freezer",
+    "x": 2,
+    "y": 3,
+    "rotation": 0
+  },
+  {
+    "id": "frozenPeas",
+    "zone": "freezer",
+    "x": 0,
+    "y": 2,
+    "rotation": 0
+  }
+]

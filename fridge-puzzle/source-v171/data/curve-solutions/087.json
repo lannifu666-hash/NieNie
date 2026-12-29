@@ -1,0 +1,114 @@
+[
+  {
+    "id": "donutBox",
+    "zone": "cold",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "donutBox-2",
+    "zone": "cold",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "donutBox-3",
+    "zone": "cold",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "partyCake",
+    "zone": "cold",
+    "x": 3,
+    "y": 0,
+    "rotation": 90
+  },
+  {
+    "id": "partyCake-2",
+    "zone": "cold",
+    "x": 3,
+    "y": 3,
+    "rotation": 90
+  },
+  {
+    "id": "drinkCase",
+    "zone": "cold",
+    "x": 0,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "creamCheese",
+    "zone": "cold",
+    "x": 0,
+    "y": 3,
+    "rotation": 0
+  },
+  {
+    "id": "creamCheese-2",
+    "zone": "cold",
+    "x": 0,
+    "y": 3,
+    "rotation": 0
+  },
+  {
+    "id": "creamCheese-3",
+    "zone": "cold",
+    "x": 0,
+    "y": 3,
+    "rotation": 0
+  },
+  {
+    "id": "chocolateBar",
+    "zone": "cold",
+    "x": 0,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "chocolateBar-2",
+    "zone": "cold",
+    "x": 0,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "yeastSachet",
+    "zone": "cold",
+    "x": 3,
+    "y": 6,
+    "rotation": 0
+  },
+  {
+    "id": "yeastSachet-2",
+    "zone": "cold",
+    "x": 2,
+    "y": 3,
+    "rotation": 0
+  },
+  {
+    "id": "puffBox",
+    "zone": "freezer",
+    "x": 0,
+    "y": 0,
+    "rotation": 90
+  },
+  {
+    "id": "puffBox-2",
+    "zone": "freezer",
+    "x": 2,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "wontonBag",
+    "zone": "freezer",
+    "x": 2,
+    "y": 2,
+    "rotation": 0
+  }
+]

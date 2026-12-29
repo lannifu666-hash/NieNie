@@ -1,0 +1,280 @@
+{
+  "id": 93,
+  "chapter": 10,
+  "chapterTitle": "终极收纳大师",
+  "title": "冷藏室危机",
+  "description": "冷藏紧张，熟食拼盘不能叠；移动零散原料，把宽位让给拼盘。",
+  "difficulty": 3,
+  "items": [
+    {
+      "id": "festivalGift",
+      "food": "festivalGift",
+      "w": 3,
+      "h": 3,
+      "zone": "cold"
+    },
+    {
+      "id": "deliPlatter",
+      "food": "deliPlatter",
+      "w": 4,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "deliPlatter-2",
+      "food": "deliPlatter",
+      "w": 4,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "cheeseSlices",
+      "food": "cheeseSlices",
+      "w": 3,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "cheeseSlices-2",
+      "food": "cheeseSlices",
+      "w": 3,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "cheeseSlices-3",
+      "food": "cheeseSlices",
+      "w": 3,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "nutTin",
+      "food": "nutTin",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "creamCheese",
+      "food": "creamCheese",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "creamCheese-2",
+      "food": "creamCheese",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "kingCrab",
+      "food": "kingCrab",
+      "w": 4,
+      "h": 3,
+      "zone": "freezer"
+    },
+    {
+      "id": "seafoodPlatter",
+      "food": "seafoodPlatter",
+      "w": 4,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "ice",
+      "food": "ice",
+      "w": 1,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "butter",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-2",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-3",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-4",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-5",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-6",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-7",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-8",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-9",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-10",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-11",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-12",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-13",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-14",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "dumpling",
+      "food": "dumpling",
+      "w": 2,
+      "h": 1,
+      "zone": "freezer"
+    },
+    {
+      "id": "dumpling-2",
+      "food": "dumpling",
+      "w": 2,
+      "h": 1,
+      "zone": "freezer"
+    },
+    {
+      "id": "dumpling-3",
+      "food": "dumpling",
+      "w": 2,
+      "h": 1,
+      "zone": "freezer"
+    },
+    {
+      "id": "dumpling-4",
+      "food": "dumpling",
+      "w": 2,
+      "h": 1,
+      "zone": "freezer"
+    },
+    {
+      "id": "butter-15",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "freezer"
+    }
+  ],
+  "zones": {
+    "cold": {
+      "cols": 7,
+      "rows": 7,
+      "shelves": [
+        2,
+        4
+      ],
+      "blocked": []
+    },
+    "freezer": {
+      "cols": 8,
+      "rows": 4,
+      "shelves": [],
+      "blocked": []
+    }
+  },
+  "initial": [
+    {
+      "id": "butter",
+      "rotation": 0,
+      "zone": "cold",
+      "x": 0,
+      "y": 0
+    }
+  ],
+  "goal": {
+    "type": "allPlaced"
+  },
+  "scoring": {
+    "threeMaxHints": 0,
+    "twoMaxHints": 2,
+    "conditions": [],
+    "threeMaxMoves": 34,
+    "twoMaxMoves": 40
+  },
+  "mechanics": {
+    "stack": {
+      "foods": [
+        "cheeseSlices",
+        "creamCheese"
+      ],
+      "max": 3
+    }
+  },
+  "design": {
+    "theme": "终极收纳大师",
+    "challenge": "冷藏紧张，熟食拼盘不能叠；移动零散原料，把宽位让给拼盘。",
+    "targetDensity": 0.96,
+    "relief": false,
+    "coldDensity": 0.9795918367346939,
+    "freezerDensity": 0.96875
+  }
+}

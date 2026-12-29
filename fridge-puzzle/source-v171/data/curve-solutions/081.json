@@ -1,0 +1,72 @@
+[
+  {
+    "id": "turkeyRoast",
+    "zone": "cold",
+    "x": 3,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "saladBowl",
+    "zone": "cold",
+    "x": 1,
+    "y": 0,
+    "rotation": 90
+  },
+  {
+    "id": "drinkCase",
+    "zone": "cold",
+    "x": 0,
+    "y": 3,
+    "rotation": 0
+  },
+  {
+    "id": "cheeseBoard",
+    "zone": "cold",
+    "x": 3,
+    "y": 3,
+    "rotation": 90
+  },
+  {
+    "id": "donutBox",
+    "zone": "cold",
+    "x": 5,
+    "y": 3,
+    "rotation": 90
+  },
+  {
+    "id": "creamCheese",
+    "zone": "cold",
+    "x": 0,
+    "y": 0,
+    "rotation": 90
+  },
+  {
+    "id": "creamCheese-2",
+    "zone": "cold",
+    "x": 0,
+    "y": 0,
+    "rotation": 90
+  },
+  {
+    "id": "sushiTray",
+    "zone": "freezer",
+    "x": 0,
+    "y": 0,
+    "rotation": 90
+  },
+  {
+    "id": "fish",
+    "zone": "freezer",
+    "x": 2,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "wontonBag",
+    "zone": "freezer",
+    "x": 2,
+    "y": 1,
+    "rotation": 90
+  }
+]

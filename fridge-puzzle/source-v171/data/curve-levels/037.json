@@ -1,0 +1,230 @@
+{
+  "id": 37,
+  "chapter": 4,
+  "chapterTitle": "饮料补给站",
+  "title": "阳台微风",
+  "description": "稍微放缓节奏，复习高瓶留列与矮罐填空。先调隔板为高包装留层。",
+  "difficulty": 2.88,
+  "items": [
+    {
+      "id": "spark",
+      "food": "spark",
+      "w": 1,
+      "h": 3,
+      "zone": "cold",
+      "rotations": [
+        0
+      ]
+    },
+    {
+      "id": "spark-2",
+      "food": "spark",
+      "w": 1,
+      "h": 3,
+      "zone": "cold",
+      "rotations": [
+        0
+      ]
+    },
+    {
+      "id": "sport",
+      "food": "sport",
+      "w": 1,
+      "h": 3,
+      "zone": "cold",
+      "rotations": [
+        0
+      ]
+    },
+    {
+      "id": "tea",
+      "food": "tea",
+      "w": 2,
+      "h": 3,
+      "zone": "cold"
+    },
+    {
+      "id": "coffee",
+      "food": "coffee",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "coffee-2",
+      "food": "coffee",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "coffee-3",
+      "food": "coffee",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "coffee-4",
+      "food": "coffee",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "juice",
+      "food": "juice",
+      "w": 1,
+      "h": 3,
+      "zone": "cold"
+    },
+    {
+      "id": "soy",
+      "food": "soy",
+      "w": 1,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "soy-2",
+      "food": "soy",
+      "w": 1,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "soy-3",
+      "food": "soy",
+      "w": 1,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "box",
+      "food": "box",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "box-2",
+      "food": "box",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "pizza",
+      "food": "pizza",
+      "w": 3,
+      "h": 3,
+      "zone": "freezer"
+    },
+    {
+      "id": "fries",
+      "food": "fries",
+      "w": 2,
+      "h": 3,
+      "zone": "freezer"
+    },
+    {
+      "id": "mackerelPack",
+      "food": "mackerelPack",
+      "w": 4,
+      "h": 1,
+      "zone": "freezer"
+    },
+    {
+      "id": "frozenPeas",
+      "food": "frozenPeas",
+      "w": 2,
+      "h": 2,
+      "zone": "freezer"
+    }
+  ],
+  "zones": {
+    "cold": {
+      "cols": 6,
+      "rows": 6,
+      "shelves": [
+        2,
+        4
+      ],
+      "blocked": [
+        {
+          "x": 5,
+          "y": 5,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 5,
+          "y": 4,
+          "w": 1,
+          "h": 1
+        }
+      ]
+    },
+    "freezer": {
+      "cols": 6,
+      "rows": 5,
+      "shelves": [],
+      "blocked": [
+        {
+          "x": 5,
+          "y": 4,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 5,
+          "y": 3,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 5,
+          "y": 2,
+          "w": 1,
+          "h": 1
+        }
+      ]
+    }
+  },
+  "initial": [],
+  "goal": {
+    "type": "allPlaced",
+    "rules": []
+  },
+  "scoring": {
+    "threeMaxHints": 0,
+    "twoMaxHints": 2,
+    "threeMaxMoves": 24,
+    "twoMaxMoves": 29,
+    "conditions": [
+      {
+        "type": "turned",
+        "count": 1
+      }
+    ]
+  },
+  "shelfOptions": [
+    [
+      2,
+      4
+    ],
+    [
+      1,
+      5
+    ]
+  ],
+  "solutionRow": 1,
+  "design": {
+    "revision": "curve-1",
+    "targetDensity": 0.9528000000000001,
+    "coldDensity": 0.9411764705882353,
+    "freezerDensity": 0.8518518518518519,
+    "planningStage": "章节组合进阶",
+    "initialNeedsRelocation": false
+  }
+}

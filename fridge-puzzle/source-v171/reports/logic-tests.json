@@ -1,0 +1,1011 @@
+{
+  "result": "PASS",
+  "levels": [
+    {
+      "id": 1,
+      "title": "新手冰箱",
+      "items": 8,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 2,
+      "title": "空间变小",
+      "items": 6,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 3,
+      "title": "饮料派对",
+      "items": 8,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 4,
+      "title": "水果大采购",
+      "items": 12,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 5,
+      "title": "冷冻食品",
+      "items": 10,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 6,
+      "title": "罐头危机",
+      "items": 13,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 7,
+      "title": "冰箱大扫荡",
+      "items": 19,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 8,
+      "title": "完美排列",
+      "items": 15,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 9,
+      "title": "极限收纳",
+      "items": 19,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 10,
+      "title": "收纳大师",
+      "items": 25,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 11,
+      "title": "晨光厨房",
+      "items": 15,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 12,
+      "title": "鸡蛋搬家",
+      "items": 14,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 13,
+      "title": "长条早餐",
+      "items": 15,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 14,
+      "title": "贝果早餐",
+      "items": 16,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 15,
+      "title": "燕麦补货",
+      "items": 16,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 16,
+      "title": "三明治工坊",
+      "items": 17,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 17,
+      "title": "悠闲早午餐",
+      "items": 15,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 18,
+      "title": "培根满冰箱",
+      "items": 21,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 19,
+      "title": "早餐大采购",
+      "items": 20,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 20,
+      "title": "早餐收纳王",
+      "items": 20,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 21,
+      "title": "鲜果到货",
+      "items": 15,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 22,
+      "title": "草莓拼图",
+      "items": 18,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 23,
+      "title": "菠萝来了",
+      "items": 14,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 24,
+      "title": "午后果香",
+      "items": 13,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 25,
+      "title": "奇异果拼盘",
+      "items": 19,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 26,
+      "title": "樱桃满满",
+      "items": 21,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 27,
+      "title": "哈密瓜占位战",
+      "items": 17,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 28,
+      "title": "火龙果挑战",
+      "items": 16,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 29,
+      "title": "鲜果挤一挤",
+      "items": 21,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 30,
+      "title": "水果收纳王",
+      "items": 23,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 31,
+      "title": "气泡初到",
+      "items": 18,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 32,
+      "title": "高瓶与矮罐",
+      "items": 16,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 33,
+      "title": "柠檬茶午市",
+      "items": 16,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 34,
+      "title": "跑步后的补给",
+      "items": 20,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 35,
+      "title": "咖啡罐列队",
+      "items": 21,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 36,
+      "title": "豆浆早餐车",
+      "items": 21,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 37,
+      "title": "阳台微风",
+      "items": 18,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 38,
+      "title": "玻璃瓶专架",
+      "items": 19,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 39,
+      "title": "两层高瓶",
+      "items": 20,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 40,
+      "title": "补给站打烊",
+      "items": 23,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 41,
+      "title": "冷冻初体验",
+      "items": 14,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 42,
+      "title": "冰棍排排放",
+      "items": 15,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 43,
+      "title": "薯条留长边",
+      "items": 13,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 44,
+      "title": "包子凑整层",
+      "items": 16,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 45,
+      "title": "虾仁拼图",
+      "items": 15,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 46,
+      "title": "甜筒与冰桶",
+      "items": 17,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 47,
+      "title": "雪天小点心",
+      "items": 13,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 48,
+      "title": "披萨留整层",
+      "items": 17,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 49,
+      "title": "冷链大搬家",
+      "items": 15,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 50,
+      "title": "冰库总盘点",
+      "items": 17,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 51,
+      "title": "菜园开筐",
+      "items": 17,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 52,
+      "title": "玉米排长队",
+      "items": 19,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 53,
+      "title": "黄瓜转个弯",
+      "items": 15,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 54,
+      "title": "南瓜大块头",
+      "items": 17,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 55,
+      "title": "青椒填缝",
+      "items": 19,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 56,
+      "title": "蘑菇分装日",
+      "items": 19,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 57,
+      "title": "田间小憩",
+      "items": 15,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 58,
+      "title": "紫绿长廊",
+      "items": 20,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 59,
+      "title": "蔬菜错位挑战",
+      "items": 19,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 60,
+      "title": "丰收大满仓",
+      "items": 22,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 61,
+      "title": "采购车满了",
+      "items": 12,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 62,
+      "title": "家庭囤货日",
+      "items": 19,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 63,
+      "title": "大包装危机",
+      "items": 14,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 64,
+      "title": "冷藏补给",
+      "items": 14,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 65,
+      "title": "奶酪堆成山",
+      "items": 20,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 66,
+      "title": "肉类收纳挑战",
+      "items": 15,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 67,
+      "title": "冰箱大扫荡",
+      "items": 18,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 68,
+      "title": "满载而归",
+      "items": 20,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 69,
+      "title": "家庭采购清单",
+      "items": 20,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 70,
+      "title": "超级采购王",
+      "items": 21,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 71,
+      "title": "烘焙开始",
+      "items": 14,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 72,
+      "title": "曲奇小屋",
+      "items": 16,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 73,
+      "title": "巧克力时间",
+      "items": 22,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 74,
+      "title": "奶油危机",
+      "items": 17,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 75,
+      "title": "蛋糕盒去哪了",
+      "items": 15,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 76,
+      "title": "面粉大作战",
+      "items": 19,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 77,
+      "title": "泡芙派对",
+      "items": 19,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 78,
+      "title": "烘焙大采购",
+      "items": 18,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 79,
+      "title": "甜品收纳挑战",
+      "items": 20,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 80,
+      "title": "烘焙大师",
+      "items": 23,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 81,
+      "title": "派对准备中",
+      "items": 10,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 82,
+      "title": "寿司派对",
+      "items": 23,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 83,
+      "title": "披萨之夜",
+      "items": 14,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 84,
+      "title": "饮料大集合",
+      "items": 13,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 85,
+      "title": "芝士盛宴",
+      "items": 17,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 86,
+      "title": "沙拉时间",
+      "items": 15,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 87,
+      "title": "甜甜圈派对",
+      "items": 16,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 88,
+      "title": "节日大采购",
+      "items": 14,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 89,
+      "title": "冰箱快爆了",
+      "items": 16,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 90,
+      "title": "派对收纳王",
+      "items": 16,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 91,
+      "title": "最后的挑战",
+      "items": 13,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 92,
+      "title": "冰箱空间大师",
+      "items": 16,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 93,
+      "title": "冷藏室危机",
+      "items": 14,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 94,
+      "title": "冷冻室挑战",
+      "items": 15,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 95,
+      "title": "隔板大考验",
+      "items": 18,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 96,
+      "title": "全能收纳",
+      "items": 22,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 97,
+      "title": "超级大采购",
+      "items": 20,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 98,
+      "title": "极限空间",
+      "items": 18,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 99,
+      "title": "最后一格",
+      "items": 18,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    },
+    {
+      "id": 100,
+      "title": "冰箱收纳大师",
+      "items": 21,
+      "witness": "PASS",
+      "replayedCollisionChecks": "PASS",
+      "threeStars": "PASS",
+      "rejectMissingOutOfBoundsAndShape": "PASS",
+      "rotationDimensions": "PASS"
+    }
+  ],
+  "preserved": {
+    "levels1to10": true,
+    "oldSVGs": true,
+    "embeddedMusic": true
+  },
+  "newFoods": 36
+}

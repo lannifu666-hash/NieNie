@@ -1,0 +1,226 @@
+[
+  {
+    "id": "chocolateBar",
+    "zone": "cold",
+    "x": 2,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "chocolateBar-2",
+    "zone": "cold",
+    "x": 2,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "chocolateBar-3",
+    "zone": "cold",
+    "x": 2,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "chocolateBar-4",
+    "zone": "cold",
+    "x": 2,
+    "y": 1,
+    "rotation": 0
+  },
+  {
+    "id": "chocolateBar-5",
+    "zone": "cold",
+    "x": 2,
+    "y": 1,
+    "rotation": 0
+  },
+  {
+    "id": "chocolateBar-6",
+    "zone": "cold",
+    "x": 2,
+    "y": 1,
+    "rotation": 0
+  },
+  {
+    "id": "cocoaTin",
+    "zone": "cold",
+    "x": 0,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "cocoaTin-2",
+    "zone": "cold",
+    "x": 1,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "cakeBox",
+    "zone": "cold",
+    "x": 0,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "flourBag",
+    "zone": "cold",
+    "x": 3,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "creamCheese",
+    "zone": "cold",
+    "x": 2,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "creamCheese-2",
+    "zone": "cold",
+    "x": 2,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "milk",
+    "zone": "cold",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "yeastSachet",
+    "zone": "cold",
+    "x": 5,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "yeastSachet-2",
+    "zone": "cold",
+    "x": 6,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "yeastSachet-3",
+    "zone": "cold",
+    "x": 5,
+    "y": 1,
+    "rotation": 0
+  },
+  {
+    "id": "puffBox",
+    "zone": "freezer",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "puffBox-2",
+    "zone": "freezer",
+    "x": 0,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "ice",
+    "zone": "freezer",
+    "x": 4,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "butter",
+    "zone": "cold",
+    "x": 6,
+    "y": 1,
+    "rotation": 0
+  },
+  {
+    "id": "butter-2",
+    "zone": "cold",
+    "x": 4,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "butter-3",
+    "zone": "cold",
+    "x": 5,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "butter-4",
+    "zone": "cold",
+    "x": 6,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "butter-5",
+    "zone": "cold",
+    "x": 2,
+    "y": 3,
+    "rotation": 0
+  },
+  {
+    "id": "butter-6",
+    "zone": "cold",
+    "x": 3,
+    "y": 3,
+    "rotation": 0
+  },
+  {
+    "id": "butter-7",
+    "zone": "cold",
+    "x": 4,
+    "y": 3,
+    "rotation": 0
+  },
+  {
+    "id": "butter-8",
+    "zone": "cold",
+    "x": 5,
+    "y": 3,
+    "rotation": 0
+  },
+  {
+    "id": "butter-9",
+    "zone": "cold",
+    "x": 6,
+    "y": 3,
+    "rotation": 0
+  },
+  {
+    "id": "butter-10",
+    "zone": "cold",
+    "x": 5,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "butter-11",
+    "zone": "cold",
+    "x": 6,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "dumpling",
+    "zone": "freezer",
+    "x": 4,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "dumpling-2",
+    "zone": "freezer",
+    "x": 4,
+    "y": 3,
+    "rotation": 0
+  }
+]

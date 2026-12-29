@@ -1,0 +1,100 @@
+[
+  {
+    "id": "pizzaBox",
+    "zone": "cold",
+    "x": 0,
+    "y": 2,
+    "rotation": 90
+  },
+  {
+    "id": "pizzaBox-2",
+    "zone": "cold",
+    "x": 0,
+    "y": 2,
+    "rotation": 90
+  },
+  {
+    "id": "pizzaBox-3",
+    "zone": "cold",
+    "x": 2,
+    "y": 5,
+    "rotation": 0
+  },
+  {
+    "id": "drinkCase",
+    "zone": "cold",
+    "x": 2,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "cheeseBoard",
+    "zone": "cold",
+    "x": 3,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "saladBowl",
+    "zone": "cold",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "chocolateBar",
+    "zone": "cold",
+    "x": 5,
+    "y": 2,
+    "rotation": 90
+  },
+  {
+    "id": "chocolateBar-2",
+    "zone": "cold",
+    "x": 5,
+    "y": 2,
+    "rotation": 90
+  },
+  {
+    "id": "butter",
+    "zone": "cold",
+    "x": 0,
+    "y": 6,
+    "rotation": 0
+  },
+  {
+    "id": "butter-2",
+    "zone": "cold",
+    "x": 1,
+    "y": 6,
+    "rotation": 0
+  },
+  {
+    "id": "sushiTray",
+    "zone": "freezer",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "pops",
+    "zone": "freezer",
+    "x": 3,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "pops-2",
+    "zone": "freezer",
+    "x": 0,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "iceCubeTray",
+    "zone": "freezer",
+    "x": 4,
+    "y": 0,
+    "rotation": 0
+  }
+]

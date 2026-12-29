@@ -1,0 +1,93 @@
+[
+  {
+    "id": "drinkCase",
+    "zone": "cold",
+    "x": 0,
+    "y": 5,
+    "rotation": 0
+  },
+  {
+    "id": "drinkCase-2",
+    "zone": "cold",
+    "x": 2,
+    "y": 1,
+    "rotation": 0
+  },
+  {
+    "id": "waterPack",
+    "zone": "cold",
+    "x": 3,
+    "y": 4,
+    "rotation": 90
+  },
+  {
+    "id": "juice",
+    "zone": "cold",
+    "x": 5,
+    "y": 1,
+    "rotation": 0
+  },
+  {
+    "id": "juice-2",
+    "zone": "cold",
+    "x": 0,
+    "y": 4,
+    "rotation": 90
+  },
+  {
+    "id": "soda",
+    "zone": "cold",
+    "x": 2,
+    "y": 0,
+    "rotation": 90
+  },
+  {
+    "id": "soda-2",
+    "zone": "cold",
+    "x": 0,
+    "y": 0,
+    "rotation": 90
+  },
+  {
+    "id": "cheeseBoard",
+    "zone": "cold",
+    "x": 0,
+    "y": 1,
+    "rotation": 90
+  },
+  {
+    "id": "creamCheese",
+    "zone": "cold",
+    "x": 4,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "creamCheese-2",
+    "zone": "cold",
+    "x": 4,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "sushiTray",
+    "zone": "freezer",
+    "x": 4,
+    "y": 0,
+    "rotation": 90
+  },
+  {
+    "id": "puffBox",
+    "zone": "freezer",
+    "x": 0,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "frozenPeas",
+    "zone": "freezer",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  }
+]

@@ -1,0 +1,306 @@
+{
+  "id": 92,
+  "chapter": 10,
+  "chapterTitle": "终极收纳大师",
+  "title": "冰箱空间大师",
+  "description": "双层生日蛋糕需要四格层高，先调隔板，再规划其余盒装食品。",
+  "difficulty": 3,
+  "items": [
+    {
+      "id": "birthdayTower",
+      "food": "birthdayTower",
+      "w": 3,
+      "h": 4,
+      "zone": "cold"
+    },
+    {
+      "id": "fruitGift",
+      "food": "fruitGift",
+      "w": 4,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "cookieBox",
+      "food": "cookieBox",
+      "w": 3,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "cookieBox-2",
+      "food": "cookieBox",
+      "w": 3,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "creamCheese",
+      "food": "creamCheese",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "creamCheese-2",
+      "food": "creamCheese",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "creamCheese-3",
+      "food": "creamCheese",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "chocolateBar",
+      "food": "chocolateBar",
+      "w": 3,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "chocolateBar-2",
+      "food": "chocolateBar",
+      "w": 3,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "seafoodPlatter",
+      "food": "seafoodPlatter",
+      "w": 4,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "seafoodPlatter-2",
+      "food": "seafoodPlatter",
+      "w": 4,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "steakPack",
+      "food": "steakPack",
+      "w": 3,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "steakPack-2",
+      "food": "steakPack",
+      "w": 3,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "butter",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-2",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-3",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-4",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-5",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-6",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-7",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-8",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-9",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-10",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-11",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-12",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-13",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-14",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-15",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-16",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "dumpling",
+      "food": "dumpling",
+      "w": 2,
+      "h": 1,
+      "zone": "freezer"
+    },
+    {
+      "id": "dumpling-2",
+      "food": "dumpling",
+      "w": 2,
+      "h": 1,
+      "zone": "freezer"
+    },
+    {
+      "id": "dumpling-3",
+      "food": "dumpling",
+      "w": 2,
+      "h": 1,
+      "zone": "freezer"
+    },
+    {
+      "id": "dumpling-4",
+      "food": "dumpling",
+      "w": 2,
+      "h": 1,
+      "zone": "freezer"
+    },
+    {
+      "id": "butter-17",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "freezer"
+    }
+  ],
+  "zones": {
+    "cold": {
+      "cols": 7,
+      "rows": 7,
+      "shelves": [
+        2,
+        4
+      ],
+      "blocked": []
+    },
+    "freezer": {
+      "cols": 8,
+      "rows": 4,
+      "shelves": [],
+      "blocked": []
+    }
+  },
+  "initial": [],
+  "goal": {
+    "type": "allPlaced"
+  },
+  "scoring": {
+    "threeMaxHints": 0,
+    "twoMaxHints": 2,
+    "conditions": [],
+    "threeMaxMoves": 38,
+    "twoMaxMoves": 44
+  },
+  "mechanics": {
+    "stack": {
+      "foods": [
+        "cookieBox",
+        "creamCheese",
+        "chocolateBar",
+        "steakPack"
+      ],
+      "max": 3
+    }
+  },
+  "design": {
+    "theme": "终极收纳大师",
+    "challenge": "双层生日蛋糕需要四格层高，先调隔板，再规划其余盒装食品。",
+    "targetDensity": 0.94,
+    "relief": false,
+    "coldDensity": 0.9591836734693877,
+    "freezerDensity": 0.96875
+  },
+  "shelfOptions": [
+    [
+      2,
+      4
+    ],
+    [
+      1,
+      5
+    ]
+  ],
+  "solutionRow": 1
+}

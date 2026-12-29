@@ -1,0 +1,277 @@
+{
+  "id": 73,
+  "chapter": 8,
+  "chapterTitle": "烘焙实验室",
+  "title": "巧克力时间",
+  "description": "长巧克力与高原料袋搭配，比较包装放在哪一区更顺手。同类包装最多叠3件；鲜奶、冷冻莓果盒可自选冷藏或冷冻。",
+  "difficulty": 4.09,
+  "items": [
+    {
+      "id": "chocolateBar",
+      "food": "chocolateBar",
+      "w": 3,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "chocolateBar-2",
+      "food": "chocolateBar",
+      "w": 3,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "chocolateBar-3",
+      "food": "chocolateBar",
+      "w": 3,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "chocolateBar-4",
+      "food": "chocolateBar",
+      "w": 3,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "chocolateBar-5",
+      "food": "chocolateBar",
+      "w": 3,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "chocolateBar-6",
+      "food": "chocolateBar",
+      "w": 3,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "cocoaTin",
+      "food": "cocoaTin",
+      "w": 1,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "cocoaTin-2",
+      "food": "cocoaTin",
+      "w": 1,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "cakeBox",
+      "food": "cakeBox",
+      "w": 3,
+      "h": 3,
+      "zone": "cold"
+    },
+    {
+      "id": "flourBag",
+      "food": "flourBag",
+      "w": 2,
+      "h": 3,
+      "zone": "cold"
+    },
+    {
+      "id": "creamCheese",
+      "food": "creamCheese",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "creamCheese-2",
+      "food": "creamCheese",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "milk",
+      "food": "milk",
+      "w": 2,
+      "h": 2,
+      "zone": "cold",
+      "allowedZones": [
+        "cold",
+        "freezer"
+      ]
+    },
+    {
+      "id": "yeastSachet",
+      "food": "yeastSachet",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "yeastSachet-2",
+      "food": "yeastSachet",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "yeastSachet-3",
+      "food": "yeastSachet",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "puffBox",
+      "food": "puffBox",
+      "w": 4,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "puffBox-2",
+      "food": "puffBox",
+      "w": 4,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "butter",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-2",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-3",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "frozenBerries",
+      "food": "frozenBerries",
+      "w": 2,
+      "h": 2,
+      "zone": "freezer",
+      "allowedZones": [
+        "cold",
+        "freezer"
+      ]
+    }
+  ],
+  "zones": {
+    "cold": {
+      "cols": 7,
+      "rows": 6,
+      "shelves": [
+        1,
+        5
+      ],
+      "blocked": [
+        {
+          "x": 6,
+          "y": 5,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 6,
+          "y": 4,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 6,
+          "y": 3,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 6,
+          "y": 2,
+          "w": 1,
+          "h": 1
+        }
+      ]
+    },
+    "freezer": {
+      "cols": 7,
+      "rows": 4,
+      "shelves": [],
+      "blocked": [
+        {
+          "x": 6,
+          "y": 3,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 6,
+          "y": 2,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 6,
+          "y": 1,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 6,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        }
+      ]
+    }
+  },
+  "initial": [],
+  "goal": {
+    "type": "allPlaced",
+    "rules": []
+  },
+  "scoring": {
+    "threeMaxHints": 0,
+    "twoMaxHints": 2,
+    "threeMaxMoves": 25,
+    "twoMaxMoves": 30,
+    "conditions": [
+      {
+        "type": "turned",
+        "count": 1
+      }
+    ]
+  },
+  "mechanics": {
+    "stack": {
+      "foods": [
+        "chocolateBar",
+        "creamCheese"
+      ],
+      "max": 3
+    }
+  },
+  "design": {
+    "theme": "烘焙实验室",
+    "challenge": "长条巧克力转向与三层叠放组合，给蛋糕盒留一整块位置。",
+    "targetDensity": 0.9696000000000001,
+    "relief": false,
+    "coldDensity": 0.9736842105263158,
+    "freezerDensity": 0.8333333333333334,
+    "dualZoneChoice": true,
+    "revision": "curve-1",
+    "planningStage": "章节组合进阶",
+    "initialNeedsRelocation": false
+  }
+}

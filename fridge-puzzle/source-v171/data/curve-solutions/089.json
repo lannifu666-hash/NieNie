@@ -1,0 +1,114 @@
+[
+  {
+    "id": "turkeyRoast",
+    "zone": "cold",
+    "x": 0,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "saladBowl",
+    "zone": "cold",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "partyCake",
+    "zone": "cold",
+    "x": 0,
+    "y": 5,
+    "rotation": 90
+  },
+  {
+    "id": "donutBox",
+    "zone": "cold",
+    "x": 2,
+    "y": 5,
+    "rotation": 90
+  },
+  {
+    "id": "donutBox-2",
+    "zone": "cold",
+    "x": 2,
+    "y": 5,
+    "rotation": 90
+  },
+  {
+    "id": "cheeseSlices",
+    "zone": "cold",
+    "x": 4,
+    "y": 2,
+    "rotation": 90
+  },
+  {
+    "id": "cheeseSlices-2",
+    "zone": "cold",
+    "x": 4,
+    "y": 2,
+    "rotation": 90
+  },
+  {
+    "id": "cheeseSlices-3",
+    "zone": "cold",
+    "x": 4,
+    "y": 2,
+    "rotation": 90
+  },
+  {
+    "id": "creamCheese",
+    "zone": "cold",
+    "x": 3,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "creamCheese-2",
+    "zone": "cold",
+    "x": 3,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "yeastSachet",
+    "zone": "cold",
+    "x": 3,
+    "y": 1,
+    "rotation": 0
+  },
+  {
+    "id": "yeastSachet-2",
+    "zone": "cold",
+    "x": 4,
+    "y": 1,
+    "rotation": 0
+  },
+  {
+    "id": "sushiTray",
+    "zone": "freezer",
+    "x": 0,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "sushiTray-2",
+    "zone": "freezer",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "puffBox",
+    "zone": "freezer",
+    "x": 4,
+    "y": 0,
+    "rotation": 90
+  },
+  {
+    "id": "puffBox-2",
+    "zone": "freezer",
+    "x": 4,
+    "y": 0,
+    "rotation": 90
+  }
+]

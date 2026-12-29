@@ -1,0 +1,207 @@
+{
+  "id": 22,
+  "chapter": 3,
+  "chapterTitle": "水果大采购",
+  "title": "草莓拼图",
+  "difficulty": 2.37,
+  "description": "这关不靠果篮，草莓盒与大小圆果直接拼出连续空间。",
+  "zones": {
+    "cold": {
+      "cols": 7,
+      "rows": 6,
+      "shelves": [
+        3,
+        5
+      ],
+      "blocked": [
+        {
+          "x": 6,
+          "y": 5,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 6,
+          "y": 4,
+          "w": 1,
+          "h": 1
+        }
+      ]
+    },
+    "freezer": {
+      "cols": 5,
+      "rows": 3,
+      "shelves": [
+        2
+      ],
+      "blocked": [
+        {
+          "x": 4,
+          "y": 2,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 4,
+          "y": 1,
+          "w": 1,
+          "h": 1
+        }
+      ]
+    }
+  },
+  "items": [
+    {
+      "id": "kiwi",
+      "food": "kiwi",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "kiwi-2",
+      "food": "kiwi",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "kiwi-3",
+      "food": "kiwi",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "kiwi-4",
+      "food": "kiwi",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "cherries",
+      "food": "cherries",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "cherries-2",
+      "food": "cherries",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "strawberryBox",
+      "food": "strawberryBox",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "strawberryBox-2",
+      "food": "strawberryBox",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "apple",
+      "food": "apple",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "orange",
+      "food": "orange",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "orange-2",
+      "food": "orange",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "grapes",
+      "food": "grapes",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "toast",
+      "food": "toast",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "avocado",
+      "food": "avocado",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "avocado-2",
+      "food": "avocado",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "pops",
+      "food": "pops",
+      "w": 3,
+      "h": 1,
+      "zone": "freezer"
+    },
+    {
+      "id": "dumpling",
+      "food": "dumpling",
+      "w": 2,
+      "h": 1,
+      "zone": "freezer"
+    },
+    {
+      "id": "iceCubeTray",
+      "food": "iceCubeTray",
+      "w": 3,
+      "h": 2,
+      "zone": "freezer"
+    }
+  ],
+  "initial": [],
+  "goal": {
+    "type": "allPlaced",
+    "rules": []
+  },
+  "scoring": {
+    "threeMaxHints": 0,
+    "twoMaxHints": 2,
+    "threeMaxMoves": 24,
+    "twoMaxMoves": 29,
+    "conditions": [
+      {
+        "type": "adjacent",
+        "id": "iceCubeTray",
+        "other": "pops"
+      }
+    ]
+  },
+  "design": {
+    "revision": "curve-1",
+    "targetDensity": 0.91,
+    "coldDensity": 0.9,
+    "freezerDensity": 0.8461538461538461,
+    "planningStage": "容器容量规划",
+    "initialNeedsRelocation": false
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "id": 69,
+  "chapter": 7,
+  "chapterTitle": "家庭大采购",
+  "title": "家庭采购清单",
+  "description": "采购清单留一件方便直接拿取，其余包装不能堵住通道。同类包装最多叠3件；先移动挡住大件的已放小包装；青椒右侧留出取用通道。",
+  "difficulty": 3.96,
+  "items": [
+    {
+      "id": "mushrooms",
+      "food": "mushrooms",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "mushrooms-2",
+      "food": "mushrooms",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "mushrooms-3",
+      "food": "mushrooms",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "pepper",
+      "food": "pepper",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "waterPack",
+      "food": "waterPack",
+      "w": 4,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "wholeHam",
+      "food": "wholeHam",
+      "w": 3,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "duckEggs",
+      "food": "duckEggs",
+      "w": 3,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "tofuBag",
+      "food": "tofuBag",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "tofuBag-2",
+      "food": "tofuBag",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "cheeseSlices",
+      "food": "cheeseSlices",
+      "w": 3,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "cheeseSlices-2",
+      "food": "cheeseSlices",
+      "w": 3,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "cheeseSlices-3",
+      "food": "cheeseSlices",
+      "w": 3,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "nutTin",
+      "food": "nutTin",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "steakPack",
+      "food": "steakPack",
+      "w": 3,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "steakPack-2",
+      "food": "steakPack",
+      "w": 3,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "prawnTray",
+      "food": "prawnTray",
+      "w": 4,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "butter",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-2",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-3",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "wontonBag",
+      "food": "wontonBag",
+      "w": 3,
+      "h": 2,
+      "zone": "freezer"
+    }
+  ],
+  "zones": {
+    "cold": {
+      "cols": 6,
+      "rows": 8,
+      "shelves": [
+        2,
+        5
+      ],
+      "blocked": [
+        {
+          "x": 0,
+          "y": 7,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 0,
+          "y": 6,
+          "w": 1,
+          "h": 1
+        }
+      ]
+    },
+    "freezer": {
+      "cols": 6,
+      "rows": 5,
+      "shelves": [],
+      "blocked": [
+        {
+          "x": 5,
+          "y": 4,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 5,
+          "y": 3,
+          "w": 1,
+          "h": 1
+        }
+      ]
+    }
+  },
+  "initial": [
+    {
+      "id": "mushrooms",
+      "zone": "cold",
+      "rotation": 0,
+      "x": 0,
+      "y": 2
+    }
+  ],
+  "goal": {
+    "type": "allPlaced",
+    "rules": [
+      {
+        "type": "access",
+        "id": "pepper"
+      }
+    ]
+  },
+  "scoring": {
+    "threeMaxHints": 0,
+    "twoMaxHints": 2,
+    "threeMaxMoves": 25,
+    "twoMaxMoves": 30,
+    "conditions": [
+      {
+        "type": "turned",
+        "count": 1
+      }
+    ]
+  },
+  "mechanics": {
+    "stack": {
+      "foods": [
+        "cheeseSlices"
+      ],
+      "max": 3
+    }
+  },
+  "design": {
+    "theme": "家庭大采购",
+    "challenge": "采购清单三线规划：蔬菜装筐、奶酪叠放、冷冻大包装并排。",
+    "targetDensity": 0.9844,
+    "relief": false,
+    "coldDensity": 0.9782608695652174,
+    "freezerDensity": 0.9285714285714286,
+    "revision": "curve-1",
+    "planningStage": "章节组合进阶",
+    "initialNeedsRelocation": true
+  }
+}

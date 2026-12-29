@@ -1,0 +1,291 @@
+{
+  "id": 100,
+  "chapter": 10,
+  "chapterTitle": "终极收纳大师",
+  "title": "冰箱收纳大师",
+  "description": "章节挑战。最终挑战：叠放、容器、隔板、相邻、分隔与取用通道共同验收。同类包装最多叠3件；每筐容量3件；先调隔板为高包装留层；先移动挡住大件的已放小包装；奶油芝士盒与熟食分享拼盘要相邻；奶酪片家庭装与奶油芝士盒之间至少隔一格；酵母小袋右侧留出取用通道。",
+  "difficulty": 5,
+  "items": [
+    {
+      "id": "birthdayTower",
+      "food": "birthdayTower",
+      "w": 3,
+      "h": 4,
+      "zone": "cold"
+    },
+    {
+      "id": "crate",
+      "food": "crate",
+      "w": 3,
+      "h": 2,
+      "zone": "cold",
+      "container": true
+    },
+    {
+      "id": "mushrooms",
+      "food": "mushrooms",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "mushrooms-2",
+      "food": "mushrooms",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "mushrooms-3",
+      "food": "mushrooms",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "fruitGift",
+      "food": "fruitGift",
+      "w": 4,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "deliPlatter",
+      "food": "deliPlatter",
+      "w": 4,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "cheeseSlices",
+      "food": "cheeseSlices",
+      "w": 3,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "cheeseSlices-2",
+      "food": "cheeseSlices",
+      "w": 3,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "cheeseSlices-3",
+      "food": "cheeseSlices",
+      "w": 3,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "creamCheese",
+      "food": "creamCheese",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "creamCheese-2",
+      "food": "creamCheese",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "creamCheese-3",
+      "food": "creamCheese",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "kingCrab",
+      "food": "kingCrab",
+      "w": 4,
+      "h": 3,
+      "zone": "freezer"
+    },
+    {
+      "id": "seafoodPlatter",
+      "food": "seafoodPlatter",
+      "w": 4,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "steakPack",
+      "food": "steakPack",
+      "w": 3,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "steakPack-2",
+      "food": "steakPack",
+      "w": 3,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "steakPack-3",
+      "food": "steakPack",
+      "w": 3,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "yeastSachet",
+      "food": "yeastSachet",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "yeastSachet-2",
+      "food": "yeastSachet",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "mackerelPack",
+      "food": "mackerelPack",
+      "w": 4,
+      "h": 1,
+      "zone": "freezer"
+    }
+  ],
+  "zones": {
+    "cold": {
+      "cols": 6,
+      "rows": 7,
+      "shelves": [
+        2,
+        4
+      ],
+      "blocked": [
+        {
+          "x": 0,
+          "y": 6,
+          "w": 1,
+          "h": 1
+        }
+      ]
+    },
+    "freezer": {
+      "cols": 7,
+      "rows": 5,
+      "shelves": [],
+      "blocked": [
+        {
+          "x": 6,
+          "y": 4,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 6,
+          "y": 3,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 6,
+          "y": 2,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 6,
+          "y": 1,
+          "w": 1,
+          "h": 1
+        }
+      ]
+    }
+  },
+  "initial": [
+    {
+      "id": "yeastSachet",
+      "zone": "cold",
+      "rotation": 0,
+      "x": 2,
+      "y": 0
+    }
+  ],
+  "goal": {
+    "type": "allPlaced",
+    "rules": [
+      {
+        "type": "pair",
+        "ids": [
+          "creamCheese",
+          "deliPlatter"
+        ]
+      },
+      {
+        "type": "separate",
+        "ids": [
+          "cheeseSlices",
+          "creamCheese"
+        ]
+      },
+      {
+        "type": "access",
+        "id": "yeastSachet"
+      }
+    ]
+  },
+  "scoring": {
+    "threeMaxHints": 0,
+    "twoMaxHints": 2,
+    "threeMaxMoves": 26,
+    "twoMaxMoves": 31,
+    "conditions": [
+      {
+        "type": "stored",
+        "count": 3
+      }
+    ]
+  },
+  "mechanics": {
+    "stack": {
+      "foods": [
+        "cheeseSlices",
+        "creamCheese",
+        "steakPack"
+      ],
+      "max": 3
+    },
+    "basket": {
+      "capacity": 3,
+      "innerW": 2,
+      "innerH": 1,
+      "allowedFoods": [
+        "pepper",
+        "mushrooms"
+      ]
+    }
+  },
+  "design": {
+    "theme": "终极收纳大师",
+    "challenge": "最终挑战：调隔板安置双层蛋糕；蔬菜装筐、包装叠放、海鲜分区，完成百关收纳。",
+    "targetDensity": 1,
+    "relief": false,
+    "coldDensity": 1,
+    "freezerDensity": 0.967741935483871,
+    "revision": "curve-1",
+    "planningStage": "章节组合进阶",
+    "initialNeedsRelocation": true
+  },
+  "shelfOptions": [
+    [
+      2,
+      4
+    ],
+    [
+      3
+    ]
+  ],
+  "solutionRow": 3
+}

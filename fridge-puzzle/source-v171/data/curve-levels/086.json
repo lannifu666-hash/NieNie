@@ -1,0 +1,199 @@
+{
+  "id": 86,
+  "chapter": 9,
+  "chapterTitle": "节日派对",
+  "title": "沙拉时间",
+  "description": "沙拉大碗直接入柜，没有蔬菜筐代替占位规划。",
+  "difficulty": 4.53,
+  "items": [
+    {
+      "id": "mushrooms",
+      "food": "mushrooms",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "mushrooms-2",
+      "food": "mushrooms",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "mushrooms-3",
+      "food": "mushrooms",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "mushrooms-4",
+      "food": "mushrooms",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "pepper",
+      "food": "pepper",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "pepper-2",
+      "food": "pepper",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "saladBowl",
+      "food": "saladBowl",
+      "w": 3,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "saladBowl-2",
+      "food": "saladBowl",
+      "w": 3,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "drinkCase",
+      "food": "drinkCase",
+      "w": 3,
+      "h": 3,
+      "zone": "cold"
+    },
+    {
+      "id": "cheeseBoard",
+      "food": "cheeseBoard",
+      "w": 3,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "sushiTray",
+      "food": "sushiTray",
+      "w": 4,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "steakPack",
+      "food": "steakPack",
+      "w": 3,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "butter",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-2",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "iceSandwich",
+      "food": "iceSandwich",
+      "w": 3,
+      "h": 1,
+      "zone": "freezer"
+    }
+  ],
+  "zones": {
+    "cold": {
+      "cols": 6,
+      "rows": 7,
+      "shelves": [
+        3,
+        5
+      ],
+      "blocked": [
+        {
+          "x": 5,
+          "y": 6,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 5,
+          "y": 5,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 5,
+          "y": 4,
+          "w": 1,
+          "h": 1
+        }
+      ]
+    },
+    "freezer": {
+      "cols": 5,
+      "rows": 4,
+      "shelves": [],
+      "blocked": [
+        {
+          "x": 4,
+          "y": 3,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 4,
+          "y": 2,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 4,
+          "y": 1,
+          "w": 1,
+          "h": 1
+        }
+      ]
+    }
+  },
+  "initial": [],
+  "goal": {
+    "type": "allPlaced",
+    "rules": []
+  },
+  "scoring": {
+    "threeMaxHints": 0,
+    "twoMaxHints": 2,
+    "threeMaxMoves": 17,
+    "twoMaxMoves": 22,
+    "conditions": [
+      {
+        "type": "adjacent",
+        "id": "iceSandwich",
+        "other": "sushiTray"
+      }
+    ]
+  },
+  "design": {
+    "theme": "节日派对",
+    "challenge": "两筐蔬菜和两碗沙拉：容器装满小菜，大碗保持独立空间。",
+    "targetDensity": 0.9890000000000001,
+    "relief": false,
+    "coldDensity": 1,
+    "freezerDensity": 1,
+    "revision": "curve-1",
+    "planningStage": "章节组合进阶",
+    "initialNeedsRelocation": false
+  }
+}

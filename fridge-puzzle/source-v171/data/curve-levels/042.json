@@ -1,0 +1,173 @@
+{
+  "id": 42,
+  "chapter": 5,
+  "chapterTitle": "冷冻食品库",
+  "title": "冰棍排排放",
+  "description": "不同长度的冰品交错，别只把冷冻区当作最后填空。",
+  "difficulty": 3.04,
+  "items": [
+    {
+      "id": "milk",
+      "food": "milk",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "strawberryBox",
+      "food": "strawberryBox",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "bagel",
+      "food": "bagel",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "avocado",
+      "food": "avocado",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "cheese",
+      "food": "cheese",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "box",
+      "food": "box",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "box-2",
+      "food": "box",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "carrot",
+      "food": "carrot",
+      "w": 1,
+      "h": 3,
+      "zone": "cold"
+    },
+    {
+      "id": "orange",
+      "food": "orange",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "orange-2",
+      "food": "orange",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "frozenPeas",
+      "food": "frozenPeas",
+      "w": 2,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "shrimp",
+      "food": "shrimp",
+      "w": 3,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "mackerelPack",
+      "food": "mackerelPack",
+      "w": 4,
+      "h": 1,
+      "zone": "freezer"
+    },
+    {
+      "id": "iceSandwich",
+      "food": "iceSandwich",
+      "w": 3,
+      "h": 1,
+      "zone": "freezer"
+    },
+    {
+      "id": "shrimp-2",
+      "food": "shrimp",
+      "w": 3,
+      "h": 2,
+      "zone": "freezer"
+    }
+  ],
+  "zones": {
+    "cold": {
+      "cols": 5,
+      "rows": 6,
+      "shelves": [
+        2,
+        4
+      ],
+      "blocked": []
+    },
+    "freezer": {
+      "cols": 7,
+      "rows": 4,
+      "shelves": [
+        1
+      ],
+      "blocked": [
+        {
+          "x": 6,
+          "y": 3,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 6,
+          "y": 2,
+          "w": 1,
+          "h": 1
+        }
+      ]
+    }
+  },
+  "initial": [],
+  "goal": {
+    "type": "allPlaced",
+    "rules": []
+  },
+  "scoring": {
+    "threeMaxHints": 0,
+    "twoMaxHints": 2,
+    "threeMaxMoves": 20,
+    "twoMaxMoves": 25,
+    "conditions": [
+      {
+        "type": "adjacent",
+        "id": "shrimp-2",
+        "other": "frozenPeas"
+      }
+    ]
+  },
+  "design": {
+    "revision": "curve-1",
+    "targetDensity": 0.9418000000000001,
+    "coldDensity": 0.9666666666666667,
+    "freezerDensity": 0.8846153846153846,
+    "planningStage": "章节组合进阶",
+    "initialNeedsRelocation": false
+  }
+}

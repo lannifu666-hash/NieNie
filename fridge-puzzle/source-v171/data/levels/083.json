@@ -1,0 +1,195 @@
+{
+  "id": 83,
+  "chapter": 9,
+  "chapterTitle": "节日派对",
+  "title": "披萨之夜",
+  "description": "披萨盒最多两层叠放；宽盒与饮料提篮之间的空间要互相配合。",
+  "difficulty": 3,
+  "items": [
+    {
+      "id": "pizzaBox",
+      "food": "pizzaBox",
+      "w": 4,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "pizzaBox-2",
+      "food": "pizzaBox",
+      "w": 4,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "pizzaBox-3",
+      "food": "pizzaBox",
+      "w": 4,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "drinkCase",
+      "food": "drinkCase",
+      "w": 3,
+      "h": 3,
+      "zone": "cold"
+    },
+    {
+      "id": "cheeseBoard",
+      "food": "cheeseBoard",
+      "w": 3,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "saladBowl",
+      "food": "saladBowl",
+      "w": 3,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "chocolateBar",
+      "food": "chocolateBar",
+      "w": 3,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "chocolateBar-2",
+      "food": "chocolateBar",
+      "w": 3,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "sushiTray",
+      "food": "sushiTray",
+      "w": 4,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "pops",
+      "food": "pops",
+      "w": 3,
+      "h": 1,
+      "zone": "freezer"
+    },
+    {
+      "id": "pops-2",
+      "food": "pops",
+      "w": 3,
+      "h": 1,
+      "zone": "freezer"
+    },
+    {
+      "id": "ice",
+      "food": "ice",
+      "w": 1,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "butter",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-2",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-3",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-4",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-5",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "dumpling",
+      "food": "dumpling",
+      "w": 2,
+      "h": 1,
+      "zone": "freezer"
+    },
+    {
+      "id": "dumpling-2",
+      "food": "dumpling",
+      "w": 2,
+      "h": 1,
+      "zone": "freezer"
+    },
+    {
+      "id": "dumpling-3",
+      "food": "dumpling",
+      "w": 2,
+      "h": 1,
+      "zone": "freezer"
+    }
+  ],
+  "zones": {
+    "cold": {
+      "cols": 7,
+      "rows": 7,
+      "shelves": [
+        2,
+        4
+      ],
+      "blocked": []
+    },
+    "freezer": {
+      "cols": 6,
+      "rows": 4,
+      "shelves": [],
+      "blocked": []
+    }
+  },
+  "initial": [],
+  "goal": {
+    "type": "allPlaced"
+  },
+  "scoring": {
+    "threeMaxHints": 0,
+    "twoMaxHints": 2,
+    "conditions": [],
+    "threeMaxMoves": 23,
+    "twoMaxMoves": 29
+  },
+  "mechanics": {
+    "stack": {
+      "foods": [
+        "pizzaBox",
+        "chocolateBar"
+      ],
+      "max": 2
+    }
+  },
+  "design": {
+    "theme": "节日派对",
+    "challenge": "披萨盒最多两层叠放；宽盒与饮料提篮之间的空间要互相配合。",
+    "targetDensity": 0.91,
+    "relief": false,
+    "coldDensity": 0.9183673469387755,
+    "freezerDensity": 0.9166666666666666
+  }
+}

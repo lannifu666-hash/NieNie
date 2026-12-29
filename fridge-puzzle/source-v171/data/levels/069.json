@@ -1,0 +1,237 @@
+{
+  "id": 69,
+  "chapter": 7,
+  "chapterTitle": "家庭大采购",
+  "title": "家庭采购清单",
+  "description": "采购清单三线规划：蔬菜装筐、奶酪叠放、冷冻大包装并排。",
+  "difficulty": 4,
+  "items": [
+    {
+      "id": "crate",
+      "food": "crate",
+      "w": 3,
+      "h": 2,
+      "zone": "cold",
+      "container": true
+    },
+    {
+      "id": "mushrooms",
+      "food": "mushrooms",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "mushrooms-2",
+      "food": "mushrooms",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "mushrooms-3",
+      "food": "mushrooms",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "pepper",
+      "food": "pepper",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "waterPack",
+      "food": "waterPack",
+      "w": 4,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "wholeHam",
+      "food": "wholeHam",
+      "w": 3,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "duckEggs",
+      "food": "duckEggs",
+      "w": 3,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "tofuBag",
+      "food": "tofuBag",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "tofuBag-2",
+      "food": "tofuBag",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "cheeseSlices",
+      "food": "cheeseSlices",
+      "w": 3,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "cheeseSlices-2",
+      "food": "cheeseSlices",
+      "w": 3,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "cheeseSlices-3",
+      "food": "cheeseSlices",
+      "w": 3,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "nutTin",
+      "food": "nutTin",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "steakPack",
+      "food": "steakPack",
+      "w": 3,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "steakPack-2",
+      "food": "steakPack",
+      "w": 3,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "prawnTray",
+      "food": "prawnTray",
+      "w": 4,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "ice",
+      "food": "ice",
+      "w": 1,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "butter",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-2",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-3",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-4",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-5",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-6",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "freezer"
+    }
+  ],
+  "zones": {
+    "cold": {
+      "cols": 7,
+      "rows": 7,
+      "shelves": [
+        2,
+        4
+      ],
+      "blocked": []
+    },
+    "freezer": {
+      "cols": 6,
+      "rows": 4,
+      "shelves": [],
+      "blocked": []
+    }
+  },
+  "initial": [],
+  "goal": {
+    "type": "allPlaced"
+  },
+  "scoring": {
+    "threeMaxHints": 0,
+    "twoMaxHints": 2,
+    "conditions": [
+      {
+        "type": "stored",
+        "count": 3
+      }
+    ],
+    "threeMaxMoves": 27,
+    "twoMaxMoves": 33
+  },
+  "mechanics": {
+    "stack": {
+      "foods": [
+        "cheeseSlices"
+      ],
+      "max": 3
+    },
+    "basket": {
+      "capacity": 3,
+      "innerW": 2,
+      "innerH": 1,
+      "allowedFoods": [
+        "pepper",
+        "mushrooms"
+      ]
+    }
+  },
+  "design": {
+    "theme": "家庭大采购",
+    "challenge": "采购清单三线规划：蔬菜装筐、奶酪叠放、冷冻大包装并排。",
+    "targetDensity": 0.94,
+    "relief": false,
+    "coldDensity": 0.9591836734693877,
+    "freezerDensity": 0.9583333333333334
+  }
+}

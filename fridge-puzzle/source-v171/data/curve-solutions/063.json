@@ -1,0 +1,100 @@
+[
+  {
+    "id": "waterPack",
+    "zone": "cold",
+    "x": 1,
+    "y": 5,
+    "rotation": 0
+  },
+  {
+    "id": "waterPack-2",
+    "zone": "cold",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "wholeHam",
+    "zone": "cold",
+    "x": 2,
+    "y": 2,
+    "rotation": 90
+  },
+  {
+    "id": "duckEggs",
+    "zone": "cold",
+    "x": 4,
+    "y": 2,
+    "rotation": 90
+  },
+  {
+    "id": "nutTin",
+    "zone": "cold",
+    "x": 0,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "cheeseSlices",
+    "zone": "cold",
+    "x": 2,
+    "y": 7,
+    "rotation": 0
+  },
+  {
+    "id": "cheeseSlices-2",
+    "zone": "cold",
+    "x": 2,
+    "y": 7,
+    "rotation": 0
+  },
+  {
+    "id": "yogurt",
+    "zone": "cold",
+    "x": 4,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "butter",
+    "zone": "cold",
+    "x": 5,
+    "y": 5,
+    "rotation": 0
+  },
+  {
+    "id": "butter-2",
+    "zone": "cold",
+    "x": 1,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "butter-3",
+    "zone": "cold",
+    "x": 1,
+    "y": 7,
+    "rotation": 0
+  },
+  {
+    "id": "prawnTray",
+    "zone": "freezer",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "steakPack",
+    "zone": "freezer",
+    "x": 0,
+    "y": 2,
+    "rotation": 90
+  },
+  {
+    "id": "wontonBag",
+    "zone": "freezer",
+    "x": 2,
+    "y": 2,
+    "rotation": 90
+  }
+]

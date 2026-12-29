@@ -1,0 +1,228 @@
+{
+  "id": 99,
+  "chapter": 10,
+  "chapterTitle": "终极收纳大师",
+  "title": "最后一格",
+  "description": "最后的零散空隙要与双区选择一起规划，大件不能被提前切碎。同类包装最多叠3件；先移动挡住大件的已放小包装；熟食分享拼盘、海鲜盛宴拼盘可自选冷藏或冷冻。",
+  "difficulty": 4.97,
+  "items": [
+    {
+      "id": "festivalGift",
+      "food": "festivalGift",
+      "w": 3,
+      "h": 3,
+      "zone": "cold"
+    },
+    {
+      "id": "deliPlatter",
+      "food": "deliPlatter",
+      "w": 4,
+      "h": 2,
+      "zone": "cold",
+      "allowedZones": [
+        "cold",
+        "freezer"
+      ]
+    },
+    {
+      "id": "saladBowl",
+      "food": "saladBowl",
+      "w": 3,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "donutBox",
+      "food": "donutBox",
+      "w": 3,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "donutBox-2",
+      "food": "donutBox",
+      "w": 3,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "cheeseSlices",
+      "food": "cheeseSlices",
+      "w": 3,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "cheeseSlices-2",
+      "food": "cheeseSlices",
+      "w": 3,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "cheeseSlices-3",
+      "food": "cheeseSlices",
+      "w": 3,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "creamCheese",
+      "food": "creamCheese",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "creamCheese-2",
+      "food": "creamCheese",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "creamCheese-3",
+      "food": "creamCheese",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "kingCrab",
+      "food": "kingCrab",
+      "w": 4,
+      "h": 3,
+      "zone": "freezer"
+    },
+    {
+      "id": "seafoodPlatter",
+      "food": "seafoodPlatter",
+      "w": 4,
+      "h": 2,
+      "zone": "freezer",
+      "allowedZones": [
+        "cold",
+        "freezer"
+      ]
+    },
+    {
+      "id": "steakPack",
+      "food": "steakPack",
+      "w": 3,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "steakPack-2",
+      "food": "steakPack",
+      "w": 3,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "yeastSachet",
+      "food": "yeastSachet",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "yeastSachet-2",
+      "food": "yeastSachet",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "wontonBag",
+      "food": "wontonBag",
+      "w": 3,
+      "h": 2,
+      "zone": "freezer"
+    }
+  ],
+  "zones": {
+    "cold": {
+      "cols": 5,
+      "rows": 8,
+      "shelves": [
+        2
+      ],
+      "blocked": [
+        {
+          "x": 4,
+          "y": 7,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 4,
+          "y": 6,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 4,
+          "y": 5,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 4,
+          "y": 4,
+          "w": 1,
+          "h": 1
+        }
+      ]
+    },
+    "freezer": {
+      "cols": 8,
+      "rows": 4,
+      "shelves": [],
+      "blocked": []
+    }
+  },
+  "initial": [
+    {
+      "id": "yeastSachet",
+      "zone": "cold",
+      "rotation": 0,
+      "x": 1,
+      "y": 2
+    }
+  ],
+  "goal": {
+    "type": "allPlaced",
+    "rules": []
+  },
+  "scoring": {
+    "threeMaxHints": 0,
+    "twoMaxHints": 2,
+    "threeMaxMoves": 22,
+    "twoMaxMoves": 27,
+    "conditions": []
+  },
+  "mechanics": {
+    "stack": {
+      "foods": [
+        "donutBox",
+        "cheeseSlices",
+        "creamCheese",
+        "steakPack"
+      ],
+      "max": 3
+    }
+  },
+  "design": {
+    "theme": "终极收纳大师",
+    "challenge": "最后的空隙留给小袋原料；先移动挡路小件，再将每块空间利用好。",
+    "targetDensity": 1,
+    "relief": false,
+    "coldDensity": 1,
+    "freezerDensity": 1,
+    "dualZoneChoice": true,
+    "revision": "curve-1",
+    "planningStage": "章节组合进阶",
+    "initialNeedsRelocation": true
+  }
+}

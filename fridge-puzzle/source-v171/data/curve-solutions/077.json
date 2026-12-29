@@ -1,0 +1,139 @@
+[
+  {
+    "id": "basket",
+    "zone": "cold",
+    "x": 3,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "cakeBox",
+    "zone": "cold",
+    "x": 0,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "flourBag",
+    "zone": "cold",
+    "x": 0,
+    "y": 0,
+    "rotation": 90
+  },
+  {
+    "id": "cocoaTin",
+    "zone": "cold",
+    "x": 4,
+    "y": 6,
+    "rotation": 0
+  },
+  {
+    "id": "cookieBox",
+    "zone": "cold",
+    "x": 3,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "creamCheese",
+    "zone": "cold",
+    "x": 4,
+    "y": 4,
+    "rotation": 90
+  },
+  {
+    "id": "creamCheese-2",
+    "zone": "cold",
+    "x": 4,
+    "y": 4,
+    "rotation": 90
+  },
+  {
+    "id": "chocolateBar",
+    "zone": "cold",
+    "x": 3,
+    "y": 4,
+    "rotation": 90
+  },
+  {
+    "id": "chocolateBar-2",
+    "zone": "cold",
+    "x": 1,
+    "y": 7,
+    "rotation": 0
+  },
+  {
+    "id": "chocolateBar-3",
+    "zone": "cold",
+    "x": 0,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "chocolateBar-4",
+    "zone": "cold",
+    "x": 0,
+    "y": 3,
+    "rotation": 0
+  },
+  {
+    "id": "puffBox",
+    "zone": "freezer",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "puffBox-2",
+    "zone": "freezer",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "puffBox-3",
+    "zone": "freezer",
+    "x": 0,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "iceCubeTray",
+    "zone": "freezer",
+    "x": 4,
+    "y": 0,
+    "rotation": 90
+  },
+  {
+    "id": "cherries",
+    "zone": "cold",
+    "x": 3,
+    "y": 0,
+    "rotation": 0,
+    "containedIn": "basket"
+  },
+  {
+    "id": "cherries-2",
+    "zone": "cold",
+    "x": 3,
+    "y": 0,
+    "rotation": 0,
+    "containedIn": "basket"
+  },
+  {
+    "id": "kiwi",
+    "zone": "cold",
+    "x": 3,
+    "y": 0,
+    "rotation": 0,
+    "containedIn": "basket"
+  },
+  {
+    "id": "kiwi-2",
+    "zone": "cold",
+    "x": 3,
+    "y": 0,
+    "rotation": 0,
+    "containedIn": "basket"
+  }
+]

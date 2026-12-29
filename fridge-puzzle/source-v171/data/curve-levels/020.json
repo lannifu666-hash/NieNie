@@ -1,0 +1,195 @@
+{
+  "id": 20,
+  "chapter": 2,
+  "chapterTitle": "早餐时光",
+  "title": "早餐收纳王",
+  "difficulty": 2.3,
+  "description": "章节挑战。早餐章挑战：三层叠放、长条与大方盒同时排布。同类包装最多叠3件。",
+  "zones": {
+    "cold": {
+      "cols": 7,
+      "rows": 7,
+      "shelves": [
+        2,
+        4
+      ],
+      "blocked": []
+    },
+    "freezer": {
+      "cols": 7,
+      "rows": 3,
+      "shelves": [],
+      "blocked": []
+    }
+  },
+  "items": [
+    {
+      "id": "toast",
+      "food": "toast",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "toast-2",
+      "food": "toast",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "toast-3",
+      "food": "toast",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "eggCarton",
+      "food": "eggCarton",
+      "w": 3,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "oats",
+      "food": "oats",
+      "w": 2,
+      "h": 3,
+      "zone": "cold"
+    },
+    {
+      "id": "bacon",
+      "food": "bacon",
+      "w": 3,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "sandwich",
+      "food": "sandwich",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "cream",
+      "food": "cream",
+      "w": 1,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "butter",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-2",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "milk",
+      "food": "milk",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "cheese",
+      "food": "cheese",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "orange",
+      "food": "orange",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "orange-2",
+      "food": "orange",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "bagel",
+      "food": "bagel",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "cheese-2",
+      "food": "cheese",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "bagel-2",
+      "food": "bagel",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "pizza",
+      "food": "pizza",
+      "w": 3,
+      "h": 3,
+      "zone": "freezer"
+    },
+    {
+      "id": "fries",
+      "food": "fries",
+      "w": 2,
+      "h": 3,
+      "zone": "freezer"
+    },
+    {
+      "id": "mackerelPack",
+      "food": "mackerelPack",
+      "w": 4,
+      "h": 1,
+      "zone": "freezer"
+    }
+  ],
+  "initial": [],
+  "goal": {
+    "type": "allPlaced",
+    "rules": []
+  },
+  "scoring": {
+    "threeMaxHints": 0,
+    "twoMaxHints": 2,
+    "threeMaxMoves": 26,
+    "twoMaxMoves": 31,
+    "conditions": []
+  },
+  "mechanics": {
+    "stack": {
+      "foods": [
+        "toast"
+      ],
+      "max": 3
+    }
+  },
+  "design": {
+    "revision": "curve-1",
+    "targetDensity": 0.93,
+    "coldDensity": 0.9591836734693877,
+    "freezerDensity": 0.9047619047619048,
+    "planningStage": "叠放教学与组合",
+    "initialNeedsRelocation": false
+  }
+}

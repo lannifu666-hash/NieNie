@@ -1,0 +1,200 @@
+{
+  "id": 57,
+  "chapter": 6,
+  "chapterTitle": "蔬菜大丰收",
+  "title": "田间小憩",
+  "description": "没有筐的整理练习，长条与小菜共同保留取用通道。青椒右侧留出取用通道。",
+  "difficulty": 3.55,
+  "items": [
+    {
+      "id": "mushrooms",
+      "food": "mushrooms",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "mushrooms-2",
+      "food": "mushrooms",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "pepper",
+      "food": "pepper",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "pepper-2",
+      "food": "pepper",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "pepper-3",
+      "food": "pepper",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "cabbage",
+      "food": "cabbage",
+      "w": 2,
+      "h": 3,
+      "zone": "cold"
+    },
+    {
+      "id": "corn",
+      "food": "corn",
+      "w": 1,
+      "h": 3,
+      "zone": "cold"
+    },
+    {
+      "id": "cucumber",
+      "food": "cucumber",
+      "w": 1,
+      "h": 4,
+      "zone": "cold"
+    },
+    {
+      "id": "avocado",
+      "food": "avocado",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "tomato",
+      "food": "tomato",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "orange",
+      "food": "orange",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "orange-2",
+      "food": "orange",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "shrimp",
+      "food": "shrimp",
+      "w": 3,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "ice",
+      "food": "ice",
+      "w": 1,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "frozenBerries",
+      "food": "frozenBerries",
+      "w": 2,
+      "h": 2,
+      "zone": "freezer"
+    }
+  ],
+  "zones": {
+    "cold": {
+      "cols": 7,
+      "rows": 5,
+      "shelves": [
+        2,
+        4
+      ],
+      "blocked": [
+        {
+          "x": 0,
+          "y": 4,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 0,
+          "y": 3,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "w": 1,
+          "h": 1
+        }
+      ]
+    },
+    "freezer": {
+      "cols": 5,
+      "rows": 3,
+      "shelves": [],
+      "blocked": [
+        {
+          "x": 4,
+          "y": 2,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 4,
+          "y": 1,
+          "w": 1,
+          "h": 1
+        }
+      ]
+    }
+  },
+  "initial": [],
+  "goal": {
+    "type": "allPlaced",
+    "rules": [
+      {
+        "type": "access",
+        "id": "pepper"
+      }
+    ]
+  },
+  "scoring": {
+    "threeMaxHints": 0,
+    "twoMaxHints": 2,
+    "threeMaxMoves": 19,
+    "twoMaxMoves": 24,
+    "conditions": [
+      {
+        "type": "turned",
+        "count": 1
+      }
+    ]
+  },
+  "design": {
+    "revision": "curve-1",
+    "targetDensity": 0.9688000000000001,
+    "coldDensity": 0.967741935483871,
+    "freezerDensity": 0.9230769230769231,
+    "planningStage": "章节组合进阶",
+    "initialNeedsRelocation": false
+  }
+}

@@ -1,0 +1,163 @@
+[
+  {
+    "id": "cakeBox",
+    "zone": "cold",
+    "x": 2,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "cakeBox-2",
+    "zone": "cold",
+    "x": 1,
+    "y": 5,
+    "rotation": 0
+  },
+  {
+    "id": "kiwi",
+    "zone": "cold",
+    "x": 1,
+    "y": 1,
+    "rotation": 0
+  },
+  {
+    "id": "kiwi-2",
+    "zone": "cold",
+    "x": 0,
+    "y": 7,
+    "rotation": 0
+  },
+  {
+    "id": "cherries",
+    "zone": "cold",
+    "x": 0,
+    "y": 3,
+    "rotation": 90
+  },
+  {
+    "id": "cherries-2",
+    "zone": "cold",
+    "x": 5,
+    "y": 0,
+    "rotation": 90
+  },
+  {
+    "id": "flourBag",
+    "zone": "cold",
+    "x": 1,
+    "y": 3,
+    "rotation": 90
+  },
+  {
+    "id": "cookieBox",
+    "zone": "cold",
+    "x": 4,
+    "y": 3,
+    "rotation": 90
+  },
+  {
+    "id": "cookieBox-2",
+    "zone": "cold",
+    "x": 4,
+    "y": 3,
+    "rotation": 90
+  },
+  {
+    "id": "creamCheese",
+    "zone": "cold",
+    "x": 0,
+    "y": 5,
+    "rotation": 90
+  },
+  {
+    "id": "creamCheese-2",
+    "zone": "cold",
+    "x": 0,
+    "y": 5,
+    "rotation": 90
+  },
+  {
+    "id": "creamCheese-3",
+    "zone": "cold",
+    "x": 0,
+    "y": 5,
+    "rotation": 90
+  },
+  {
+    "id": "chocolateBar",
+    "zone": "cold",
+    "x": 0,
+    "y": 0,
+    "rotation": 90
+  },
+  {
+    "id": "chocolateBar-2",
+    "zone": "cold",
+    "x": 0,
+    "y": 0,
+    "rotation": 90
+  },
+  {
+    "id": "chocolateBar-3",
+    "zone": "cold",
+    "x": 0,
+    "y": 0,
+    "rotation": 90
+  },
+  {
+    "id": "cocoaTin",
+    "zone": "cold",
+    "x": 4,
+    "y": 6,
+    "rotation": 0
+  },
+  {
+    "id": "yeastSachet",
+    "zone": "cold",
+    "x": 1,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "yeastSachet-2",
+    "zone": "cold",
+    "x": 1,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "yeastSachet-3",
+    "zone": "cold",
+    "x": 5,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "puffBox",
+    "zone": "freezer",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "puffBox-2",
+    "zone": "freezer",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "puffBox-3",
+    "zone": "freezer",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "iceSandwich",
+    "zone": "freezer",
+    "x": 0,
+    "y": 2,
+    "rotation": 0
+  }
+]

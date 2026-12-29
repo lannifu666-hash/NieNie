@@ -1,0 +1,227 @@
+{
+  "id": 59,
+  "chapter": 6,
+  "chapterTitle": "蔬菜大丰收",
+  "title": "蔬菜错位挑战",
+  "description": "蔬菜需要错位和分隔，指定小菜仍要能从右侧取出。先移动挡住大件的已放小包装；黄瓜与玉米之间至少隔一格；青椒右侧留出取用通道。",
+  "difficulty": 3.62,
+  "items": [
+    {
+      "id": "pumpkin",
+      "food": "pumpkin",
+      "w": 3,
+      "h": 3,
+      "zone": "cold"
+    },
+    {
+      "id": "cabbage",
+      "food": "cabbage",
+      "w": 2,
+      "h": 3,
+      "zone": "cold"
+    },
+    {
+      "id": "cucumber",
+      "food": "cucumber",
+      "w": 1,
+      "h": 4,
+      "zone": "cold"
+    },
+    {
+      "id": "corn",
+      "food": "corn",
+      "w": 1,
+      "h": 3,
+      "zone": "cold"
+    },
+    {
+      "id": "corn-2",
+      "food": "corn",
+      "w": 1,
+      "h": 3,
+      "zone": "cold"
+    },
+    {
+      "id": "mushrooms",
+      "food": "mushrooms",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "mushrooms-2",
+      "food": "mushrooms",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "mushrooms-3",
+      "food": "mushrooms",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "mushrooms-4",
+      "food": "mushrooms",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "mushrooms-5",
+      "food": "mushrooms",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "pepper",
+      "food": "pepper",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "pepper-2",
+      "food": "pepper",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "pepper-3",
+      "food": "pepper",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "pepper-4",
+      "food": "pepper",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "avocado",
+      "food": "avocado",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "pops",
+      "food": "pops",
+      "w": 3,
+      "h": 1,
+      "zone": "freezer"
+    },
+    {
+      "id": "dumpling",
+      "food": "dumpling",
+      "w": 2,
+      "h": 1,
+      "zone": "freezer"
+    },
+    {
+      "id": "iceCubeTray",
+      "food": "iceCubeTray",
+      "w": 3,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "frozenBerries",
+      "food": "frozenBerries",
+      "w": 2,
+      "h": 2,
+      "zone": "freezer"
+    }
+  ],
+  "zones": {
+    "cold": {
+      "cols": 6,
+      "rows": 8,
+      "shelves": [
+        2,
+        4
+      ],
+      "blocked": [
+        {
+          "x": 0,
+          "y": 7,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 0,
+          "y": 6,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 0,
+          "y": 5,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 0,
+          "y": 4,
+          "w": 1,
+          "h": 1
+        }
+      ]
+    },
+    "freezer": {
+      "cols": 4,
+      "rows": 4,
+      "shelves": [
+        1
+      ],
+      "blocked": []
+    }
+  },
+  "initial": [
+    {
+      "id": "mushrooms",
+      "zone": "cold",
+      "rotation": 0,
+      "x": 1,
+      "y": 4
+    }
+  ],
+  "goal": {
+    "type": "allPlaced",
+    "rules": [
+      {
+        "type": "separate",
+        "ids": [
+          "cucumber",
+          "corn"
+        ]
+      },
+      {
+        "type": "access",
+        "id": "pepper"
+      }
+    ]
+  },
+  "scoring": {
+    "threeMaxHints": 0,
+    "twoMaxHints": 2,
+    "threeMaxMoves": 25,
+    "twoMaxMoves": 30,
+    "conditions": []
+  },
+  "design": {
+    "revision": "curve-1",
+    "targetDensity": 0.9764,
+    "coldDensity": 0.9772727272727273,
+    "freezerDensity": 0.9375,
+    "planningStage": "章节组合进阶",
+    "initialNeedsRelocation": true
+  }
+}

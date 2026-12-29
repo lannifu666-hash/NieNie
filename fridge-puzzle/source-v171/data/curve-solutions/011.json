@@ -1,0 +1,107 @@
+[
+  {
+    "id": "toast",
+    "zone": "cold",
+    "x": 5,
+    "y": 2,
+    "rotation": 90
+  },
+  {
+    "id": "toast-2",
+    "zone": "cold",
+    "x": 1,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "eggCarton",
+    "zone": "cold",
+    "x": 1,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "cream",
+    "zone": "cold",
+    "x": 5,
+    "y": 6,
+    "rotation": 0
+  },
+  {
+    "id": "milk",
+    "zone": "cold",
+    "x": 3,
+    "y": 5,
+    "rotation": 0
+  },
+  {
+    "id": "yogurt",
+    "zone": "cold",
+    "x": 3,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "box",
+    "zone": "cold",
+    "x": 4,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "cheese",
+    "zone": "cold",
+    "x": 0,
+    "y": 6,
+    "rotation": 0
+  },
+  {
+    "id": "sandwich",
+    "zone": "cold",
+    "x": 0,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "bagel",
+    "zone": "cold",
+    "x": 4,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "juice",
+    "zone": "cold",
+    "x": 2,
+    "y": 7,
+    "rotation": 90
+  },
+  {
+    "id": "box-2",
+    "zone": "cold",
+    "x": 2,
+    "y": 5,
+    "rotation": 90
+  },
+  {
+    "id": "fish",
+    "zone": "freezer",
+    "x": 0,
+    "y": 1,
+    "rotation": 0
+  },
+  {
+    "id": "dumpling",
+    "zone": "freezer",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "ice",
+    "zone": "freezer",
+    "x": 1,
+    "y": 2,
+    "rotation": 90
+  }
+]

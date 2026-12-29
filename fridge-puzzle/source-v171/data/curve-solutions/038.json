@@ -1,0 +1,135 @@
+[
+  {
+    "id": "popBottle",
+    "zone": "cold",
+    "x": 3,
+    "y": 3,
+    "rotation": 0
+  },
+  {
+    "id": "tea",
+    "zone": "cold",
+    "x": 3,
+    "y": 0,
+    "rotation": 90
+  },
+  {
+    "id": "tea-2",
+    "zone": "cold",
+    "x": 0,
+    "y": 0,
+    "rotation": 90
+  },
+  {
+    "id": "sport",
+    "zone": "cold",
+    "x": 0,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "sport-2",
+    "zone": "cold",
+    "x": 5,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "spark",
+    "zone": "cold",
+    "x": 1,
+    "y": 3,
+    "rotation": 0
+  },
+  {
+    "id": "spark-2",
+    "zone": "cold",
+    "x": 4,
+    "y": 3,
+    "rotation": 0
+  },
+  {
+    "id": "coffee",
+    "zone": "cold",
+    "x": 5,
+    "y": 5,
+    "rotation": 0
+  },
+  {
+    "id": "coffee-2",
+    "zone": "cold",
+    "x": 2,
+    "y": 3,
+    "rotation": 0
+  },
+  {
+    "id": "coffee-3",
+    "zone": "cold",
+    "x": 1,
+    "y": 6,
+    "rotation": 0
+  },
+  {
+    "id": "coffee-4",
+    "zone": "cold",
+    "x": 2,
+    "y": 6,
+    "rotation": 0
+  },
+  {
+    "id": "coffee-5",
+    "zone": "cold",
+    "x": 2,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "soy",
+    "zone": "cold",
+    "x": 0,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "soy-2",
+    "zone": "cold",
+    "x": 3,
+    "y": 2,
+    "rotation": 90
+  },
+  {
+    "id": "soy-3",
+    "zone": "cold",
+    "x": 1,
+    "y": 2,
+    "rotation": 90
+  },
+  {
+    "id": "fish",
+    "zone": "freezer",
+    "x": 0,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "dumpling",
+    "zone": "freezer",
+    "x": 3,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "ice",
+    "zone": "freezer",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "frozenPeas",
+    "zone": "freezer",
+    "x": 1,
+    "y": 0,
+    "rotation": 0
+  }
+]

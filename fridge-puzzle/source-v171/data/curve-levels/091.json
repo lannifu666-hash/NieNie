@@ -1,0 +1,203 @@
+{
+  "id": 91,
+  "chapter": 10,
+  "chapterTitle": "终极收纳大师",
+  "title": "最后的挑战",
+  "description": "终章从礼盒与海鲜开始，比较两区分配和连续空间。同类包装最多叠2件；熟食分享拼盘、海鲜盛宴拼盘可自选冷藏或冷冻。",
+  "difficulty": 4.7,
+  "items": [
+    {
+      "id": "fruitGift",
+      "food": "fruitGift",
+      "w": 4,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "festivalGift",
+      "food": "festivalGift",
+      "w": 3,
+      "h": 3,
+      "zone": "cold"
+    },
+    {
+      "id": "deliPlatter",
+      "food": "deliPlatter",
+      "w": 4,
+      "h": 2,
+      "zone": "cold",
+      "allowedZones": [
+        "cold",
+        "freezer"
+      ]
+    },
+    {
+      "id": "creamCheese",
+      "food": "creamCheese",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "creamCheese-2",
+      "food": "creamCheese",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "nutTin",
+      "food": "nutTin",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "cheeseSlices",
+      "food": "cheeseSlices",
+      "w": 3,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "cheeseSlices-2",
+      "food": "cheeseSlices",
+      "w": 3,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "kingCrab",
+      "food": "kingCrab",
+      "w": 4,
+      "h": 3,
+      "zone": "freezer"
+    },
+    {
+      "id": "seafoodPlatter",
+      "food": "seafoodPlatter",
+      "w": 4,
+      "h": 2,
+      "zone": "freezer",
+      "allowedZones": [
+        "cold",
+        "freezer"
+      ]
+    },
+    {
+      "id": "yeastSachet",
+      "food": "yeastSachet",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "yeastSachet-2",
+      "food": "yeastSachet",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "frozenBerries",
+      "food": "frozenBerries",
+      "w": 2,
+      "h": 2,
+      "zone": "freezer"
+    }
+  ],
+  "zones": {
+    "cold": {
+      "cols": 5,
+      "rows": 8,
+      "shelves": [
+        3,
+        5
+      ],
+      "blocked": [
+        {
+          "x": 4,
+          "y": 7,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 4,
+          "y": 6,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 4,
+          "y": 5,
+          "w": 1,
+          "h": 1
+        }
+      ]
+    },
+    "freezer": {
+      "cols": 8,
+      "rows": 4,
+      "shelves": [],
+      "blocked": [
+        {
+          "x": 7,
+          "y": 3,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 7,
+          "y": 2,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 7,
+          "y": 1,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 7,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        }
+      ]
+    }
+  },
+  "initial": [],
+  "goal": {
+    "type": "allPlaced",
+    "rules": []
+  },
+  "scoring": {
+    "threeMaxHints": 0,
+    "twoMaxHints": 2,
+    "threeMaxMoves": 15,
+    "twoMaxMoves": 20,
+    "conditions": []
+  },
+  "mechanics": {
+    "stack": {
+      "foods": [
+        "creamCheese",
+        "cheeseSlices"
+      ],
+      "max": 2
+    }
+  },
+  "design": {
+    "theme": "终极收纳大师",
+    "challenge": "终章开场：礼盒和熟食分层，帝王蟹需要冷冻区完整大块空间。",
+    "targetDensity": 0.9780000000000001,
+    "relief": false,
+    "coldDensity": 0.972972972972973,
+    "freezerDensity": 0.8571428571428571,
+    "dualZoneChoice": true,
+    "revision": "curve-1",
+    "planningStage": "章节组合进阶",
+    "initialNeedsRelocation": false
+  }
+}

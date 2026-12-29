@@ -1,0 +1,152 @@
+[
+  {
+    "id": "birthdayTower",
+    "zone": "cold",
+    "x": 2,
+    "y": 0,
+    "rotation": 90
+  },
+  {
+    "id": "crate",
+    "zone": "cold",
+    "x": 0,
+    "y": 0,
+    "rotation": 90
+  },
+  {
+    "id": "fruitGift",
+    "zone": "cold",
+    "x": 1,
+    "y": 3,
+    "rotation": 0
+  },
+  {
+    "id": "deliPlatter",
+    "zone": "cold",
+    "x": 1,
+    "y": 5,
+    "rotation": 0
+  },
+  {
+    "id": "cheeseSlices",
+    "zone": "cold",
+    "x": 0,
+    "y": 3,
+    "rotation": 90
+  },
+  {
+    "id": "cheeseSlices-2",
+    "zone": "cold",
+    "x": 0,
+    "y": 3,
+    "rotation": 90
+  },
+  {
+    "id": "cheeseSlices-3",
+    "zone": "cold",
+    "x": 0,
+    "y": 3,
+    "rotation": 90
+  },
+  {
+    "id": "creamCheese",
+    "zone": "cold",
+    "x": 5,
+    "y": 4,
+    "rotation": 90
+  },
+  {
+    "id": "creamCheese-2",
+    "zone": "cold",
+    "x": 5,
+    "y": 4,
+    "rotation": 90
+  },
+  {
+    "id": "creamCheese-3",
+    "zone": "cold",
+    "x": 5,
+    "y": 4,
+    "rotation": 90
+  },
+  {
+    "id": "yeastSachet",
+    "zone": "cold",
+    "x": 5,
+    "y": 3,
+    "rotation": 0
+  },
+  {
+    "id": "yeastSachet-2",
+    "zone": "cold",
+    "x": 5,
+    "y": 6,
+    "rotation": 0
+  },
+  {
+    "id": "kingCrab",
+    "zone": "freezer",
+    "x": 0,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "seafoodPlatter",
+    "zone": "freezer",
+    "x": 4,
+    "y": 1,
+    "rotation": 90
+  },
+  {
+    "id": "steakPack",
+    "zone": "freezer",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "steakPack-2",
+    "zone": "freezer",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "steakPack-3",
+    "zone": "freezer",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "mackerelPack",
+    "zone": "freezer",
+    "x": 3,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "mushrooms",
+    "zone": "cold",
+    "x": 0,
+    "y": 0,
+    "rotation": 0,
+    "containedIn": "crate"
+  },
+  {
+    "id": "mushrooms-2",
+    "zone": "cold",
+    "x": 0,
+    "y": 0,
+    "rotation": 0,
+    "containedIn": "crate"
+  },
+  {
+    "id": "mushrooms-3",
+    "zone": "cold",
+    "x": 0,
+    "y": 0,
+    "rotation": 0,
+    "containedIn": "crate"
+  }
+]

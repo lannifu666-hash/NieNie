@@ -1,0 +1,170 @@
+{
+  "id": 13,
+  "chapter": 2,
+  "chapterTitle": "早餐时光",
+  "title": "长条早餐",
+  "difficulty": 2.07,
+  "description": "长条食品朝向不同会留下不同空隙，别急着用小件占满角落。",
+  "zones": {
+    "cold": {
+      "cols": 6,
+      "rows": 8,
+      "shelves": [
+        2,
+        5
+      ],
+      "blocked": [
+        {
+          "x": 5,
+          "y": 7,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 5,
+          "y": 6,
+          "w": 1,
+          "h": 1
+        }
+      ]
+    },
+    "freezer": {
+      "cols": 4,
+      "rows": 3,
+      "shelves": [],
+      "blocked": []
+    }
+  },
+  "items": [
+    {
+      "id": "toast",
+      "food": "toast",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "toast-2",
+      "food": "toast",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "toast-3",
+      "food": "toast",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "eggCarton",
+      "food": "eggCarton",
+      "w": 3,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "sandwich",
+      "food": "sandwich",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "bagel",
+      "food": "bagel",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "box",
+      "food": "box",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "milk",
+      "food": "milk",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "yogurt",
+      "food": "yogurt",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "bacon",
+      "food": "bacon",
+      "w": 3,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "cream",
+      "food": "cream",
+      "w": 1,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "cheese",
+      "food": "cheese",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "buns",
+      "food": "buns",
+      "w": 2,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "fish",
+      "food": "fish",
+      "w": 3,
+      "h": 1,
+      "zone": "freezer"
+    },
+    {
+      "id": "iceSandwich",
+      "food": "iceSandwich",
+      "w": 3,
+      "h": 1,
+      "zone": "freezer"
+    }
+  ],
+  "initial": [],
+  "goal": {
+    "type": "allPlaced",
+    "rules": []
+  },
+  "scoring": {
+    "threeMaxHints": 0,
+    "twoMaxHints": 2,
+    "threeMaxMoves": 21,
+    "twoMaxMoves": 26,
+    "conditions": [
+      {
+        "type": "turned",
+        "count": 1
+      }
+    ]
+  },
+  "design": {
+    "revision": "curve-1",
+    "targetDensity": 0.84,
+    "coldDensity": 0.8478260869565217,
+    "freezerDensity": 0.8333333333333334,
+    "planningStage": "长条与空间预留",
+    "initialNeedsRelocation": false
+  }
+}

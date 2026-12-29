@@ -1,0 +1,162 @@
+[
+  {
+    "id": "crate",
+    "zone": "cold",
+    "x": 0,
+    "y": 3,
+    "rotation": 0
+  },
+  {
+    "id": "crate-2",
+    "zone": "cold",
+    "x": 1,
+    "y": 5,
+    "rotation": 0
+  },
+  {
+    "id": "pumpkin",
+    "zone": "cold",
+    "x": 4,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "cabbage",
+    "zone": "cold",
+    "x": 1,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "cabbage-2",
+    "zone": "cold",
+    "x": 4,
+    "y": 0,
+    "rotation": 90
+  },
+  {
+    "id": "cucumber",
+    "zone": "cold",
+    "x": 3,
+    "y": 2,
+    "rotation": 90
+  },
+  {
+    "id": "corn",
+    "zone": "cold",
+    "x": 3,
+    "y": 3,
+    "rotation": 90
+  },
+  {
+    "id": "aubergine",
+    "zone": "cold",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "pepper-2",
+    "zone": "cold",
+    "x": 3,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "pepper-3",
+    "zone": "cold",
+    "x": 3,
+    "y": 4,
+    "rotation": 0
+  },
+  {
+    "id": "pepper-4",
+    "zone": "cold",
+    "x": 3,
+    "y": 1,
+    "rotation": 0
+  },
+  {
+    "id": "frozenPeas",
+    "zone": "freezer",
+    "x": 0,
+    "y": 2,
+    "rotation": 0
+  },
+  {
+    "id": "shrimp",
+    "zone": "freezer",
+    "x": 2,
+    "y": 1,
+    "rotation": 90
+  },
+  {
+    "id": "mackerelPack",
+    "zone": "freezer",
+    "x": 3,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "iceSandwich",
+    "zone": "freezer",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  {
+    "id": "shrimp-2",
+    "zone": "freezer",
+    "x": 4,
+    "y": 1,
+    "rotation": 90
+  },
+  {
+    "id": "mushrooms",
+    "zone": "cold",
+    "x": 0,
+    "y": 3,
+    "rotation": 0,
+    "containedIn": "crate"
+  },
+  {
+    "id": "mushrooms-2",
+    "zone": "cold",
+    "x": 0,
+    "y": 3,
+    "rotation": 0,
+    "containedIn": "crate"
+  },
+  {
+    "id": "mushrooms-3",
+    "zone": "cold",
+    "x": 0,
+    "y": 3,
+    "rotation": 0,
+    "containedIn": "crate"
+  },
+  {
+    "id": "mushrooms-4",
+    "zone": "cold",
+    "x": 1,
+    "y": 5,
+    "rotation": 0,
+    "containedIn": "crate-2"
+  },
+  {
+    "id": "mushrooms-5",
+    "zone": "cold",
+    "x": 1,
+    "y": 5,
+    "rotation": 0,
+    "containedIn": "crate-2"
+  },
+  {
+    "id": "pepper",
+    "zone": "cold",
+    "x": 1,
+    "y": 5,
+    "rotation": 0,
+    "containedIn": "crate-2"
+  }
+]

@@ -1,0 +1,176 @@
+{
+  "id": 21,
+  "chapter": 3,
+  "chapterTitle": "水果大采购",
+  "title": "鲜果到货",
+  "difficulty": 2.34,
+  "description": "果篮初次教学：大果不能入篮，四件小果需要选择收纳顺序。每篮容量4件。",
+  "zones": {
+    "cold": {
+      "cols": 6,
+      "rows": 8,
+      "shelves": [
+        2,
+        4
+      ],
+      "blocked": [
+        {
+          "x": 5,
+          "y": 7,
+          "w": 1,
+          "h": 1
+        }
+      ]
+    },
+    "freezer": {
+      "cols": 4,
+      "rows": 3,
+      "shelves": [],
+      "blocked": []
+    }
+  },
+  "items": [
+    {
+      "id": "strawberryBox",
+      "food": "strawberryBox",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "pineapple",
+      "food": "pineapple",
+      "w": 2,
+      "h": 3,
+      "zone": "cold"
+    },
+    {
+      "id": "kiwi",
+      "food": "kiwi",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "kiwi-2",
+      "food": "kiwi",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "dragonfruit",
+      "food": "dragonfruit",
+      "w": 2,
+      "h": 3,
+      "zone": "cold"
+    },
+    {
+      "id": "cherries",
+      "food": "cherries",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "cherries-2",
+      "food": "cherries",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "avocado",
+      "food": "avocado",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "banana",
+      "food": "banana",
+      "w": 3,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "grapes",
+      "food": "grapes",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "melon",
+      "food": "melon",
+      "w": 3,
+      "h": 3,
+      "zone": "cold"
+    },
+    {
+      "id": "basket",
+      "food": "basket",
+      "w": 3,
+      "h": 2,
+      "zone": "cold",
+      "container": true
+    },
+    {
+      "id": "buns",
+      "food": "buns",
+      "w": 2,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "fish",
+      "food": "fish",
+      "w": 3,
+      "h": 1,
+      "zone": "freezer"
+    },
+    {
+      "id": "iceSandwich",
+      "food": "iceSandwich",
+      "w": 3,
+      "h": 1,
+      "zone": "freezer"
+    }
+  ],
+  "initial": [],
+  "goal": {
+    "type": "allPlaced",
+    "rules": []
+  },
+  "scoring": {
+    "threeMaxHints": 0,
+    "twoMaxHints": 2,
+    "threeMaxMoves": 21,
+    "twoMaxMoves": 26,
+    "conditions": [
+      {
+        "type": "turned",
+        "count": 1
+      }
+    ]
+  },
+  "mechanics": {
+    "basket": {
+      "capacity": 4,
+      "innerW": 2,
+      "innerH": 1,
+      "allowedFoods": [
+        "kiwi",
+        "cherries"
+      ]
+    }
+  },
+  "design": {
+    "revision": "curve-1",
+    "targetDensity": 0.9,
+    "coldDensity": 0.8936170212765957,
+    "freezerDensity": 0.8333333333333334,
+    "planningStage": "容器容量规划",
+    "initialNeedsRelocation": false
+  }
+}

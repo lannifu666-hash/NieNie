@@ -1,0 +1,196 @@
+{
+  "id": 31,
+  "chapter": 4,
+  "chapterTitle": "饮料补给站",
+  "title": "气泡初到",
+  "description": "高瓶入柜先看整列层高，矮罐不要提前切断长边。",
+  "difficulty": 2.67,
+  "items": [
+    {
+      "id": "spark",
+      "food": "spark",
+      "w": 1,
+      "h": 3,
+      "zone": "cold",
+      "rotations": [
+        0
+      ]
+    },
+    {
+      "id": "spark-2",
+      "food": "spark",
+      "w": 1,
+      "h": 3,
+      "zone": "cold",
+      "rotations": [
+        0
+      ]
+    },
+    {
+      "id": "spark-3",
+      "food": "spark",
+      "w": 1,
+      "h": 3,
+      "zone": "cold",
+      "rotations": [
+        0
+      ]
+    },
+    {
+      "id": "coffee",
+      "food": "coffee",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "coffee-2",
+      "food": "coffee",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "coffee-3",
+      "food": "coffee",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "soy",
+      "food": "soy",
+      "w": 1,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "soy-2",
+      "food": "soy",
+      "w": 1,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "tea",
+      "food": "tea",
+      "w": 2,
+      "h": 3,
+      "zone": "cold"
+    },
+    {
+      "id": "milk",
+      "food": "milk",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "box",
+      "food": "box",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "box-2",
+      "food": "box",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "orange",
+      "food": "orange",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "orange-2",
+      "food": "orange",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "pops",
+      "food": "pops",
+      "w": 3,
+      "h": 1,
+      "zone": "freezer"
+    },
+    {
+      "id": "dumpling",
+      "food": "dumpling",
+      "w": 2,
+      "h": 1,
+      "zone": "freezer"
+    },
+    {
+      "id": "iceCubeTray",
+      "food": "iceCubeTray",
+      "w": 3,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "mackerelPack",
+      "food": "mackerelPack",
+      "w": 4,
+      "h": 1,
+      "zone": "freezer"
+    }
+  ],
+  "zones": {
+    "cold": {
+      "cols": 6,
+      "rows": 6,
+      "shelves": [
+        2
+      ],
+      "blocked": [
+        {
+          "x": 5,
+          "y": 5,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 5,
+          "y": 4,
+          "w": 1,
+          "h": 1
+        }
+      ]
+    },
+    "freezer": {
+      "cols": 6,
+      "rows": 3,
+      "shelves": [
+        2
+      ],
+      "blocked": []
+    }
+  },
+  "initial": [],
+  "goal": {
+    "type": "allPlaced",
+    "rules": []
+  },
+  "scoring": {
+    "threeMaxHints": 0,
+    "twoMaxHints": 2,
+    "threeMaxMoves": 23,
+    "twoMaxMoves": 28,
+    "conditions": []
+  },
+  "design": {
+    "revision": "curve-1",
+    "targetDensity": 0.93,
+    "coldDensity": 0.9411764705882353,
+    "freezerDensity": 0.8333333333333334,
+    "planningStage": "章节组合进阶",
+    "initialNeedsRelocation": false
+  }
+}

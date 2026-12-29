@@ -1,0 +1,2568 @@
+[
+  {
+    "id": 11,
+    "title": "晨光厨房",
+    "before": {
+      "items": 19,
+      "conditions": [],
+      "restrictions": 1
+    },
+    "after": {
+      "items": 15,
+      "coldDensity": 0.8125,
+      "freezerDensity": 0.7777777777777778,
+      "restrictions": 0,
+      "stackedCount": 0,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": []
+    },
+    "searchNodes": 15,
+    "solutions": 2,
+    "description": "蛋盒先留完整矩形，奶盒和长条包装围绕它安排。"
+  },
+  {
+    "id": 12,
+    "title": "鸡蛋搬家",
+    "before": {
+      "items": 18,
+      "conditions": [
+        {
+          "type": "adjacent",
+          "id": "oats",
+          "other": "cheese"
+        }
+      ],
+      "restrictions": 3
+    },
+    "after": {
+      "items": 14,
+      "coldDensity": 0.8367346938775511,
+      "freezerDensity": 0.8,
+      "restrictions": 0,
+      "stackedCount": 0,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": []
+    },
+    "searchNodes": 66,
+    "solutions": 2,
+    "description": "蛋盒与燕麦盒争夺整层，先决定两件大包装的位置。"
+  },
+  {
+    "id": 13,
+    "title": "长条早餐",
+    "before": {
+      "items": 15,
+      "conditions": [
+        {
+          "type": "adjacent",
+          "id": "toast",
+          "other": "yogurt"
+        }
+      ],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 15,
+      "coldDensity": 0.8478260869565217,
+      "freezerDensity": 0.8333333333333334,
+      "restrictions": 0,
+      "stackedCount": 0,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": [
+        {
+          "type": "turned",
+          "count": 1
+        }
+      ]
+    },
+    "searchNodes": 15,
+    "solutions": 2,
+    "description": "长条食品朝向不同会留下不同空隙，别急着用小件占满角落。"
+  },
+  {
+    "id": 14,
+    "title": "贝果早餐",
+    "before": {
+      "items": 19,
+      "conditions": [],
+      "restrictions": 3
+    },
+    "after": {
+      "items": 16,
+      "coldDensity": 0.8653846153846154,
+      "freezerDensity": 0.7857142857142857,
+      "restrictions": 0,
+      "stackedCount": 0,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": [
+        {
+          "type": "adjacent",
+          "id": "iceCubeTray",
+          "other": "pops"
+        }
+      ]
+    },
+    "searchNodes": 1101,
+    "solutions": 2,
+    "description": "方形早餐盒与长条交错，给配餐组合预留相邻空间。鲜奶与燕麦盒要相邻。"
+  },
+  {
+    "id": 15,
+    "title": "燕麦补货",
+    "before": {
+      "items": 19,
+      "conditions": [
+        {
+          "type": "inBand",
+          "id": "oats",
+          "zone": "cold",
+          "minY": 4,
+          "maxY": 4
+        }
+      ],
+      "restrictions": 5
+    },
+    "after": {
+      "items": 16,
+      "coldDensity": 0.8653846153846154,
+      "freezerDensity": 0.8125,
+      "restrictions": 0,
+      "stackedCount": 0,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": []
+    },
+    "searchNodes": 17,
+    "solutions": 2,
+    "description": "两盒燕麦共享有限高层，低矮包装转向后补入余隙。"
+  },
+  {
+    "id": 16,
+    "title": "三明治工坊",
+    "before": {
+      "items": 19,
+      "conditions": [
+        {
+          "type": "adjacent",
+          "id": "sandwich",
+          "other": "eggCarton"
+        }
+      ],
+      "restrictions": 4
+    },
+    "after": {
+      "items": 17,
+      "coldDensity": 0.8846153846153846,
+      "freezerDensity": 0.8235294117647058,
+      "restrictions": 0,
+      "stackedCount": 2,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": []
+    },
+    "searchNodes": 24,
+    "solutions": 2,
+    "description": "第一次两层吐司叠放：先选叠放点，再安排三明治。同类包装最多叠2件。"
+  },
+  {
+    "id": 17,
+    "title": "悠闲早午餐",
+    "before": {
+      "items": 14,
+      "conditions": [],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 15,
+      "coldDensity": 0.8857142857142857,
+      "freezerDensity": 0.8181818181818182,
+      "restrictions": 0,
+      "stackedCount": 2,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": [
+        {
+          "type": "turned",
+          "count": 1
+        }
+      ]
+    },
+    "searchNodes": 14,
+    "solutions": 2,
+    "description": "两层叠放复习，贝果与方盒需要保留整块空间。同类包装最多叠2件。"
+  },
+  {
+    "id": 18,
+    "title": "培根满冰箱",
+    "before": {
+      "items": 22,
+      "conditions": [
+        {
+          "type": "adjacent",
+          "id": "bacon",
+          "other": "eggCarton"
+        }
+      ],
+      "restrictions": 8
+    },
+    "after": {
+      "items": 21,
+      "coldDensity": 0.8653846153846154,
+      "freezerDensity": 0.8333333333333334,
+      "restrictions": 1,
+      "stackedCount": 3,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": [
+        {
+          "type": "adjacent",
+          "id": "fish",
+          "other": "wontonBag"
+        }
+      ]
+    },
+    "searchNodes": 20,
+    "solutions": 2,
+    "description": "三层吐司与长培根组合，分隔要求会影响空隙利用。同类包装最多叠3件；培根盒与奶油罐之间至少隔一格。"
+  },
+  {
+    "id": 19,
+    "title": "早餐大采购",
+    "before": {
+      "items": 22,
+      "conditions": [
+        {
+          "type": "adjacent",
+          "id": "eggCarton",
+          "other": "sandwich"
+        }
+      ],
+      "restrictions": 4
+    },
+    "after": {
+      "items": 20,
+      "coldDensity": 0.9166666666666666,
+      "freezerDensity": 0.8,
+      "restrictions": 0,
+      "stackedCount": 3,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": []
+    },
+    "searchNodes": 18,
+    "solutions": 2,
+    "description": "叠放节省的空间要留给成套早餐，冷冻大包装也需要提前留位。同类包装最多叠3件；鲜奶与燕麦盒要相邻。"
+  },
+  {
+    "id": 20,
+    "title": "早餐收纳王",
+    "before": {
+      "items": 24,
+      "conditions": [
+        {
+          "type": "adjacent",
+          "id": "bacon",
+          "other": "cheese-2"
+        }
+      ],
+      "restrictions": 4
+    },
+    "after": {
+      "items": 20,
+      "coldDensity": 0.9591836734693877,
+      "freezerDensity": 0.9047619047619048,
+      "restrictions": 0,
+      "stackedCount": 3,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": []
+    },
+    "searchNodes": 19,
+    "solutions": 2,
+    "description": "章节挑战。早餐章挑战：三层叠放、长条与大方盒同时排布。同类包装最多叠3件。"
+  },
+  {
+    "id": 21,
+    "title": "鲜果到货",
+    "before": {
+      "items": 14,
+      "conditions": [
+        {
+          "type": "adjacent",
+          "id": "pineapple",
+          "other": "melon"
+        }
+      ],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 15,
+      "coldDensity": 0.8936170212765957,
+      "freezerDensity": 0.8333333333333334,
+      "restrictions": 0,
+      "stackedCount": 0,
+      "storedCount": 4,
+      "initial": 0,
+      "scoring": [
+        {
+          "type": "turned",
+          "count": 1
+        }
+      ]
+    },
+    "searchNodes": 61,
+    "solutions": 2,
+    "description": "果篮初次教学：大果不能入篮，四件小果需要选择收纳顺序。每篮容量4件。"
+  },
+  {
+    "id": 22,
+    "title": "草莓拼图",
+    "before": {
+      "items": 19,
+      "conditions": [
+        {
+          "type": "inBand",
+          "id": "basket",
+          "zone": "cold",
+          "minY": 0,
+          "maxY": 1
+        }
+      ],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 18,
+      "coldDensity": 0.9,
+      "freezerDensity": 0.8461538461538461,
+      "restrictions": 0,
+      "stackedCount": 0,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": [
+        {
+          "type": "adjacent",
+          "id": "iceCubeTray",
+          "other": "pops"
+        }
+      ]
+    },
+    "searchNodes": 18,
+    "solutions": 2,
+    "description": "这关不靠果篮，草莓盒与大小圆果直接拼出连续空间。"
+  },
+  {
+    "id": 23,
+    "title": "菠萝来了",
+    "before": {
+      "items": 17,
+      "conditions": [
+        {
+          "type": "adjacent",
+          "id": "pineapple",
+          "other": "basket"
+        }
+      ],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 14,
+      "coldDensity": 0.9142857142857143,
+      "freezerDensity": 0.8125,
+      "restrictions": 0,
+      "stackedCount": 0,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": []
+    },
+    "searchNodes": 38,
+    "solutions": 2,
+    "description": "菠萝和火龙果转向后的宽度不同，要与方形水果盒互相错位。"
+  },
+  {
+    "id": 24,
+    "title": "午后果香",
+    "before": {
+      "items": 12,
+      "conditions": [],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 13,
+      "coldDensity": 0.9130434782608695,
+      "freezerDensity": 0.8235294117647058,
+      "restrictions": 0,
+      "stackedCount": 0,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": []
+    },
+    "searchNodes": 13,
+    "solutions": 2,
+    "description": "小份水果穿插在方盒之间，完成一组相邻水果拼盘。芒果与猕猴桃要相邻。"
+  },
+  {
+    "id": 25,
+    "title": "奇异果拼盘",
+    "before": {
+      "items": 20,
+      "conditions": [
+        {
+          "type": "adjacent",
+          "id": "basket",
+          "other": "avocado"
+        }
+      ],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 19,
+      "coldDensity": 0.9333333333333333,
+      "freezerDensity": 0.8181818181818182,
+      "restrictions": 0,
+      "stackedCount": 0,
+      "storedCount": 4,
+      "initial": 0,
+      "scoring": [
+        {
+          "type": "turned",
+          "count": 1
+        }
+      ]
+    },
+    "searchNodes": 15,
+    "solutions": 2,
+    "description": "篮子只有四个名额，优先选择省空间的小果，再放大哈密瓜。每篮容量4件。"
+  },
+  {
+    "id": 26,
+    "title": "樱桃满满",
+    "before": {
+      "items": 24,
+      "conditions": [
+        {
+          "type": "adjacent",
+          "id": "basket",
+          "other": "strawberryBox"
+        }
+      ],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 21,
+      "coldDensity": 0.9347826086956522,
+      "freezerDensity": 0.8333333333333334,
+      "restrictions": 0,
+      "stackedCount": 2,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": [
+        {
+          "type": "adjacent",
+          "id": "fish",
+          "other": "wontonBag"
+        }
+      ]
+    },
+    "searchNodes": 24,
+    "solutions": 2,
+    "description": "暂时离开果篮，利用两层吐司为多份樱桃与大果让位。同类包装最多叠2件。"
+  },
+  {
+    "id": 27,
+    "title": "哈密瓜占位战",
+    "before": {
+      "items": 20,
+      "conditions": [
+        {
+          "type": "inBand",
+          "id": "melon",
+          "zone": "cold",
+          "minY": 4,
+          "maxY": 4
+        }
+      ],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 17,
+      "coldDensity": 0.9523809523809523,
+      "freezerDensity": 0.8421052631578947,
+      "restrictions": 0,
+      "stackedCount": 2,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": []
+    },
+    "searchNodes": 38,
+    "solutions": 2,
+    "description": "为哈密瓜保留高层，同时让指定水果可以从右侧直接取出。同类包装最多叠2件；鲜橙右侧留出取用通道。"
+  },
+  {
+    "id": 28,
+    "title": "火龙果挑战",
+    "before": {
+      "items": 17,
+      "conditions": [
+        {
+          "type": "adjacent",
+          "id": "melon",
+          "other": "dragonfruit"
+        }
+      ],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 16,
+      "coldDensity": 0.9318181818181818,
+      "freezerDensity": 0.9047619047619048,
+      "restrictions": 0,
+      "stackedCount": 2,
+      "storedCount": 0,
+      "initial": 1,
+      "scoring": []
+    },
+    "searchNodes": 17,
+    "solutions": 2,
+    "description": "已有小包装占了大件的位置，需要挪动后再排火龙果和菠萝。同类包装最多叠2件；先移动挡住大件的已放小包装。"
+  },
+  {
+    "id": 29,
+    "title": "鲜果挤一挤",
+    "before": {
+      "items": 25,
+      "conditions": [
+        {
+          "type": "adjacent",
+          "id": "melon",
+          "other": "basket"
+        }
+      ],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 21,
+      "coldDensity": 0.9574468085106383,
+      "freezerDensity": 0.875,
+      "restrictions": 0,
+      "stackedCount": 3,
+      "storedCount": 0,
+      "initial": 1,
+      "scoring": [
+        {
+          "type": "turned",
+          "count": 1
+        }
+      ]
+    },
+    "searchNodes": 19,
+    "solutions": 2,
+    "description": "多份小果不再整体入篮，要在分隔要求下逐件分配空隙。同类包装最多叠3件；先移动挡住大件的已放小包装；猕猴桃与樱桃杯之间至少隔一格。"
+  },
+  {
+    "id": 30,
+    "title": "水果收纳王",
+    "before": {
+      "items": 25,
+      "conditions": [
+        {
+          "type": "inBand",
+          "id": "melon",
+          "zone": "cold",
+          "minY": 4,
+          "maxY": 4
+        }
+      ],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 23,
+      "coldDensity": 0.9591836734693877,
+      "freezerDensity": 0.8333333333333334,
+      "restrictions": 0,
+      "stackedCount": 3,
+      "storedCount": 8,
+      "initial": 1,
+      "scoring": [
+        {
+          "type": "adjacent",
+          "id": "iceSandwich",
+          "other": "buns"
+        }
+      ]
+    },
+    "searchNodes": 55,
+    "solutions": 2,
+    "description": "章节挑战。水果章挑战：双篮容量、三层叠放、旋转与重新腾挪一起使用。同类包装最多叠3件；每篮容量4件；先移动挡住大件的已放小包装。"
+  },
+  {
+    "id": 31,
+    "title": "气泡初到",
+    "before": {
+      "items": 16,
+      "conditions": [
+        {
+          "type": "adjacent",
+          "id": "coffee-3",
+          "other": "milk"
+        }
+      ],
+      "restrictions": 3
+    },
+    "after": {
+      "items": 18,
+      "coldDensity": 0.9411764705882353,
+      "freezerDensity": 0.8333333333333334,
+      "restrictions": 3,
+      "stackedCount": 0,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": []
+    },
+    "searchNodes": 18,
+    "solutions": 2,
+    "description": "高瓶入柜先看整列层高，矮罐不要提前切断长边。"
+  },
+  {
+    "id": 32,
+    "title": "高瓶与矮罐",
+    "before": {
+      "items": 14,
+      "conditions": [],
+      "restrictions": 4
+    },
+    "after": {
+      "items": 16,
+      "coldDensity": 0.9444444444444444,
+      "freezerDensity": 0.9444444444444444,
+      "restrictions": 4,
+      "stackedCount": 0,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": []
+    },
+    "searchNodes": 80,
+    "solutions": 2,
+    "description": "第一次调层高，让高瓶与矮罐分别找到合适的一层。先调隔板为高包装留层。"
+  },
+  {
+    "id": 33,
+    "title": "柠檬茶午市",
+    "before": {
+      "items": 15,
+      "conditions": [
+        {
+          "type": "adjacent",
+          "id": "tea-2",
+          "other": "soy-2"
+        }
+      ],
+      "restrictions": 2
+    },
+    "after": {
+      "items": 16,
+      "coldDensity": 0.9473684210526315,
+      "freezerDensity": 0.8695652173913043,
+      "restrictions": 2,
+      "stackedCount": 0,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": [
+        {
+          "type": "turned",
+          "count": 1
+        }
+      ]
+    },
+    "searchNodes": 142,
+    "solutions": 2,
+    "description": "高纸盒转向后会改变余隙，比较两种隔板布局。先调隔板为高包装留层。"
+  },
+  {
+    "id": 34,
+    "title": "跑步后的补给",
+    "before": {
+      "items": 19,
+      "conditions": [
+        {
+          "type": "adjacent",
+          "id": "coffee-2",
+          "other": "sport-2"
+        }
+      ],
+      "restrictions": 7
+    },
+    "after": {
+      "items": 20,
+      "coldDensity": 0.9459459459459459,
+      "freezerDensity": 0.9375,
+      "restrictions": 7,
+      "stackedCount": 0,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": [
+        {
+          "type": "adjacent",
+          "id": "iceCubeTray",
+          "other": "tub"
+        }
+      ]
+    },
+    "searchNodes": 42,
+    "solutions": 2,
+    "description": "运动补给需要留出随手取用的位置，再排满周围高瓶。先调隔板为高包装留层；咖啡罐右侧留出取用通道。"
+  },
+  {
+    "id": 35,
+    "title": "咖啡罐列队",
+    "before": {
+      "items": 21,
+      "conditions": [
+        {
+          "type": "adjacent",
+          "id": "coffee-5",
+          "other": "box"
+        }
+      ],
+      "restrictions": 2
+    },
+    "after": {
+      "items": 21,
+      "coldDensity": 0.9545454545454546,
+      "freezerDensity": 0.875,
+      "restrictions": 2,
+      "stackedCount": 0,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": []
+    },
+    "searchNodes": 24,
+    "solutions": 2,
+    "description": "咖啡罐虽然小，随意排开会把高瓶可用的整列切碎。先调隔板为高包装留层。"
+  },
+  {
+    "id": 36,
+    "title": "豆浆早餐车",
+    "before": {
+      "items": 21,
+      "conditions": [
+        {
+          "type": "turned",
+          "count": 1
+        }
+      ],
+      "restrictions": 5
+    },
+    "after": {
+      "items": 21,
+      "coldDensity": 0.9574468085106383,
+      "freezerDensity": 0.8695652173913043,
+      "restrictions": 5,
+      "stackedCount": 0,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": []
+    },
+    "searchNodes": 21,
+    "solutions": 2,
+    "description": "豆浆与配套饮品相邻，长盒与矮罐安排在同一套规划中。先调隔板为高包装留层；鲜奶与豆浆盒要相邻。"
+  },
+  {
+    "id": 37,
+    "title": "阳台微风",
+    "before": {
+      "items": 16,
+      "conditions": [],
+      "restrictions": 3
+    },
+    "after": {
+      "items": 18,
+      "coldDensity": 0.9411764705882353,
+      "freezerDensity": 0.8518518518518519,
+      "restrictions": 3,
+      "stackedCount": 0,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": [
+        {
+          "type": "turned",
+          "count": 1
+        }
+      ]
+    },
+    "searchNodes": 21,
+    "solutions": 2,
+    "description": "稍微放缓节奏，复习高瓶留列与矮罐填空。先调隔板为高包装留层。"
+  },
+  {
+    "id": 38,
+    "title": "玻璃瓶专架",
+    "before": {
+      "items": 20,
+      "conditions": [
+        {
+          "type": "adjacent",
+          "id": "coffee-5",
+          "other": "soy"
+        }
+      ],
+      "restrictions": 5
+    },
+    "after": {
+      "items": 19,
+      "coldDensity": 0.9512195121951219,
+      "freezerDensity": 0.8461538461538461,
+      "restrictions": 5,
+      "stackedCount": 0,
+      "storedCount": 0,
+      "initial": 1,
+      "scoring": [
+        {
+          "type": "adjacent",
+          "id": "frozenPeas",
+          "other": "fish"
+        }
+      ]
+    },
+    "searchNodes": 141,
+    "solutions": 2,
+    "description": "先挪动挡住长边的小罐，再规划各类包装的层高。先移动挡住大件的已放小包装。"
+  },
+  {
+    "id": 39,
+    "title": "两层高瓶",
+    "before": {
+      "items": 22,
+      "conditions": [
+        {
+          "type": "turned",
+          "count": 1
+        }
+      ],
+      "restrictions": 8
+    },
+    "after": {
+      "items": 20,
+      "coldDensity": 0.9583333333333334,
+      "freezerDensity": 0.8571428571428571,
+      "restrictions": 8,
+      "stackedCount": 0,
+      "storedCount": 0,
+      "initial": 1,
+      "scoring": []
+    },
+    "searchNodes": 20,
+    "solutions": 2,
+    "description": "两层高瓶与分隔要求同时出现，隔板调整前要先腾位。先调隔板为高包装留层；先移动挡住大件的已放小包装；气泡水与运动饮料之间至少隔一格。"
+  },
+  {
+    "id": 40,
+    "title": "补给站打烊",
+    "before": {
+      "items": 24,
+      "conditions": [
+        {
+          "type": "adjacent",
+          "id": "popBottle",
+          "other": "tea"
+        }
+      ],
+      "restrictions": 5
+    },
+    "after": {
+      "items": 23,
+      "coldDensity": 0.9555555555555556,
+      "freezerDensity": 0.8823529411764706,
+      "restrictions": 5,
+      "stackedCount": 0,
+      "storedCount": 0,
+      "initial": 1,
+      "scoring": []
+    },
+    "searchNodes": 28,
+    "solutions": 2,
+    "description": "章节挑战。饮料章挑战：整列高瓶、隔板与小包装移动共同完成。先移动挡住大件的已放小包装。"
+  },
+  {
+    "id": 41,
+    "title": "冷冻初体验",
+    "before": {
+      "items": 13,
+      "conditions": [
+        {
+          "type": "adjacent",
+          "id": "tomato",
+          "other": "orange"
+        }
+      ],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 14,
+      "coldDensity": 0.9354838709677419,
+      "freezerDensity": 0.8947368421052632,
+      "restrictions": 0,
+      "stackedCount": 0,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": [
+        {
+          "type": "turned",
+          "count": 1
+        }
+      ]
+    },
+    "searchNodes": 23,
+    "solutions": 2,
+    "description": "冷冻区开始容纳真正的大包装，两区都需要先留连续空间。"
+  },
+  {
+    "id": 42,
+    "title": "冰棍排排放",
+    "before": {
+      "items": 16,
+      "conditions": [
+        {
+          "type": "adjacent",
+          "id": "cheese",
+          "other": "orange"
+        }
+      ],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 15,
+      "coldDensity": 0.9666666666666667,
+      "freezerDensity": 0.8846153846153846,
+      "restrictions": 0,
+      "stackedCount": 0,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": [
+        {
+          "type": "adjacent",
+          "id": "shrimp-2",
+          "other": "frozenPeas"
+        }
+      ]
+    },
+    "searchNodes": 17,
+    "solutions": 2,
+    "description": "不同长度的冰品交错，别只把冷冻区当作最后填空。"
+  },
+  {
+    "id": 43,
+    "title": "薯条留长边",
+    "before": {
+      "items": 13,
+      "conditions": [
+        {
+          "type": "adjacent",
+          "id": "apple",
+          "other": "banana"
+        }
+      ],
+      "restrictions": 1
+    },
+    "after": {
+      "items": 13,
+      "coldDensity": 0.9375,
+      "freezerDensity": 1,
+      "restrictions": 0,
+      "stackedCount": 0,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": []
+    },
+    "searchNodes": 371,
+    "solutions": 2,
+    "description": "长袋与方形冷冻包装共享层高，还要安排配套食品。黄油块与红苹果要相邻。"
+  },
+  {
+    "id": 44,
+    "title": "包子凑整层",
+    "before": {
+      "items": 16,
+      "conditions": [],
+      "restrictions": 1
+    },
+    "after": {
+      "items": 16,
+      "coldDensity": 0.9411764705882353,
+      "freezerDensity": 0.88,
+      "restrictions": 0,
+      "stackedCount": 0,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": []
+    },
+    "searchNodes": 16,
+    "solutions": 2,
+    "description": "有些包装支持双区选择，比一比哪种分配更节省连续空间。鲜奶、速冻包子可自选冷藏或冷冻。"
+  },
+  {
+    "id": 45,
+    "title": "虾仁拼图",
+    "before": {
+      "items": 16,
+      "conditions": [
+        {
+          "type": "turned",
+          "count": 1
+        }
+      ],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 15,
+      "coldDensity": 0.9428571428571428,
+      "freezerDensity": 0.88,
+      "restrictions": 0,
+      "stackedCount": 0,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": [
+        {
+          "type": "turned",
+          "count": 1
+        }
+      ]
+    },
+    "searchNodes": 15,
+    "solutions": 2,
+    "description": "冷冻拼盘与袋装食品宽度不同，旋转可以避免留下一条死缝。"
+  },
+  {
+    "id": 46,
+    "title": "甜筒与冰桶",
+    "before": {
+      "items": 17,
+      "conditions": [
+        {
+          "type": "adjacent",
+          "id": "cheese",
+          "other": "yogurt-2"
+        }
+      ],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 17,
+      "coldDensity": 0.9473684210526315,
+      "freezerDensity": 0.9333333333333333,
+      "restrictions": 0,
+      "stackedCount": 0,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": [
+        {
+          "type": "adjacent",
+          "id": "pops",
+          "other": "pizza"
+        }
+      ]
+    },
+    "searchNodes": 26,
+    "solutions": 2,
+    "description": "不能贴在一起的包装需要间隔，冷冻区仍要容纳完整大件。香蕉与酸奶杯之间至少隔一格。"
+  },
+  {
+    "id": 47,
+    "title": "雪天小点心",
+    "before": {
+      "items": 13,
+      "conditions": [],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 13,
+      "coldDensity": 0.9583333333333334,
+      "freezerDensity": 0.8666666666666667,
+      "restrictions": 0,
+      "stackedCount": 0,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": []
+    },
+    "searchNodes": 13,
+    "solutions": 2,
+    "description": "复习大冷冻包装与长条冰品的混排，保留合理操作余量。"
+  },
+  {
+    "id": 48,
+    "title": "披萨留整层",
+    "before": {
+      "items": 17,
+      "conditions": [
+        {
+          "type": "turned",
+          "count": 1
+        }
+      ],
+      "restrictions": 2
+    },
+    "after": {
+      "items": 17,
+      "coldDensity": 0.975,
+      "freezerDensity": 0.9,
+      "restrictions": 1,
+      "stackedCount": 0,
+      "storedCount": 0,
+      "initial": 1,
+      "scoring": []
+    },
+    "searchNodes": 850,
+    "solutions": 2,
+    "description": "指定食品需要直接取用，不能用后放的大件堵住右侧。先移动挡住大件的已放小包装；黄油块右侧留出取用通道。"
+  },
+  {
+    "id": 49,
+    "title": "冷链大搬家",
+    "before": {
+      "items": 16,
+      "conditions": [
+        {
+          "type": "adjacent",
+          "id": "strawberryBox",
+          "other": "apple"
+        }
+      ],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 15,
+      "coldDensity": 0.975,
+      "freezerDensity": 0.875,
+      "restrictions": 0,
+      "stackedCount": 0,
+      "storedCount": 0,
+      "initial": 1,
+      "scoring": [
+        {
+          "type": "turned",
+          "count": 1
+        }
+      ]
+    },
+    "searchNodes": 17,
+    "solutions": 2,
+    "description": "先移动已有包装再排冷冻大件，比较两区容量的分配。先移动挡住大件的已放小包装。"
+  },
+  {
+    "id": 50,
+    "title": "冰库总盘点",
+    "before": {
+      "items": 18,
+      "conditions": [
+        {
+          "type": "adjacent",
+          "id": "pizza",
+          "other": "fries"
+        }
+      ],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 17,
+      "coldDensity": 0.9782608695652174,
+      "freezerDensity": 0.9130434782608695,
+      "restrictions": 0,
+      "stackedCount": 0,
+      "storedCount": 0,
+      "initial": 1,
+      "scoring": [
+        {
+          "type": "adjacent",
+          "id": "buns",
+          "other": "fries"
+        }
+      ]
+    },
+    "searchNodes": 430,
+    "solutions": 2,
+    "description": "章节挑战。冷冻章挑战：大件层高、旋转与重新整理一起完成。先移动挡住大件的已放小包装。"
+  },
+  {
+    "id": 51,
+    "title": "菜园开筐",
+    "before": {
+      "items": 15,
+      "conditions": [
+        {
+          "type": "turned",
+          "count": 1
+        }
+      ],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 17,
+      "coldDensity": 0.95,
+      "freezerDensity": 0.9090909090909091,
+      "restrictions": 0,
+      "stackedCount": 0,
+      "storedCount": 3,
+      "initial": 0,
+      "scoring": []
+    },
+    "searchNodes": 79,
+    "solutions": 2,
+    "description": "蔬菜筐教学只占本章一小部分，先理解哪些小菜可以装入。每筐容量3件。"
+  },
+  {
+    "id": 52,
+    "title": "玉米排长队",
+    "before": {
+      "items": 18,
+      "conditions": [
+        {
+          "type": "stored",
+          "count": 3
+        }
+      ],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 19,
+      "coldDensity": 0.9487179487179487,
+      "freezerDensity": 0.9,
+      "restrictions": 0,
+      "stackedCount": 0,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": []
+    },
+    "searchNodes": 19,
+    "solutions": 2,
+    "description": "这关主要安排长玉米与散装蔬菜，不依赖装筐省空间。"
+  },
+  {
+    "id": 53,
+    "title": "黄瓜转个弯",
+    "before": {
+      "items": 15,
+      "conditions": [
+        {
+          "type": "adjacent",
+          "id": "avocado",
+          "other": "pumpkin"
+        }
+      ],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 15,
+      "coldDensity": 0.9512195121951219,
+      "freezerDensity": 0.875,
+      "restrictions": 0,
+      "stackedCount": 0,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": [
+        {
+          "type": "turned",
+          "count": 1
+        }
+      ]
+    },
+    "searchNodes": 23,
+    "solutions": 2,
+    "description": "黄瓜转向会改变长边占用，另留出指定小菜的取用通道。青椒右侧留出取用通道。"
+  },
+  {
+    "id": 54,
+    "title": "南瓜大块头",
+    "before": {
+      "items": 15,
+      "conditions": [
+        {
+          "type": "stored",
+          "count": 3
+        }
+      ],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 17,
+      "coldDensity": 0.9512195121951219,
+      "freezerDensity": 0.9285714285714286,
+      "restrictions": 0,
+      "stackedCount": 0,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": [
+        {
+          "type": "adjacent",
+          "id": "shrimp",
+          "other": "pizza"
+        }
+      ]
+    },
+    "searchNodes": 28,
+    "solutions": 2,
+    "description": "南瓜占大块空间，配套蔬菜与即取位置要一起规划。鲜奶与南瓜要相邻；青椒右侧留出取用通道。"
+  },
+  {
+    "id": 55,
+    "title": "青椒填缝",
+    "before": {
+      "items": 20,
+      "conditions": [
+        {
+          "type": "adjacent",
+          "id": "avocado",
+          "other": "tomato"
+        }
+      ],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 19,
+      "coldDensity": 1,
+      "freezerDensity": 0.92,
+      "restrictions": 0,
+      "stackedCount": 0,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": []
+    },
+    "searchNodes": 38,
+    "solutions": 2,
+    "description": "青椒直接填进零散空隙，这关不提供整筐收纳捷径。"
+  },
+  {
+    "id": 56,
+    "title": "蘑菇分装日",
+    "before": {
+      "items": 18,
+      "conditions": [
+        {
+          "type": "stored",
+          "count": 3
+        }
+      ],
+      "restrictions": 1
+    },
+    "after": {
+      "items": 19,
+      "coldDensity": 0.9565217391304348,
+      "freezerDensity": 0.9375,
+      "restrictions": 0,
+      "stackedCount": 0,
+      "storedCount": 3,
+      "initial": 0,
+      "scoring": [
+        {
+          "type": "stored",
+          "count": 3
+        }
+      ]
+    },
+    "searchNodes": 16,
+    "solutions": 2,
+    "description": "蘑菇分装重访蔬菜筐，比较占两格小盒与占一格蔬菜的容量价值。每筐容量3件。"
+  },
+  {
+    "id": 57,
+    "title": "田间小憩",
+    "before": {
+      "items": 15,
+      "conditions": [],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 15,
+      "coldDensity": 0.967741935483871,
+      "freezerDensity": 0.9230769230769231,
+      "restrictions": 0,
+      "stackedCount": 0,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": [
+        {
+          "type": "turned",
+          "count": 1
+        }
+      ]
+    },
+    "searchNodes": 27,
+    "solutions": 2,
+    "description": "没有筐的整理练习，长条与小菜共同保留取用通道。青椒右侧留出取用通道。"
+  },
+  {
+    "id": 58,
+    "title": "紫绿长廊",
+    "before": {
+      "items": 21,
+      "conditions": [
+        {
+          "type": "stored",
+          "count": 3
+        }
+      ],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 20,
+      "coldDensity": 1,
+      "freezerDensity": 0.8947368421052632,
+      "restrictions": 0,
+      "stackedCount": 0,
+      "storedCount": 0,
+      "initial": 1,
+      "scoring": [
+        {
+          "type": "adjacent",
+          "id": "pops",
+          "other": "buns"
+        }
+      ]
+    },
+    "searchNodes": 129,
+    "solutions": 2,
+    "description": "先挪开已放小菜，再排成长廊的蔬菜与大南瓜。先移动挡住大件的已放小包装；青椒右侧留出取用通道。"
+  },
+  {
+    "id": 59,
+    "title": "蔬菜错位挑战",
+    "before": {
+      "items": 22,
+      "conditions": [
+        {
+          "type": "adjacent",
+          "id": "crate",
+          "other": "cucumber"
+        }
+      ],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 19,
+      "coldDensity": 0.9772727272727273,
+      "freezerDensity": 0.9375,
+      "restrictions": 0,
+      "stackedCount": 0,
+      "storedCount": 0,
+      "initial": 1,
+      "scoring": []
+    },
+    "searchNodes": 20,
+    "solutions": 2,
+    "description": "蔬菜需要错位和分隔，指定小菜仍要能从右侧取出。先移动挡住大件的已放小包装；黄瓜与玉米之间至少隔一格；青椒右侧留出取用通道。"
+  },
+  {
+    "id": 60,
+    "title": "丰收大满仓",
+    "before": {
+      "items": 22,
+      "conditions": [
+        {
+          "type": "stored",
+          "count": 6
+        }
+      ],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 22,
+      "coldDensity": 0.9787234042553191,
+      "freezerDensity": 0.92,
+      "restrictions": 0,
+      "stackedCount": 0,
+      "storedCount": 6,
+      "initial": 1,
+      "scoring": [
+        {
+          "type": "stored",
+          "count": 6
+        }
+      ]
+    },
+    "searchNodes": 78,
+    "solutions": 2,
+    "description": "章节挑战。蔬菜章挑战：容器选择、长条转向、腾挪与取用通道。每筐容量3件；先移动挡住大件的已放小包装；玉米右侧留出取用通道。"
+  },
+  {
+    "id": 61,
+    "title": "采购车满了",
+    "before": {
+      "items": 14,
+      "conditions": [],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 12,
+      "coldDensity": 0.9512195121951219,
+      "freezerDensity": 0.9473684210526315,
+      "restrictions": 0,
+      "stackedCount": 2,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": [
+        {
+          "type": "turned",
+          "count": 1
+        }
+      ]
+    },
+    "searchNodes": 750,
+    "solutions": 2,
+    "description": "整箱采购先留大矩形，剩余空间再安排小包装。同类包装最多叠2件。"
+  },
+  {
+    "id": 62,
+    "title": "家庭囤货日",
+    "before": {
+      "items": 20,
+      "conditions": [
+        {
+          "type": "stored",
+          "count": 3
+        }
+      ],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 19,
+      "coldDensity": 0.9791666666666666,
+      "freezerDensity": 0.875,
+      "restrictions": 0,
+      "stackedCount": 2,
+      "storedCount": 3,
+      "initial": 0,
+      "scoring": [
+        {
+          "type": "adjacent",
+          "id": "iceSandwich",
+          "other": "steakPack"
+        }
+      ]
+    },
+    "searchNodes": 3219,
+    "solutions": 2,
+    "description": "家庭囤货结合一只蔬菜筐，其他大包装仍需逐件规划。同类包装最多叠2件；每筐容量3件。"
+  },
+  {
+    "id": 63,
+    "title": "大包装危机",
+    "before": {
+      "items": 19,
+      "conditions": [],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 14,
+      "coldDensity": 0.9545454545454546,
+      "freezerDensity": 0.9090909090909091,
+      "restrictions": 0,
+      "stackedCount": 2,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": []
+    },
+    "searchNodes": 261,
+    "solutions": 2,
+    "description": "两箱大包装同时入柜，尝试不同朝向来保留连续空间。同类包装最多叠2件；黄油块右侧留出取用通道。"
+  },
+  {
+    "id": 64,
+    "title": "冷藏补给",
+    "before": {
+      "items": 17,
+      "conditions": [],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 14,
+      "coldDensity": 0.975,
+      "freezerDensity": 0.9411764705882353,
+      "restrictions": 0,
+      "stackedCount": 2,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": []
+    },
+    "searchNodes": 154,
+    "solutions": 2,
+    "description": "成套采购食品需要相邻，整块火腿与蛋盒绕开这组位置。同类包装最多叠2件；鲜奶与奶油罐要相邻。"
+  },
+  {
+    "id": 65,
+    "title": "奶酪堆成山",
+    "before": {
+      "items": 22,
+      "conditions": [],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 20,
+      "coldDensity": 0.9772727272727273,
+      "freezerDensity": 0.9285714285714286,
+      "restrictions": 0,
+      "stackedCount": 6,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": [
+        {
+          "type": "turned",
+          "count": 1
+        }
+      ]
+    },
+    "searchNodes": 448,
+    "solutions": 2,
+    "description": "多包奶酪可以叠，但叠放地点不能挡住其他家庭装食品。同类包装最多叠3件。"
+  },
+  {
+    "id": 66,
+    "title": "肉类收纳挑战",
+    "before": {
+      "items": 20,
+      "conditions": [],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 15,
+      "coldDensity": 0.975609756097561,
+      "freezerDensity": 0.9565217391304348,
+      "restrictions": 0,
+      "stackedCount": 4,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": [
+        {
+          "type": "adjacent",
+          "id": "prawnTray-2",
+          "other": "steakPack"
+        }
+      ]
+    },
+    "searchNodes": 5119,
+    "solutions": 2,
+    "description": "肉类补给兼顾分隔要求与冷冻区的长包装。同类包装最多叠2件；袋装嫩豆腐与奶酪片家庭装之间至少隔一格。"
+  },
+  {
+    "id": 67,
+    "title": "冰箱大扫荡",
+    "before": {
+      "items": 23,
+      "conditions": [
+        {
+          "type": "stored",
+          "count": 6
+        }
+      ],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 18,
+      "coldDensity": 0.9761904761904762,
+      "freezerDensity": 0.9565217391304348,
+      "restrictions": 0,
+      "stackedCount": 0,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": []
+    },
+    "searchNodes": 78,
+    "solutions": 2,
+    "description": "这次没有蔬菜筐，散装小件要与采购大包装共同占位。"
+  },
+  {
+    "id": 68,
+    "title": "满载而归",
+    "before": {
+      "items": 22,
+      "conditions": [
+        {
+          "type": "stored",
+          "count": 4
+        }
+      ],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 20,
+      "coldDensity": 0.9782608695652174,
+      "freezerDensity": 0.9583333333333334,
+      "restrictions": 0,
+      "stackedCount": 3,
+      "storedCount": 0,
+      "initial": 1,
+      "scoring": []
+    },
+    "searchNodes": 1290,
+    "solutions": 2,
+    "description": "先移动已放小件，包装朝向与两区容量一并考虑。同类包装最多叠3件；先移动挡住大件的已放小包装；整块火腿、真空牛排可自选冷藏或冷冻。"
+  },
+  {
+    "id": 69,
+    "title": "家庭采购清单",
+    "before": {
+      "items": 24,
+      "conditions": [
+        {
+          "type": "stored",
+          "count": 3
+        }
+      ],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 20,
+      "coldDensity": 0.9782608695652174,
+      "freezerDensity": 0.9285714285714286,
+      "restrictions": 0,
+      "stackedCount": 3,
+      "storedCount": 0,
+      "initial": 1,
+      "scoring": [
+        {
+          "type": "turned",
+          "count": 1
+        }
+      ]
+    },
+    "searchNodes": 105,
+    "solutions": 2,
+    "description": "采购清单留一件方便直接拿取，其余包装不能堵住通道。同类包装最多叠3件；先移动挡住大件的已放小包装；青椒右侧留出取用通道。"
+  },
+  {
+    "id": 70,
+    "title": "超级采购王",
+    "before": {
+      "items": 21,
+      "conditions": [
+        {
+          "type": "stored",
+          "count": 3
+        }
+      ],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 21,
+      "coldDensity": 1,
+      "freezerDensity": 0.9629629629629629,
+      "restrictions": 0,
+      "stackedCount": 5,
+      "storedCount": 3,
+      "initial": 1,
+      "scoring": [
+        {
+          "type": "adjacent",
+          "id": "mackerelPack",
+          "other": "prawnTray"
+        }
+      ]
+    },
+    "searchNodes": 49,
+    "solutions": 2,
+    "description": "章节挑战。采购章挑战：大件、叠放、隔板与容器只在这里综合。同类包装最多叠3件；每筐容量3件；先调隔板为高包装留层；先移动挡住大件的已放小包装。"
+  },
+  {
+    "id": 71,
+    "title": "烘焙开始",
+    "before": {
+      "items": 20,
+      "conditions": [],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 14,
+      "coldDensity": 0.9512195121951219,
+      "freezerDensity": 0.9333333333333333,
+      "restrictions": 0,
+      "stackedCount": 2,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": []
+    },
+    "searchNodes": 15,
+    "solutions": 2,
+    "description": "蛋糕盒先留整块位置，原料包装再补入边角。同类包装最多叠2件。"
+  },
+  {
+    "id": 72,
+    "title": "曲奇小屋",
+    "before": {
+      "items": 24,
+      "conditions": [],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 16,
+      "coldDensity": 0.9761904761904762,
+      "freezerDensity": 0.9230769230769231,
+      "restrictions": 1,
+      "stackedCount": 4,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": []
+    },
+    "searchNodes": 85,
+    "solutions": 2,
+    "description": "曲奇盒可以叠放，烘焙配料组合需要相邻。同类包装最多叠2件；鲜奶与奶油芝士盒要相邻。"
+  },
+  {
+    "id": 73,
+    "title": "巧克力时间",
+    "before": {
+      "items": 32,
+      "conditions": [],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 22,
+      "coldDensity": 0.9736842105263158,
+      "freezerDensity": 0.8333333333333334,
+      "restrictions": 0,
+      "stackedCount": 8,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": [
+        {
+          "type": "turned",
+          "count": 1
+        }
+      ]
+    },
+    "searchNodes": 26,
+    "solutions": 2,
+    "description": "长巧克力与高原料袋搭配，比较包装放在哪一区更顺手。同类包装最多叠3件；鲜奶、冷冻莓果盒可自选冷藏或冷冻。"
+  },
+  {
+    "id": 74,
+    "title": "奶油危机",
+    "before": {
+      "items": 24,
+      "conditions": [],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 17,
+      "coldDensity": 0.975609756097561,
+      "freezerDensity": 0.9166666666666666,
+      "restrictions": 0,
+      "stackedCount": 4,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": [
+        {
+          "type": "adjacent",
+          "id": "iceSandwich",
+          "other": "puffBox"
+        }
+      ]
+    },
+    "searchNodes": 15,
+    "solutions": 2,
+    "description": "奶油包装之间留出规定间隔，叠放位置也需重新安排。同类包装最多叠2件；奶油芝士盒与奶油罐之间至少隔一格。"
+  },
+  {
+    "id": 75,
+    "title": "蛋糕盒去哪了",
+    "before": {
+      "items": 28,
+      "conditions": [],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 15,
+      "coldDensity": 0.9736842105263158,
+      "freezerDensity": 0.9565217391304348,
+      "restrictions": 0,
+      "stackedCount": 3,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": []
+    },
+    "searchNodes": 32,
+    "solutions": 2,
+    "description": "双蛋糕盒共享高层，指定小原料还要保持随手可取。同类包装最多叠3件；先调隔板为高包装留层；酵母小袋右侧留出取用通道。"
+  },
+  {
+    "id": 76,
+    "title": "面粉大作战",
+    "before": {
+      "items": 30,
+      "conditions": [],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 19,
+      "coldDensity": 0.9743589743589743,
+      "freezerDensity": 0.9523809523809523,
+      "restrictions": 0,
+      "stackedCount": 5,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": []
+    },
+    "searchNodes": 23,
+    "solutions": 2,
+    "description": "多袋面粉与扁平盒装交错，预留长边而不是先填小格。同类包装最多叠3件。"
+  },
+  {
+    "id": 77,
+    "title": "泡芙派对",
+    "before": {
+      "items": 22,
+      "conditions": [
+        {
+          "type": "stored",
+          "count": 4
+        }
+      ],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 19,
+      "coldDensity": 0.9772727272727273,
+      "freezerDensity": 0.9565217391304348,
+      "restrictions": 0,
+      "stackedCount": 4,
+      "storedCount": 4,
+      "initial": 0,
+      "scoring": [
+        {
+          "type": "turned",
+          "count": 1
+        }
+      ]
+    },
+    "searchNodes": 356,
+    "solutions": 2,
+    "description": "水果篮只在这关整理烘焙装饰，泡芙与原料仍需独立排布。同类包装最多叠2件；每篮容量4件。"
+  },
+  {
+    "id": 78,
+    "title": "烘焙大采购",
+    "before": {
+      "items": 32,
+      "conditions": [],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 18,
+      "coldDensity": 1,
+      "freezerDensity": 0.8333333333333334,
+      "restrictions": 0,
+      "stackedCount": 8,
+      "storedCount": 0,
+      "initial": 1,
+      "scoring": [
+        {
+          "type": "adjacent",
+          "id": "frozenPeas",
+          "other": "puffBox-2"
+        }
+      ]
+    },
+    "searchNodes": 18,
+    "solutions": 2,
+    "description": "先整理已有包装，再调整隔板，为蛋糕与面粉保留空间。同类包装最多叠3件；先调隔板为高包装留层；先移动挡住大件的已放小包装。"
+  },
+  {
+    "id": 79,
+    "title": "甜品收纳挑战",
+    "before": {
+      "items": 29,
+      "conditions": [
+        {
+          "type": "stored",
+          "count": 4
+        }
+      ],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 20,
+      "coldDensity": 1,
+      "freezerDensity": 0.8333333333333334,
+      "restrictions": 0,
+      "stackedCount": 4,
+      "storedCount": 0,
+      "initial": 1,
+      "scoring": []
+    },
+    "searchNodes": 19,
+    "solutions": 2,
+    "description": "烘焙组合要靠在一起，原料叠放不能把组合位置切开。同类包装最多叠2件；先移动挡住大件的已放小包装；奶油芝士盒与榛香巧克力要相邻。"
+  },
+  {
+    "id": 80,
+    "title": "烘焙大师",
+    "before": {
+      "items": 34,
+      "conditions": [
+        {
+          "type": "stored",
+          "count": 4
+        }
+      ],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 23,
+      "coldDensity": 1,
+      "freezerDensity": 1,
+      "restrictions": 0,
+      "stackedCount": 11,
+      "storedCount": 0,
+      "initial": 1,
+      "scoring": []
+    },
+    "searchNodes": 16,
+    "solutions": 2,
+    "description": "章节挑战。烘焙章挑战：双蛋糕、叠放、层高与原料腾挪共同完成。同类包装最多叠3件；先调隔板为高包装留层；先移动挡住大件的已放小包装。"
+  },
+  {
+    "id": 81,
+    "title": "派对准备中",
+    "before": {
+      "items": 14,
+      "conditions": [],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 10,
+      "coldDensity": 0.9761904761904762,
+      "freezerDensity": 1,
+      "restrictions": 0,
+      "stackedCount": 2,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": [
+        {
+          "type": "turned",
+          "count": 1
+        }
+      ]
+    },
+    "searchNodes": 23,
+    "solutions": 2,
+    "description": "派对食品需要随手可取，先留出指定食品的右侧通道。同类包装最多叠2件。"
+  },
+  {
+    "id": 82,
+    "title": "寿司派对",
+    "before": {
+      "items": 23,
+      "conditions": [
+        {
+          "type": "stored",
+          "count": 4
+        }
+      ],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 23,
+      "coldDensity": 0.9777777777777777,
+      "freezerDensity": 0.9565217391304348,
+      "restrictions": 0,
+      "stackedCount": 2,
+      "storedCount": 4,
+      "initial": 0,
+      "scoring": [
+        {
+          "type": "adjacent",
+          "id": "steakPack",
+          "other": "sushiTray"
+        }
+      ]
+    },
+    "searchNodes": 69,
+    "solutions": 2,
+    "description": "一篮水果搭配寿司与其他拼盘，容器之外的大件仍要留整块位置。同类包装最多叠2件；每篮容量4件。"
+  },
+  {
+    "id": 83,
+    "title": "披萨之夜",
+    "before": {
+      "items": 20,
+      "conditions": [],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 14,
+      "coldDensity": 1,
+      "freezerDensity": 1,
+      "restrictions": 0,
+      "stackedCount": 4,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": []
+    },
+    "searchNodes": 46,
+    "solutions": 2,
+    "description": "披萨盒可以叠，指定包装之间又不能贴在一起。同类包装最多叠2件；榛香巧克力与黄油块之间至少隔一格。"
+  },
+  {
+    "id": 84,
+    "title": "饮料大集合",
+    "before": {
+      "items": 14,
+      "conditions": [],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 13,
+      "coldDensity": 0.9777777777777777,
+      "freezerDensity": 0.8333333333333334,
+      "restrictions": 0,
+      "stackedCount": 2,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": []
+    },
+    "searchNodes": 78,
+    "solutions": 2,
+    "description": "饮料提篮与冷冻食品共同规划，两区分配影响余隙。同类包装最多叠2件；先调隔板为高包装留层。"
+  },
+  {
+    "id": 85,
+    "title": "芝士盛宴",
+    "before": {
+      "items": 22,
+      "conditions": [],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 17,
+      "coldDensity": 0.9761904761904762,
+      "freezerDensity": 1,
+      "restrictions": 0,
+      "stackedCount": 6,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": [
+        {
+          "type": "turned",
+          "count": 1
+        }
+      ]
+    },
+    "searchNodes": 14,
+    "solutions": 2,
+    "description": "分享食品摆成相邻组合，芝士片叠放后安排大拼盘。同类包装最多叠3件；奶油芝士盒与黄油块要相邻。"
+  },
+  {
+    "id": 86,
+    "title": "沙拉时间",
+    "before": {
+      "items": 24,
+      "conditions": [
+        {
+          "type": "stored",
+          "count": 6
+        }
+      ],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 15,
+      "coldDensity": 1,
+      "freezerDensity": 1,
+      "restrictions": 0,
+      "stackedCount": 0,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": [
+        {
+          "type": "adjacent",
+          "id": "iceSandwich",
+          "other": "sushiTray"
+        }
+      ]
+    },
+    "searchNodes": 19,
+    "solutions": 2,
+    "description": "沙拉大碗直接入柜，没有蔬菜筐代替占位规划。"
+  },
+  {
+    "id": 87,
+    "title": "甜甜圈派对",
+    "before": {
+      "items": 28,
+      "conditions": [],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 16,
+      "coldDensity": 1,
+      "freezerDensity": 1,
+      "restrictions": 0,
+      "stackedCount": 8,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": []
+    },
+    "searchNodes": 15,
+    "solutions": 2,
+    "description": "甜点包装叠放后再考虑两区选择，蛋糕本身不能整叠合并。同类包装最多叠3件；派对小蛋糕、鲜肉馄饨袋可自选冷藏或冷冻。"
+  },
+  {
+    "id": 88,
+    "title": "节日大采购",
+    "before": {
+      "items": 19,
+      "conditions": [
+        {
+          "type": "stored",
+          "count": 4
+        }
+      ],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 14,
+      "coldDensity": 0.9772727272727273,
+      "freezerDensity": 1,
+      "restrictions": 0,
+      "stackedCount": 2,
+      "storedCount": 0,
+      "initial": 1,
+      "scoring": []
+    },
+    "searchNodes": 29,
+    "solutions": 2,
+    "description": "先整理已有食品，给派对指定餐点留一条直接取用通道。同类包装最多叠2件；先移动挡住大件的已放小包装；猕猴桃右侧留出取用通道。"
+  },
+  {
+    "id": 89,
+    "title": "冰箱快爆了",
+    "before": {
+      "items": 27,
+      "conditions": [],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 16,
+      "coldDensity": 1,
+      "freezerDensity": 1,
+      "restrictions": 0,
+      "stackedCount": 9,
+      "storedCount": 0,
+      "initial": 1,
+      "scoring": [
+        {
+          "type": "turned",
+          "count": 1
+        }
+      ]
+    },
+    "searchNodes": 23,
+    "solutions": 2,
+    "description": "多个大拼盘、分隔要求与可叠包装共享紧凑空间。同类包装最多叠3件；先移动挡住大件的已放小包装；奶酪片家庭装与奶油芝士盒之间至少隔一格。"
+  },
+  {
+    "id": 90,
+    "title": "派对收纳王",
+    "before": {
+      "items": 17,
+      "conditions": [
+        {
+          "type": "stored",
+          "count": 3
+        }
+      ],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 16,
+      "coldDensity": 1,
+      "freezerDensity": 1,
+      "restrictions": 0,
+      "stackedCount": 6,
+      "storedCount": 0,
+      "initial": 1,
+      "scoring": [
+        {
+          "type": "adjacent",
+          "id": "puffBox-2",
+          "other": "sushiTray"
+        }
+      ]
+    },
+    "searchNodes": 71,
+    "solutions": 2,
+    "description": "章节挑战。派对章挑战：宽盒、大拼盘、层高与叠放综合使用。同类包装最多叠2件；先调隔板为高包装留层；先移动挡住大件的已放小包装。"
+  },
+  {
+    "id": 91,
+    "title": "最后的挑战",
+    "before": {
+      "items": 22,
+      "conditions": [],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 13,
+      "coldDensity": 0.972972972972973,
+      "freezerDensity": 0.8571428571428571,
+      "restrictions": 0,
+      "stackedCount": 4,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": []
+    },
+    "searchNodes": 13,
+    "solutions": 2,
+    "description": "终章从礼盒与海鲜开始，比较两区分配和连续空间。同类包装最多叠2件；熟食分享拼盘、海鲜盛宴拼盘可自选冷藏或冷冻。"
+  },
+  {
+    "id": 92,
+    "title": "冰箱空间大师",
+    "before": {
+      "items": 34,
+      "conditions": [],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 16,
+      "coldDensity": 0.9705882352941176,
+      "freezerDensity": 1,
+      "restrictions": 0,
+      "stackedCount": 9,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": []
+    },
+    "searchNodes": 22,
+    "solutions": 2,
+    "description": "双层蛋糕需要专门层高，礼盒与配套食品组合同时入柜。同类包装最多叠3件；奶油芝士盒与榛香巧克力要相邻。"
+  },
+  {
+    "id": 93,
+    "title": "冷藏室危机",
+    "before": {
+      "items": 31,
+      "conditions": [],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 14,
+      "coldDensity": 0.9473684210526315,
+      "freezerDensity": 1,
+      "restrictions": 0,
+      "stackedCount": 5,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": [
+        {
+          "type": "turned",
+          "count": 1
+        }
+      ]
+    },
+    "searchNodes": 30,
+    "solutions": 2,
+    "description": "冷藏区紧张仍需保留即取餐点的位置，不能只追求塞满。同类包装最多叠3件；黄油块右侧留出取用通道。"
+  },
+  {
+    "id": 94,
+    "title": "冷冻室挑战",
+    "before": {
+      "items": 31,
+      "conditions": [],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 15,
+      "coldDensity": 1,
+      "freezerDensity": 0.967741935483871,
+      "restrictions": 0,
+      "stackedCount": 7,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": [
+        {
+          "type": "adjacent",
+          "id": "mackerelPack",
+          "other": "seafoodPlatter"
+        }
+      ]
+    },
+    "searchNodes": 48,
+    "solutions": 2,
+    "description": "帝王蟹与长海鲜包装争夺冷冻空间，两区选择也要一起考虑。同类包装最多叠3件。"
+  },
+  {
+    "id": 95,
+    "title": "隔板大考验",
+    "before": {
+      "items": 36,
+      "conditions": [],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 18,
+      "coldDensity": 1,
+      "freezerDensity": 1,
+      "restrictions": 0,
+      "stackedCount": 8,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": []
+    },
+    "searchNodes": 72,
+    "solutions": 2,
+    "description": "四格高蛋糕与礼盒要先调层高，再考虑原料叠放。同类包装最多叠3件；先调隔板为高包装留层。"
+  },
+  {
+    "id": 96,
+    "title": "全能收纳",
+    "before": {
+      "items": 30,
+      "conditions": [
+        {
+          "type": "stored",
+          "count": 8
+        }
+      ],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 22,
+      "coldDensity": 1,
+      "freezerDensity": 0.8571428571428571,
+      "restrictions": 0,
+      "stackedCount": 5,
+      "storedCount": 8,
+      "initial": 0,
+      "scoring": [
+        {
+          "type": "stored",
+          "count": 8
+        }
+      ]
+    },
+    "searchNodes": 31,
+    "solutions": 2,
+    "description": "双水果篮只在这关重访，礼盒仍要占据完整矩形区域。同类包装最多叠3件；每篮容量4件。"
+  },
+  {
+    "id": 97,
+    "title": "超级大采购",
+    "before": {
+      "items": 31,
+      "conditions": [
+        {
+          "type": "stored",
+          "count": 3
+        }
+      ],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 20,
+      "coldDensity": 1,
+      "freezerDensity": 1,
+      "restrictions": 0,
+      "stackedCount": 8,
+      "storedCount": 0,
+      "initial": 0,
+      "scoring": [
+        {
+          "type": "turned",
+          "count": 1
+        }
+      ]
+    },
+    "searchNodes": 33,
+    "solutions": 2,
+    "description": "超级采购需要分隔摆放，叠放释放的格子要留给后续大件。同类包装最多叠3件；蘑菇盒与袋装嫩豆腐之间至少隔一格。"
+  },
+  {
+    "id": 98,
+    "title": "极限空间",
+    "before": {
+      "items": 33,
+      "conditions": [
+        {
+          "type": "stored",
+          "count": 4
+        }
+      ],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 18,
+      "coldDensity": 1,
+      "freezerDensity": 1,
+      "restrictions": 0,
+      "stackedCount": 7,
+      "storedCount": 0,
+      "initial": 1,
+      "scoring": [
+        {
+          "type": "adjacent",
+          "id": "iceSandwich",
+          "other": "kingCrab"
+        }
+      ]
+    },
+    "searchNodes": 23,
+    "solutions": 2,
+    "description": "先挪动小包装再调隔板，指定食品右侧还必须畅通。同类包装最多叠3件；先调隔板为高包装留层；先移动挡住大件的已放小包装；猕猴桃右侧留出取用通道。"
+  },
+  {
+    "id": 99,
+    "title": "最后一格",
+    "before": {
+      "items": 33,
+      "conditions": [],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 18,
+      "coldDensity": 1,
+      "freezerDensity": 1,
+      "restrictions": 0,
+      "stackedCount": 10,
+      "storedCount": 0,
+      "initial": 1,
+      "scoring": []
+    },
+    "searchNodes": 23,
+    "solutions": 2,
+    "description": "最后的零散空隙要与双区选择一起规划，大件不能被提前切碎。同类包装最多叠3件；先移动挡住大件的已放小包装；熟食分享拼盘、海鲜盛宴拼盘可自选冷藏或冷冻。"
+  },
+  {
+    "id": 100,
+    "title": "冰箱收纳大师",
+    "before": {
+      "items": 31,
+      "conditions": [
+        {
+          "type": "stored",
+          "count": 3
+        }
+      ],
+      "restrictions": 0
+    },
+    "after": {
+      "items": 21,
+      "coldDensity": 1,
+      "freezerDensity": 0.967741935483871,
+      "restrictions": 0,
+      "stackedCount": 9,
+      "storedCount": 3,
+      "initial": 1,
+      "scoring": [
+        {
+          "type": "stored",
+          "count": 3
+        }
+      ]
+    },
+    "searchNodes": 107,
+    "solutions": 2,
+    "description": "章节挑战。最终挑战：叠放、容器、隔板、相邻、分隔与取用通道共同验收。同类包装最多叠3件；每筐容量3件；先调隔板为高包装留层；先移动挡住大件的已放小包装；奶油芝士盒与熟食分享拼盘要相邻；奶酪片家庭装与奶油芝士盒之间至少隔一格；酵母小袋右侧留出取用通道。"
+  }
+]

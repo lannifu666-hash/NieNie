@@ -1,0 +1,176 @@
+{
+  "id": 45,
+  "chapter": 5,
+  "chapterTitle": "冷冻食品库",
+  "title": "虾仁拼图",
+  "description": "冷冻拼盘与袋装食品宽度不同，旋转可以避免留下一条死缝。",
+  "difficulty": 3.15,
+  "items": [
+    {
+      "id": "apple",
+      "food": "apple",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "apple-2",
+      "food": "apple",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "avocado",
+      "food": "avocado",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "milk",
+      "food": "milk",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "bagel",
+      "food": "bagel",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "cheese",
+      "food": "cheese",
+      "w": 2,
+      "h": 2,
+      "zone": "cold"
+    },
+    {
+      "id": "box",
+      "food": "box",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "box-2",
+      "food": "box",
+      "w": 2,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "banana",
+      "food": "banana",
+      "w": 3,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "butter-2",
+      "food": "butter",
+      "w": 1,
+      "h": 1,
+      "zone": "cold"
+    },
+    {
+      "id": "pizza",
+      "food": "pizza",
+      "w": 3,
+      "h": 3,
+      "zone": "freezer"
+    },
+    {
+      "id": "frozenBerries",
+      "food": "frozenBerries",
+      "w": 2,
+      "h": 2,
+      "zone": "freezer"
+    },
+    {
+      "id": "pops",
+      "food": "pops",
+      "w": 3,
+      "h": 1,
+      "zone": "freezer"
+    },
+    {
+      "id": "wontonBag",
+      "food": "wontonBag",
+      "w": 3,
+      "h": 2,
+      "zone": "freezer"
+    }
+  ],
+  "zones": {
+    "cold": {
+      "cols": 5,
+      "rows": 7,
+      "shelves": [
+        2,
+        4
+      ],
+      "blocked": []
+    },
+    "freezer": {
+      "cols": 7,
+      "rows": 4,
+      "shelves": [],
+      "blocked": [
+        {
+          "x": 6,
+          "y": 3,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 6,
+          "y": 2,
+          "w": 1,
+          "h": 1
+        },
+        {
+          "x": 6,
+          "y": 1,
+          "w": 1,
+          "h": 1
+        }
+      ]
+    }
+  },
+  "initial": [],
+  "goal": {
+    "type": "allPlaced",
+    "rules": []
+  },
+  "scoring": {
+    "threeMaxHints": 0,
+    "twoMaxHints": 2,
+    "threeMaxMoves": 20,
+    "twoMaxMoves": 25,
+    "conditions": [
+      {
+        "type": "turned",
+        "count": 1
+      }
+    ]
+  },
+  "design": {
+    "revision": "curve-1",
+    "targetDensity": 0.9532,
+    "coldDensity": 0.9428571428571428,
+    "freezerDensity": 0.88,
+    "planningStage": "章节组合进阶",
+    "initialNeedsRelocation": false
+  }
+}
