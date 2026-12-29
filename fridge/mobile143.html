@@ -2332,6 +2332,13 @@ function turn(delta){
   list.classList.add('page-changing');
   setTimeout(()=>list.classList.remove('page-changing'),180);
 }
+function schedulePageAdvance(id){
+  const groups=foodGroups();
+  const current=groups.findIndex(group=>group.items.some(item=>item.id===id));
+  const first=page*8,last=Math.min(first+8,groups.length);
+  if(current<first||current>=last||groups.slice(first,last).some(group=>groupInstance(group).remaining.length))return;
+  if(page+1<Math.ceil(groups.length/8))setTimeout(()=>{if(!gesture)turn(1)},180);
+}
 document.querySelector('#prevFood').onclick=()=>turn(-1);
 document.querySelector('#nextFood').onclick=()=>turn(1);
 compact.addEventListener('change',()=>{cancelDrag();paginate()});
@@ -2454,15 +2461,7 @@ function endDrag(e){
     }
     clearDrag();
     if(spot)commitPlacement(piece,spot,piece.before);
-    if(spot&&state.placed.some(p=>p.id===piece.id)){
-      const groups=foodGroups();
-      const current=groups.findIndex(g=>g.items.some(i=>i.id===piece.id));
-      const first=page*8,last=Math.min(first+8,groups.length);
-      if(current>=first&&current<last&&!groups.slice(first,last).some(g=>groupInstance(g).remaining.length)){
-        const total=Math.ceil(groups.length/8);
-        if(page+1<total)setTimeout(()=>{if(!gesture)turn(1)},180);
-      }
-    }
+
     else{failures++;tip(failures>1?4:1);renderList();draw()}
     return;
   }
@@ -2503,7 +2502,7 @@ function commitPlacement(piece,spot,snapshotBefore){
   const left=foodGroups().find(group=>group.items.some(i=>i.id===piece.id));
   if(left&&groupInstance(left).remaining.length)tip(5);
   else tip(state.placed.length%4===0?6:3);
-  playTone(620,.08);renderList();draw();saveSession();checkWin();
+  playTone(620,.08);renderList();draw();saveSession();schedulePageAdvance(piece.id);checkWin();
 }
 function rotate(){
   if(gesture)return;
