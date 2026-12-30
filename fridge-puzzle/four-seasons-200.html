@@ -826,9 +826,9 @@ const tier="full", limit=100;
 if(!Array.prototype.at)Object.defineProperty(Array.prototype,'at',{value:function(n){return this[n<0?this.length+n:n]}})
 if(!CanvasRenderingContext2D.prototype.roundRect)CanvasRenderingContext2D.prototype.roundRect=CanvasRenderingContext2D.prototype.rect
 const $k=s=>document.querySelector(s)
-const cloud=tier==='full'&&location.protocol.startsWith('http')
+const cloud=tier==='full'&&location.protocol.startsWith('http')&&/\/member\/?$/.test(location.pathname)
 let memory={},localOK=true,syncTimer,syncing=false,revision=0,pendingSave=false,syncStop=false
-const ownerSpace=tier==='owner'?'friends-season-1':tier==='demo'?'sample':'member'
+const ownerSpace=tier==='owner'?'friends-season-1':tier==='demo'?'sample':'friends-full-200'
 let namespace='fridgeH5.2.'+ownerSpace+'.'
 function getLocal(k){try{return localStorage.getItem(namespace+k)??memory[k]}catch{localOK=false;return memory[k]}}
 function putLocal(k,v){memory[k]=v;try{localStorage.setItem(namespace+k,v)}catch{localOK=false}}
