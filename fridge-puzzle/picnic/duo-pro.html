@@ -853,7 +853,7 @@ body.spring .fridge-bottom:before,body.spring .fridge-bottom:after{background:#2
     <div class="sparkles">✧</div>
    </div>
    <section class="startBox">
-    <nav class="pair"><a href="duo-200.html?v=twin3" ><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 17C0 6 15 7 20 3c1 15-7 19-15 14zm-2 4 11-11"/></svg><strong>休闲版</strong><small>轻松收纳 · 100 关</small></a><a href="duo-pro.html?v=twin3" aria-current="page"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M3 6V3h6v6h6V3h6v18H3zM3 15h6V9m6 0v6h6"/></svg><strong>进阶版</strong><small>空间挑战 · 100 关</small></a></nav><div class="meter"><b id="checkpoint"></b><span id="points"></span></div>
+    <nav class="pair"><a href="duo-200.html?v=audit4" ><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 17C0 6 15 7 20 3c1 15-7 19-15 14zm-2 4 11-11"/></svg><strong>休闲版</strong><small>轻松收纳 · 100 关</small></a><a href="duo-pro.html?v=audit4" aria-current="page"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M3 6V3h6v6h6V3h6v18H3zM3 15h6V9m6 0v6h6"/></svg><strong>进阶版</strong><small>空间挑战 · 100 关</small></a></nav><div class="meter"><b id="checkpoint"></b><span id="points"></span></div>
     <div class="rail"><div></div></div>
     <button id="go" class="primary">开始收纳</button>
     <div class="shortcuts"><button id="mapBtn">关卡地图</button><button id="closet">我的冰箱</button><button id="album">贴纸册</button></div>
@@ -1558,9 +1558,11 @@ globalThis.Late=(()=>{
    p.x++
   }
   if(old&&e.spent+2>c.power)return '电量不足，请撤销'
-  const error=g.placementError(l,b,p,p.zone,p.x,p.y)
+  const group=old&&a.stackIds?.length>1?FridgeMechanics.stackMembers(l,b,p.id):[]
+  const error=g.placementError(l,b,group.length?{...p,stackIds:group.map(q=>q.id)}:p,p.zone,p.x,p.y)
   if(error)return ({blocked:'这里暂时被占用',thick:'厚盒会挡门',zone:'请放入对应区域',shelf:'不能跨隔板'})[error]||'这里放不下'
   if(old){b.splice(b.indexOf(old),1);e.spent+=2}
+  for(const q of group)if(q!==old)Object.assign(q,{zone:p.zone,x:p.x,y:p.y})
   b.push(p);e.actions++
   Late.after(l,b,!old)
  }
@@ -2276,7 +2278,7 @@ window.addEventListener('lostpointercapture',cancelDrag);
 window.addEventListener('blur',()=>cancelDrag());
 document.addEventListener('visibilitychange',()=>{if(document.hidden)cancelDrag()});
 
-function commitPlacement(piece,spot,snapshotBefore){if(level.final)return endDo({kind:'place',id:piece.id,rotation:piece.rotation,x:spot.x,y:spot.y,zone:spot.zone},snapshotBefore);
+function commitPlacement(piece,spot,snapshotBefore){if(level.final)return endDo({kind:'place',id:piece.id,rotation:piece.rotation,stackIds:piece.stackIds,x:spot.x,y:spot.y,zone:spot.zone},snapshotBefore);
   const error=endPreview(level,state.placed,piece,spot.zone,spot.x,spot.y);
   if(error){
     tip(++failures>=2?4:1);
@@ -2350,10 +2352,10 @@ function openBasketPanel(id){
 function splitSelectedStack(){
   const group=FridgeMechanics.stackMembers(level,state.placed,state.selected);if(group.length<2)return;
   const ids=new Set(group.map(p=>p.id)),zone=group[0].zone,area=level.zones[zone],others=state.placed.filter(p=>!ids.has(p.id)),anchor=group[0],candidate=[];
-  for(let radius=0;radius<Math.max(area.cols,area.rows);radius++)for(let y=0;y<area.rows;y++)for(let x=0;x<area.cols;x++)if(Math.abs(x-anchor.x)+Math.abs(y-anchor.y)===radius)candidate.push({x,y});
+  for(let radius=0;radius<area.cols+area.rows-1;radius++)for(let y=0;y<area.rows;y++)for(let x=0;x<area.cols;x++)if(Math.abs(x-anchor.x)+Math.abs(y-anchor.y)===radius)candidate.push({x,y});
   const placed=[...others],result=[];
   for(const member of group){const spec=level.items.find(i=>i.id===member.id),piece=makePiece(spec,member.rotation||0);const spot=candidate.find(q=>!placed.some(other=>!other.containedIn&&other.zone===zone&&q.x<other.x+other.w&&q.x+piece.w>other.x&&q.y<other.y+other.h&&q.y+piece.h>other.y)&&!placementError(level,placed,piece,zone,q.x,q.y));if(!spot)return showToast('附近空间不足，无法拆分这叠食品',true);const next={...piece,zone,x:spot.x,y:spot.y};placed.push(next);result.push(next)}
-  checkpoint();state.placed=placed;state.moves++;state.hint=null;renderList();draw();saveSession();showToast('食品已拆分，可以重新摆放');
+  checkpoint();state.placed=placed;state.moves++;state.adjustments++;if(level.final)level.run.end.actions++;state.hint=null;renderList();draw();saveSession();showToast('食品已拆分，可以重新摆放');
 }
 function initMechanicControls(){
   const makeSplit=()=>{const button=document.createElement('button');button.type='button';button.className='secondary-button stack-split-button';button.textContent='拆分叠放';button.hidden=true;button.addEventListener('click',splitSelectedStack);return button};

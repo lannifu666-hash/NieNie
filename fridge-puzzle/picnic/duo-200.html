@@ -801,7 +801,7 @@ body.spring .fridge-bottom:before,body.spring .fridge-bottom:after{background:#2
 #sheet.picnic .trail button{font-size:20px}
 #sheet.picnic .trail small{font-size:11px}
 
-</style></head>
+</style><style>@media(min-width:1001px){.side-panel #foodList.food-list{grid-template-rows:none;grid-auto-rows:calc((100% - 18px)/4);overflow-y:auto;overflow-x:hidden;overscroll-behavior-y:contain}}</style></head>
 <body><section id="kitchen" aria-label="四季小厨房">
  <div class="cabinet">
   <div class="mast"><span><i>✳</i> 双味小厨房</span><button id="account">我的存档</button></div>
@@ -820,7 +820,7 @@ body.spring .fridge-bottom:before,body.spring .fridge-bottom:after{background:#2
    </div>
    <section class="startBox">
     <div class="tabs" hidden style="display:none"><button id="journey"></button><button id="classic"></button></div>
-    <nav class="pair"><a href="duo-200.html?v=twin3" aria-current="page"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 17C0 6 15 7 20 3c1 15-7 19-15 14zm-2 4 11-11"/></svg><strong>休闲版</strong><small>轻松收纳 · 100 关</small></a><a href="duo-pro.html?v=twin3" ><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M3 6V3h6v6h6V3h6v18H3zM3 15h6V9m6 0v6h6"/></svg><strong>进阶版</strong><small>空间挑战 · 100 关</small></a></nav><div class="meter"><b id="checkpoint"></b><span id="points"></span></div>
+    <nav class="pair"><a href="duo-200.html?v=audit4" aria-current="page"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 17C0 6 15 7 20 3c1 15-7 19-15 14zm-2 4 11-11"/></svg><strong>休闲版</strong><small>轻松收纳 · 100 关</small></a><a href="duo-pro.html?v=audit4" ><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M3 6V3h6v6h6V3h6v18H3zM3 15h6V9m6 0v6h6"/></svg><strong>进阶版</strong><small>空间挑战 · 100 关</small></a></nav><div class="meter"><b id="checkpoint"></b><span id="points"></span></div>
     <div class="rail"><div></div></div>
     <button id="go" class="primary">开始收纳</button>
     <div class="shortcuts"><button id="mapBtn">关卡地图</button><button id="closet">我的冰箱</button><button id="album">贴纸册</button></div>
@@ -1444,7 +1444,7 @@ function selectFood(id){
   if(gesture)return;
   tip(2);
   const placed=state.placed.find(p=>p.id===id);
-  if(state.selected!==id)state.rotation=placed?.rotation||0;
+  if(state.selected!==id)state.hint=null;if(state.selected!==id)state.rotation=placed?.rotation||0;
   state.selected=id;renderList();draw();saveSession();playTone(500,.04);
 }
 function updateGhost(x,y){
@@ -1459,7 +1459,7 @@ function updateGhost(x,y){
     const g=canvas.getContext('2d');g.setTransform(dpr,0,0,dpr,0,0);drawFood(g,piece,0,0,w,h);
   }
 }
-const compact=matchMedia('all');
+const compact=matchMedia('(max-width:1000px)');
 const tips=['直接拖动食材，放入冰箱。','点击食材，再点击冰箱也能放置。','选中食材后，点击旋转改变方向。','冰箱里的食材也可以重新移动哦！','放不下时，试试调整其他食材的位置。','相同食材可以连续拿取。','遇到困难时，可以使用下方提示功能。'];
 let page=0, failures=0, gesture=null, frame=0, dragPointer=null;
 function tip(index){
@@ -1468,9 +1468,9 @@ function tip(index){
   const bar=document.querySelector('.quick-tip');
   if(bar.textContent!==message)bar.textContent=message;
 }
-function paginate(){
+compact.addEventListener('change',()=>{cancelDrag();paginate()});function paginate(){
   const cards=[...document.querySelectorAll('#foodList .food-item')];
-  const pages=Math.ceil(cards.length/8);if(compact.matches&&cards.length&&cards.slice(page*8,page*8+8).every(e=>e.dataset.remaining==="0")){const next=cards.findIndex(e=>e.dataset.remaining!=="0");if(next>=0)page=Math.floor(next/8)}
+  const pages=compact.matches?Math.max(1,Math.ceil(cards.length/8)):1;
   page=Math.min(Math.max(page,0),pages-1);
   cards.forEach((card,i)=>card.hidden=compact.matches&&Math.floor(i/8)!==page);
   document.querySelector('#pages').hidden=pages<=1;
@@ -1509,18 +1509,23 @@ function hit(event,zone){
   return state.placed.find(p=>!p.containedIn&&p.zone===zone&&cell.x>=p.x&&cell.x<p.x+p.w&&cell.y>=p.y&&cell.y<p.y+p.h);
 }
 function boardPress(e,zone){
-  press(e,hit(e,zone)?.id,zone);
+  const c=pointerCell(e,zone),h=state.hint
+ if(insideHint(zone,c.x,c.y)){
+  const i=level.items.find(i=>i.id===h.id)
+  return commitPlacement(makePiece(i,h.rotation),h,null)
+ }
+ press(e,hit(e,zone)?.id,zone);
 }
 function startPiece(e){
   const {id,pointer}=gesture;
   const spec=level.items.find(i=>i.id===id);
   const existing=state.placed.find(p=>p.id===id);
   const before=snapshot({placed:state.placed,moves:state.moves,selected:state.selected,rotation:state.rotation});
-  const rotation=existing?.rotation??(id===state.selected?state.rotation:0);
+  const rotation=state.hint?.id===id?state.hint.rotation:existing?.rotation??(id===state.selected?state.rotation:0);
   const piece=makePiece(spec,rotation);
   state.selected=id;
   state.rotation=rotation;
-  state.invalid=state.hint=null;
+  state.invalid=null;if(state.hint?.id!==id)state.hint=null;
   if(existing?.containedIn)piece.rotation=existing.rotation||0;
   if(existing){const members=FridgeMechanics.stackMembers(level,state.placed,id);if(members.length>1)piece.stackIds=members.map(p=>p.id)}
   state.drag={...piece,before,pointerId:pointer,anchor:{x:piece.w/2,y:piece.h/2}};
@@ -1565,7 +1570,7 @@ function preview(){
     if(x<r.left||x>r.right||y<r.top||y>r.bottom)continue;
     const g=layout(zone);
     const point=pointerGridPoint({clientX:x,clientY:y},zone);
-    const spot=snapPosition(point.x,point.y,piece.anchor);
+    const spot=guidedSpot(piece,zone,point,piece.anchor);
     state.hover={zone,...spot};
     updateGhost(r.left+g.ox+(spot.x+piece.anchor.x)*g.cell,r.top+g.oy+(spot.y+piece.anchor.y)*g.cell);
     break;
@@ -1625,7 +1630,7 @@ function endDrag(e){
   if(zone&&state.selected&&(!selectedPiece||selectedPiece.containedIn)){
     const piece=makePiece(level.items.find(i=>i.id===state.selected),state.rotation);
     const point=pointerGridPoint(e,zone);
-    commitPlacement(piece,{zone,...snapPosition(point.x,point.y,{x:piece.w/2,y:piece.h/2})},null);
+    commitPlacement(piece,{zone,...guidedSpot(piece,zone,point,{x:piece.w/2,y:piece.h/2})},null);
   }
 }
 window.addEventListener('pointermove',moveDrag);
@@ -1681,7 +1686,7 @@ function rotate(){
   const rotated={...turned,...(stackIds.length?{stackIds}:{})};
   if(existing&&!state.drag&&placementError(level,state.placed,rotated,existing.zone,existing.x,existing.y))
     {const fixed=spec.rotations?.length===1?makePiece(spec,spec.rotations[0]):null;return showToast(fixed?'这件食品只能'+(fixed.w>=fixed.h?'横向':'竖向')+'放置':'旋转后空间不足，请先移动食材',true)}
-  checkpoint();state.rotation=angle;
+  checkpoint();state.hint=null;state.rotation=angle;
   if(existing){state.placed=state.placed.map(p=>stackIds.includes(p.id)?{...p,w:turned.w,h:turned.h,rotation:angle}:p.id===spec.id?{...p,w:turned.w,h:turned.h,rotation:angle}:p);state.moves++;}
   renderList();draw();saveSession();if(existing)checkWin();showToast('已旋转 '+angle+'°');playTone(740,.07);
 }
@@ -1707,7 +1712,7 @@ function openBasketPanel(id){
 function splitSelectedStack(){
   const group=FridgeMechanics.stackMembers(level,state.placed,state.selected);if(group.length<2)return;
   const ids=new Set(group.map(p=>p.id)),zone=group[0].zone,area=level.zones[zone],others=state.placed.filter(p=>!ids.has(p.id)),anchor=group[0],candidate=[];
-  for(let radius=0;radius<Math.max(area.cols,area.rows);radius++)for(let y=0;y<area.rows;y++)for(let x=0;x<area.cols;x++)if(Math.abs(x-anchor.x)+Math.abs(y-anchor.y)===radius)candidate.push({x,y});
+  for(let radius=0;radius<area.cols+area.rows-1;radius++)for(let y=0;y<area.rows;y++)for(let x=0;x<area.cols;x++)if(Math.abs(x-anchor.x)+Math.abs(y-anchor.y)===radius)candidate.push({x,y});
   const placed=[...others],result=[];
   for(const member of group){const spec=level.items.find(i=>i.id===member.id),piece=makePiece(spec,member.rotation||0);const spot=candidate.find(q=>!placed.some(other=>!other.containedIn&&other.zone===zone&&q.x<other.x+other.w&&q.x+piece.w>other.x&&q.y<other.y+other.h&&q.y+piece.h>other.y)&&!placementError(level,placed,piece,zone,q.x,q.y));if(!spot)return showToast('附近空间不足，无法拆分这叠食品',true);const next={...piece,zone,x:spot.x,y:spot.y};placed.push(next);result.push(next)}
   checkpoint();state.placed=placed;state.moves++;state.hint=null;renderList();draw();saveSession();showToast('食品已拆分，可以重新摆放');
@@ -1717,39 +1722,65 @@ function initMechanicControls(){
   const rotateButton=document.querySelector('#rotateBtn');if(rotateButton&&!stackSplitButton){stackSplitButton=makeSplit();rotateButton.after(stackSplitButton)}
   const mobileRotate=document.querySelector('.mobile-actions [data-target="rotateBtn"]');if(mobileRotate&&!document.querySelector('.mobile-actions .stack-split-button'))mobileRotate.after(makeSplit());
 }
-function preciseHint(){
-  if(gesture)return;
-  if(level.id>=11)return chapterHint();
-  if(validBoard(level,state.placed,true))return showToast('所有食材已合法放入');
-  const witness=(globalThis.FridgeSolutions?.[level.id]||[]).map(p=>({...makePiece(level.items.find(i=>i.id===p.id),p.rotation),...p}));
-  if(level.shelfOptions&&shelfRow()!==level.solutionRow&&!validBoard(level,witness,true)){
-    const candidate=snapshot(level);
-    applyRow(candidate,level.solutionRow);
-    const blocker=state.placed.find(p=>placementError(candidate,state.placed,p,p.zone,p.x,p.y));
-    state.hints++;saveSession();
-    return showToast(blocker?'先移开'+foodLabel(blocker)+'，再调隔板':'点冷藏室的调隔板按钮，腾出高层');
-  }
-  if(level.chapter===6){
-    const bin=state.placed.find(p=>p.container&&state.placed.filter(c=>c.containedIn===p.id).length<3);
-    const small=witness.filter(p=>p.containedIn).map(p=>level.items.find(i=>i.id===p.id)).find(i=>!state.placed.some(p=>p.id===i.id));
-    if(bin&&small){
-      state.hints++;state.selected=small.id;state.rotation=0;
-      state.hint={...makePiece(small),zone:bin.zone,x:bin.x,y:bin.y};
-      renderList();draw();saveSession();return showToast('将'+foodLabel(small)+'拖进蔬菜筐');
-    }
-  }
-  if(level.chapter===6&&state.placed.some(p=>p.containedIn)&&!state.placed.every(p=>witness.some(q=>q.id===p.id&&q.x===p.x&&q.y===p.y&&q.containedIn===p.containedIn))){
-    const bin=state.placed.find(p=>p.container);
-    if(bin&&state.placed.some(p=>p.containedIn&&level.items.find(i=>i.id===p.id)?.w===1)&&level.items.some(i=>i.food==='mushrooms'&&!state.placed.find(p=>p.id===i.id)?.containedIn)){
-      state.hints++;saveSession();return showToast('点筐取出青椒，优先装横向蘑菇盒可省两格');
-    }
-  }
-  const result=solve(level,state.placed,15000,witness);
-  if(result.status!=='solved')return showToast(result.status==='limit'?'提示搜索达到上限，请尝试撤销':'当前摆法无法完成，请撤销或移动食材',true);
-  const next=result.placed.find(p=>!state.placed.some(q=>q.id===p.id));if(!next)return;
-  state.hints++;state.hint=next;state.selected=next.id;state.rotation=next.rotation;
-  renderList();draw();saveSession();showToast(next.containedIn?'将选中的食材放入筐内':'绿色虚线标出了建议位置');
+function guidedSpot(piece,zone,point,anchor){
+ const h=state.hint
+ if(h&&piece.id===h.id&&piece.rotation===h.rotation&&insideHint(zone,Math.floor(point.x),Math.floor(point.y)))return {x:h.x,y:h.y}
+ return snapPosition(point.x, point.y, anchor)
 }
+function insideHint(z,x,y){
+ const h=state.hint
+ return h&&h.id===state.selected&&h.zone===z&&x>=h.x&&y>=h.y&&x<h.x+h.w&&y<h.y+h.h
+}
+function planEasy(board,row){
+ const l=snapshot(level),sol=FridgeSolutions[level.id]
+ if(l.shelfOptions)applyRow(l,l.solutionRow)
+ let first=l.shelfOptions&&row!==l.solutionRow?{shelf:true}:null
+ let b=snapshot(board)
+ if(!validBoard(l,b))return null
+ const target=sol.map(t=>({...makePiece(l.items.find(i=>i.id===t.id),t.rotation||0),...t}))
+ for(let n=0;n<=target.length;n++){
+  if(validBoard(l,b,true))return first
+  let next
+  for(const t of target){
+   const old=b.find(v=>v.id===t.id)
+   if(old&&(old.containedIn||old.fixed||FridgeMechanics.stackMembers(l,b,t.id).length>1||old.x===t.x&&old.y===t.y&&old.zone===t.zone&&old.rotation===t.rotation))continue
+   const q={...t}
+   if(q.containedIn){
+    const bin=b.find(i=>i.id===q.containedIn)
+    if(!bin)continue
+    q.x=bin.x;q.y=bin.y
+   }
+   const p=makePiece(l.items.find(i=>i.id===q.id),q.rotation)
+   if(placementError(l,b,p,q.zone,q.x,q.y))continue
+   if(FridgeMechanics.checkPlacement(l,b,p,q.zone,q.x,q.y)?.basketId!==q.containedIn)continue
+   const test=b.filter(i=>i.id!==q.id).map(i=>i.containedIn===q.id?{...i,x:q.x,y:q.y}:i).concat(q)
+   if(!validBoard(l,test))continue
+   next=q;b=test;break
+  }
+  if(!next)return null
+  first??=next
+ }
+ return null
+}
+function preciseHint(){
+ if(gesture||validBoard(level,state.placed,true))return
+ state.hint=null
+ const t=planEasy(state.placed,shelfRow())
+ if(!t){
+  for(let n=1;n<=state.undo.length;n++){
+   const u=state.undo.at(-n)
+   if(planEasy(u.placed,u.shelfRow))return showToast('撤销 '+n+' 步可接上完整解 · 未计次')
+  }
+  return showToast('未找到完整解 · 未计次')
+ }
+ state.hints++
+ if(t.shelf){saveSession();return showToast('点「调隔板」调整层高')}
+ state.hint=t;state.selected=t.id;state.rotation=t.rotation
+ renderList();draw();saveSession()
+ const moving=state.placed.some(p=>p.id===t.id)
+ showToast((moving?'移动':'放入')+foodLabel(t)+(t.containedIn?'到筐内':' · '+(t.zone==='cold'?'冷藏':'冷冻')+'第'+(t.y+1)+'行第'+(t.x+1)+'列'))
+}
+
 function undo(){
   if(!state.undo.length)return;
   clearTimeout(winTimer);clearDrag();
@@ -1901,43 +1932,7 @@ function loadCompatibleProgress(){
   if(!result.session&&trial?.session)result.session=JSON.parse(JSON.stringify(trial.session));
   return result;
 }
-function chapterHint(){
-  if(validBoard(level,state.placed,true))return showToast('所有食材已合法放入');
-  state.hints++;state.hint=null;
-  const solution=(FridgeSolutions[level.id]||[]).map(p=>({...makePiece(level.items.find(i=>i.id===p.id),p.rotation),...p}));
-  if(level.shelfOptions&&shelfRow()!==level.solutionRow){
-    const target=snapshot(level);applyRow(target,level.solutionRow);
-    const blocker=state.placed.find(p=>placementError(target,state.placed,p,p.zone,p.x,p.y));
-    renderList();draw();saveSession();
-    return showToast(blocker?'先移动'+foodLabel(blocker)+'，再调整隔板':'先点「调隔板」，为大件准备合适层高');
-  }
-  const same=(p,q)=>p&&p.zone===q.zone&&p.x===q.x&&p.y===q.y&&p.rotation===q.rotation&&p.containedIn===q.containedIn;
-  // A contained item follows its actual container, even if the player chose a
-  // different valid basket position from the reference solution.
-  for(const target of solution.filter(p=>p.containedIn)){
-    if(state.placed.some(p=>p.id===target.id))continue;
-    const bin=state.placed.find(p=>p.id===target.containedIn);if(!bin)continue;
-    const piece=makePiece(level.items.find(i=>i.id===target.id),target.rotation);
-    const special=FridgeMechanics.checkPlacement(level,state.placed,piece,bin.zone,bin.x,bin.y);
-    if(special.valid){state.selected=target.id;state.rotation=target.rotation;state.hint={...target,x:bin.x,y:bin.y};renderList();draw();saveSession();return showToast('把'+foodLabel(piece)+'放入容器内');}
-  }
-  const candidates=solution.filter(q=>!same(state.placed.find(p=>p.id===q.id),q));
-  candidates.sort((a,b)=>Number(!!state.placed.find(p=>p.id===b.id))-Number(!!state.placed.find(p=>p.id===a.id)));
-  for(const q of candidates){
-    if(q.containedIn&&!state.placed.some(p=>p.id===q.containedIn))continue;
-    const p=makePiece(level.items.find(i=>i.id===q.id),q.rotation),current=state.placed.find(p=>p.id===q.id);
-    const stack=current?FridgeMechanics.stackMembers(level,state.placed,current.id):[];
-    if(stack.length>1)p.stackIds=stack.map(p=>p.id);
-    if(placementError(level,state.placed,p,q.zone,q.x,q.y))continue;
-    state.selected=q.id;state.rotation=q.rotation;state.hint=q;renderList();draw();saveSession();
-    return showToast((current?'移动':'放入')+foodLabel(p)+(current&&current.rotation!==q.rotation?'，先调整方向':'')+'，绿色框是参考位置');
-  }
-  const result=solve(level,state.placed,10000,solution);
-  const next=result.status==='solved'&&result.placed.find(p=>!state.placed.some(q=>q.id===p.id));
-  if(next){state.selected=next.id;state.rotation=next.rotation;state.hint=next;}
-  renderList();draw();saveSession();
-  showToast(next?'绿色框是可完成当前布局的下一步':'当前布局需要腾挪空间，可撤销近期摆放后重新规划',!next);
-}
+
 function updateFinale(){
   const modal=document.querySelector('#winModal'),final=level.id===100;
   modal.classList.toggle('finale',final);
