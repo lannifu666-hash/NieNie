@@ -2157,7 +2157,9 @@ async function startKitchen(){
  for(const [id,list] of Object.entries({shelfA:['milk','juice','soda'],shelfB:['cheese','apple','broccoli'],shelfC:['carrot','tomato','yogurt'],bag:['pineapple','bagel']}))$k('#'+id).innerHTML=list.map(art).join('')
  $k('#backHome').onclick=home;$k('#closet').onclick=()=>wardrobe('skin');$k('#album').onclick=()=>wardrobe('sticker');$k('#account').onclick=account
  async function swap(m){if(m===mode)return;await pushCloud();if(cloud&&(syncing||pendingSave||syncStop))return account();location.search='?mode='+m}
- $k('#journey').onclick=()=>{};$k('#classic').onclick=()=>{}
+ const journeyButton=$k('#journey'),classicButton=$k('#classic')
+ if(journeyButton)journeyButton.onclick=()=>{}
+ if(classicButton)classicButton.onclick=()=>{}
  if(cloud){
   note('读取云端存档…');kitchen.inert=true
   try{const r=await fetch('/save');if(!r.ok)throw Error()
