@@ -1811,7 +1811,7 @@ function initMechanicControls(){
   const rotateButton=document.querySelector('#rotateBtn');if(rotateButton&&!stackSplitButton){stackSplitButton=makeSplit();rotateButton.after(stackSplitButton)}
   const mobileRotate=document.querySelector('.mobile-actions [data-target="rotateBtn"]');if(mobileRotate&&!document.querySelector('.mobile-actions .stack-split-button'))mobileRotate.after(makeSplit());
 }
-function preciseHint(){
+function requestHint(){
   if(gesture)return;
   if(level.id>=11)return chapterHint();
   if(validBoard(level,state.placed,true))return showToast('所有食材已合法放入');
