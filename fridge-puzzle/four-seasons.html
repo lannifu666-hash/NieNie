@@ -1947,6 +1947,8 @@ function home(){
  kitchen.hidden=false;syncMusic()
  document.querySelectorAll('.app-shell,.mobile-actions').forEach(n=>n.inert=true)
  refreshSummary();decorate()
+ const start=$k('#go');if(start){start.type='button';start.onclick=()=>{const next=validBoard(level,state.placed,true)?(level.id<limit?level.id+1:progress.unlockedLevel):level.id;launch(next)}}
+ const map=$k('#mapBtn');if(map){map.type='button';map.onclick=()=>mapView()}
  $k('#edition').textContent=tier==='owner'?'好友试玩版  /  经典 100 关':tier==='demo'?'免费试玩  /  前 5 关':'经典旅程  /  100 关'
  $k('#subline').textContent='一百关收纳挑战，越往后越考验空间规划。'
  $k('#account').textContent=cloud?'云端存档':tier==='demo'&&location.protocol.startsWith('http')&&location.pathname==='/'?'激活 / 存档':'我的存档'
@@ -1954,14 +1956,14 @@ function home(){
   const preview=btn('完整版内容',previewPack,'',$k('.mast'))
   preview.id='previewPack';$k('#account').before(preview)
  }
- $k('#journey').classList.toggle('on',adventure);$k('#classic').classList.toggle('on',!adventure)
+ $k('#classic')?.classList.toggle('on',true)
  const completed=LEVELS.filter(l=>progress.levels[l.id]),n=completed.length
  $k('#points').textContent='★ '+completed.reduce((s,l)=>s+(progress.levels[l.id].stars||0),0)+' / '+limit*3
  $k('#checkpoint').textContent='已收纳 '+n+' / '+limit+' 关'
  $k('.rail div').style.width=100*n/limit+'%'
  const next=validBoard(level,state.placed,true)?(level.id<limit?level.id+1:progress.unlockedLevel):level.id
  $k('#go').textContent=n===limit?'回看我的旅程  ›':(n||state.moves?'继续收纳':'开始收纳')+'  ·  第 '+next+' 关  ›'
- $k('#go').onclick=()=>n===limit?mapView():launch(next)
+ const goButton=$k('#go');goButton.type='button';goButton.onclick=()=>n===limit?mapView():launch(next)
  if(!cloud)note(!localOK?'浏览器禁用存储 · 离开前请导出进度':tier==='demo'?'体验版 · 无广告 · 进度保存在此浏览器':'进度保存在当前浏览器 · 换设备前请导出')
 }
 function launch(id){
@@ -1971,7 +1973,7 @@ function launch(id){
  window.scrollTo(0,0);requestAnimationFrame(draw)
 }
 function mapView(ch=Math.ceil(level.id/10)){
- dismiss();showChapters();return
+ dismiss();const modal=$k('#chapterModal');if(modal){modal.classList.remove('hidden');showChapters();return}
  popup('第 '+ch+' 章 · '+chapters[ch-1],tier==='owner'?'点选任意已开放关卡，继续挑战。':'收好上一关的食材，就能开启下一关。')
  const summary=progress.chapterProgress[ch]
  if(summary){
@@ -2142,12 +2144,18 @@ async function activate(code){
  btn('重试',account);closeBtn()
 }
 async function startKitchen(){
+ if(typeof FridgeFoods==='undefined'||!Array.isArray(LEVELS)||!LEVELS.length){console.error('游戏数据未能加载');return}
+ if(!document.getElementById('go')||!document.getElementById('mapBtn')){console.error('主页按钮未能加载');return}
+ const startButton=$k('#go'),mapButton=$k('#mapBtn')
+ startButton.type='button';mapButton.type='button'
+ startButton.onclick=()=>launch(progress.unlockedLevel||1)
+ mapButton.onclick=()=>mapView()
  document.body.classList.add('spring')
  const zoom=document.createElement('button');zoom.id='zoomZone';zoom.title='依次查看放大的冷藏室、冷冻室和完整冰箱'
  zoom.onclick=()=>{if(gesture)return;const next=nextZoom();if(!zoomZone)firstZoom=next;zoomZone=next;zoneFit();draw()}
  $k('.fridge-top .temp').replaceWith(zoom);zoneFit()
  for(const [id,list] of Object.entries({shelfA:['milk','juice','soda'],shelfB:['cheese','apple','broccoli'],shelfC:['carrot','tomato','yogurt'],bag:['pineapple','bagel']}))$k('#'+id).innerHTML=list.map(art).join('')
- $k('#backHome').onclick=home;$k('#mapBtn').onclick=()=>mapView();$k('#closet').onclick=()=>wardrobe('skin');$k('#album').onclick=()=>wardrobe('sticker');$k('#account').onclick=account
+ $k('#backHome').onclick=home;$k('#closet').onclick=()=>wardrobe('skin');$k('#album').onclick=()=>wardrobe('sticker');$k('#account').onclick=account
  async function swap(m){if(m===mode)return;await pushCloud();if(cloud&&(syncing||pendingSave||syncStop))return account();location.search='?mode='+m}
  $k('#journey').onclick=()=>{};$k('#classic').onclick=()=>{}
  if(cloud){
