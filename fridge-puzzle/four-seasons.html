@@ -2044,6 +2044,17 @@ function updateFinale(){
     const total=LEVELS.reduce((n,l)=>n+Math.min(3,Math.max(0,Number(progress.levels[l.id]?.stars)||0)),0);
     const completed=Object.values(progress.chapterProgress).filter(c=>c.completed===c.total).length;
     summary.textContent='累计星星 '+total+' / 300 · 完成章节 '+completed+' / 10';
+    document.querySelector('#unlockText').textContent='已获得「冰箱收纳大师」纪念徽章';
+    if(!progress.rewards.includes('master-100')){progress.rewards.push('master-100');saveSession();}
+    document.querySelector('#nextLevelBtn').hidden=true;
+  }else document.querySelector('#nextLevelBtn').hidden=false;
+}
+
+initMechanicControls();
+restoreSession();shelfControl();
+tip(state.placed.length?3:0);
+updateLevelLabels();
+renderList();draw();if(validBoard(level,state.placed,true))checkWin();
 const kitchen=$k('#kitchen'),sheet=$k('#sheet'),bodyK=$k('#sheetBody')
 const designs=[
  ['薄荷青','#81cfb5','#44947c','🌱'],['草莓奶油','#ffb2b4','#bf6872','🍓'],['抹茶森林','#b7d68c','#739857','🍵'],['夏日海盐','#97d8eb','#497eaa','🍉'],['复古樱桃','#ef8e72','#a34b45','🍒'],['星空梦境','#b4a5dc','#6d659c','🌙'],['橘子汽水','#ffbb70','#c6773d','🍊'],['猫咪午后','#efcea0','#ab754f','🐈'],['雪山双开门','#b9d8da','#567a85','🏔️'],['玫瑰花园','#e49cbf','#9c5778','🌹'],['黄金大师','#f6cf6d','#b47a29','🏆']
@@ -2608,10 +2619,5 @@ function makeReceipt(){
  closeBtn('回到结算')
 }
 
-    document.querySelector('#unlockText').textContent='已获得「冰箱收纳大师」纪念徽章';
-    if(!progress.rewards.includes('master-100')){progress.rewards.push('master-100');saveSession();}
-    document.querySelector('#nextLevelBtn').hidden=true;
-  }else document.querySelector('#nextLevelBtn').hidden=false;
-}
 globalThis.startKitchen();
 </script></body></html>
