@@ -813,6 +813,28 @@ body.spring .fridge-bottom:before,body.spring .fridge-bottom:after{background:#2
 #sheet.picnic .trail button{font-size:20px}
 #sheet.picnic .trail small{font-size:11px}
 
+</style><style>#kitchen .scene .sun{background:radial-gradient(circle at 25% 24%,#fff9ce 0 1%,transparent 1.3%),linear-gradient(150deg,#9bb6e2,#dddff7 58%,#ffe2ab);box-shadow:inset 0 0 0 6px #fff8df;border-radius:48% 48% 12% 12%}
+#kitchen .scene .tiles{background-color:#d5c4ac}
+#kitchen .scene .machine{width:51%;left:24.5%;bottom:8%;height:90%;transform:none;border-radius:9% / 6%;background:linear-gradient(100deg,#456580,#203956);border-color:#253d58;box-shadow:inset 0 3px 2px #ffffff70,0 5px #162942,0 12px 12px #30213f4a}
+#kitchen .machine .front{height:18%;border-bottom:0;box-shadow:none}
+#kitchen .front:before{display:none}
+#kitchen .front .signature{left:10%;top:23%;font-size:.63em;color:#ffdea0;letter-spacing:.08em}
+#kitchen .signature b{color:#ffd073}
+#kitchen .front #magnet{top:0;right:5%;font-size:.81em}
+#kitchen .machine .interior{inset:18% 6% 22%;border:2px solid #fff8d7;border-radius:6%;box-shadow:inset 0 3px 6px #526d8433,0 0 0 2px #daa552;background:linear-gradient(var(--light),#e0eefb)}
+#kitchen .interior div{border-color:#94b9d3}
+#kitchen .interior em{background:#bdcfe2}
+#kitchen .machine .hinge{top:18%;height:61%;width:37%;border:4px solid #314966;border-radius:10%;background:#d8e6f1;box-shadow:3px 3px #162d48,inset 1px 1px 4px #6c88a1;transform:perspective(240px) rotateY(-22deg)}
+#kitchen .machine .port{left:auto;right:101%;transform:scaleX(-1);transform-origin:center}
+#kitchen .hinge i{background:#9ab7d4;border-color:#6986a7}
+#kitchen .port i:before{background:#f9f9ed;border-color:#6898bc}
+#kitchen .port i:after{background:#ed977d;border-color:#ab4651}
+#kitchen .machine .freezerFace{inset:81% 4% 3%;border-radius:7px;background:linear-gradient(110deg,#55769a,#365475);box-shadow:0 -2px #132946,inset 0 2px #99b1cd77}
+#kitchen .freezerFace:before{content:'';position:absolute;background:linear-gradient(#ffecc0,#dda04b);width:58%;height:18%;border-radius:99px;left:21%;top:20%;box-shadow:0 2px #162a44}
+#kitchen .scene .plant{display:none}
+#kitchen .scene .groceries{width:23%;right:1%;bottom:0}
+#kitchen .scene .groceries:after{background:repeating-linear-gradient(90deg,#c5754a 0 10%,#dd9355 10% 20%);border-color:#a65e39}
+#kitchen .scene .sparkles{color:#ffb337;top:12%;left:8%}
 </style></head>
 <body><section id="kitchen" aria-label="经典小厨房">
  <div class="cabinet">
@@ -823,15 +845,15 @@ body.spring .fridge-bottom:before,body.spring .fridge-bottom:after{background:#2
     <div class="sun"></div><div class="tiles"></div>
     <div class="plant"><b></b><b></b><b></b><i></i></div>
     <div class="machine">
-     <div class="front"><div class="signature">Fresh <b>✳</b></div><div id="magnet"></div></div>
+     <div class="front"><div class="signature">Pro <b>✦</b></div><div id="magnet"></div></div>
      <div class="interior"><div id="shelfA"></div><div id="shelfB"></div><div id="shelfC"></div><em></em></div>
-     <div class="hinge"><i></i><i></i><i></i></div>
+     <div class="freezerFace"></div><div class="hinge port"><i></i><i></i><i></i></div><div class="hinge"><i></i><i></i><i></i></div>
     </div>
     <div class="groceries" id="bag"></div>
     <div class="sparkles">✧</div>
    </div>
    <section class="startBox">
-    <nav class="pair"><a href="duo-200.html?v=picnic2" ><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 17C0 6 15 7 20 3c1 15-7 19-15 14zm-2 4 11-11"/></svg><strong>休闲版</strong><small>轻松收纳 · 100 关</small></a><a href="duo-pro.html?v=picnic2" aria-current="page"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M3 6V3h6v6h6V3h6v18H3zM3 15h6V9m6 0v6h6"/></svg><strong>进阶版</strong><small>空间挑战 · 100 关</small></a></nav><div class="meter"><b id="checkpoint"></b><span id="points"></span></div>
+    <nav class="pair"><a href="duo-200.html?v=twin3" ><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 17C0 6 15 7 20 3c1 15-7 19-15 14zm-2 4 11-11"/></svg><strong>休闲版</strong><small>轻松收纳 · 100 关</small></a><a href="duo-pro.html?v=twin3" aria-current="page"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M3 6V3h6v6h6V3h6v18H3zM3 15h6V9m6 0v6h6"/></svg><strong>进阶版</strong><small>空间挑战 · 100 关</small></a></nav><div class="meter"><b id="checkpoint"></b><span id="points"></span></div>
     <div class="rail"><div></div></div>
     <button id="go" class="primary">开始收纳</button>
     <div class="shortcuts"><button id="mapBtn">关卡地图</button><button id="closet">我的冰箱</button><button id="album">贴纸册</button></div>
@@ -2939,7 +2961,7 @@ const designs=[
  ['薄荷青','#81cfb5','#44947c','🌱'],['草莓奶油','#ffb2b4','#bf6872','🍓'],['抹茶森林','#b7d68c','#739857','🍵'],['夏日海盐','#97d8eb','#497eaa','🍉'],['复古樱桃','#ef8e72','#a34b45','🍒'],['星空梦境','#b4a5dc','#6d659c','🌙'],['橘子汽水','#ffbb70','#c6773d','🍊'],['猫咪午后','#efcea0','#ab754f','🐈'],['雪山双开门','#b9d8da','#567a85','🏔️'],['玫瑰花园','#e49cbf','#9c5778','🌹'],['云朵奶霜','#f6eddb','#a89980','🍰'],
  ['樱桃汽水','#f69d95','#aa4155','🍒',200],['星夜蓝','#91abeb','#394d89','🌟',250],['钻石冰川','#b4f4ff','#50aaca','💎',280],['黄金大师','#f6cf6d','#b47a29','🏆',300]
 ]
-const chapters=LEVELS.filter(l=>l.id%10===1).map(l=>l.chapterTitle)
+const chapters=["周末采购","神秘购物袋","空间魔术","囤货大挑战","厨房大扫除","私房菜订单","冰霜与猫咪","极限空间","奇妙冰箱","终极收纳大师"]
 let collection={skin:0,sticker:0,won:[],stories:[],buzz:true,light:0,handle:0,wall:0}
 function loadCollection(){try{Object.assign(collection,JSON.parse(getLocal('collection')||'{}'))}catch{}}
 loadCollection()
@@ -3004,7 +3026,7 @@ function chapterIndex(ch){
 
 function decorate(){
  const d=designs[collection.skin]||designs[0],st=(designs[collection.sticker]||designs[0])[3]
- document.documentElement.style.setProperty('--shell',d[1]);document.documentElement.style.setProperty('--shadow',d[2])
+ $k('.machine').style.background=collection.skin?'linear-gradient(110deg,'+d[1]+','+d[2]+')':'';document.documentElement.style.setProperty('--shell',d[1]);document.documentElement.style.setProperty('--shadow',d[2])
  for(const [name,colors] of Object.entries({light:['#fff8d7','#def6ff','#ffe2d1','#f4dcff'],handle:['#fff6d4','#cce9e9','#ecc372','#ed927a'],wall:['#f6edd4','#dcf2e2','#eedff6','#f9dbcf']})){
   document.documentElement.style.setProperty('--'+name,colors[collection[name]]||colors[0])
  }
@@ -3234,7 +3256,7 @@ globalThis.startKitchen=async function(){
  const zoom=document.createElement('button');zoom.id='zoomZone';zoom.title='依次查看放大的冷藏室、冷冻室和完整冰箱'
  zoom.onclick=()=>{if(gesture)return;const next=nextZoom();if(!zoomZone)firstZoom=next;zoomZone=next;zoneFit();draw()}
  $k('.fridge-top .temp').replaceWith(zoom);zoneFit()
- for(const [id,list] of Object.entries({shelfA:['milk','juice','soda'],shelfB:['cheese','apple','broccoli'],shelfC:['carrot','tomato','yogurt'],bag:['pineapple','bagel']}))$k('#'+id).innerHTML=list.map(art).join('')
+ for(const [id,list] of Object.entries({shelfA:['juice','milk','soda'],shelfB:['melon','cherries','pineapple'],shelfC:['toast','eggCarton','cheese'],bag:['carrot','apple']}))$k('#'+id).innerHTML=list.map(art).join('')
  $k('#backHome').onclick=home;$k('#closet').onclick=()=>wardrobe('skin');$k('#album').onclick=()=>wardrobe('sticker');$k('#account').onclick=account
  async function swap(m){if(m===mode)return;await pushCloud();if(cloud&&(syncing||pendingSave||syncStop))return account();location.search='?mode='+m}
  const journeyButton=$k('#journey'),classicButton=$k('#classic')
