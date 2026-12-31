@@ -2141,6 +2141,12 @@ async function activate(code){
  }catch{popup('暂时无法连接','请在服务端提供的正式入口打开。')}
  btn('重试',account);closeBtn()
 }
+function bindHomeActions(){
+ const startButton=$k('#go'),mapButton=$k('#mapBtn')
+ if(startButton){startButton.type='button';startButton.onclick=()=>{const next=progress.unlockedLevel||1;launch(next)}}
+ if(mapButton){mapButton.type='button';mapButton.onclick=()=>mapView()}
+ return !!(startButton&&mapButton)
+}
 async function startKitchen(){
  if(typeof FridgeFoods==='undefined'||!Array.isArray(LEVELS)||!LEVELS.length){console.error('游戏数据未能加载');return}
  if(!document.getElementById('go')||!document.getElementById('mapBtn')){console.error('主页按钮未能加载');return}
@@ -2174,7 +2180,7 @@ async function startKitchen(){
   }catch{note('没有连接云端，请刷新重试');kitchen.inert=false;$k('#account').onclick=()=>location.reload();return}
   kitchen.inert=false
  }
- home()
+ home();bindHomeActions()
  if(tier!=='owner'&&location.hash.startsWith('#redeem=')){const code=location.hash.slice(8);history.replaceState({},'',location.pathname);await activate(code)}
 }
 
@@ -2475,7 +2481,4 @@ tip(state.placed.length?3:0);
 updateLevelLabels();
 renderList();draw();if(validBoard(level,state.placed,true))checkWin();
 startKitchen();
-home();
-$k('#go').type='button';$k('#go').onclick=()=>launch(progress.unlockedLevel||1);
-$k('#mapBtn').type='button';$k('#mapBtn').onclick=()=>mapView();
 </script></body></html>
