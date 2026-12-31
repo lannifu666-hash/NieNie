@@ -2060,12 +2060,6 @@ function updateFinale(){
     document.querySelector('#nextLevelBtn').hidden=true;
   }else document.querySelector('#nextLevelBtn').hidden=false;
 }
-
-initMechanicControls();
-restoreSession();shelfControl();
-tip(state.placed.length?3:0);
-updateLevelLabels();
-renderList();draw();if(validBoard(level,state.placed,true))checkWin();
 const kitchen=$k('#kitchen'),sheet=$k('#sheet'),bodyK=$k('#sheetBody')
 const designs=[
  ['薄荷青','#81cfb5','#44947c','🌱'],['草莓奶油','#ffb2b4','#bf6872','🍓'],['抹茶森林','#b7d68c','#739857','🍵'],['夏日海盐','#97d8eb','#497eaa','🍉'],['复古樱桃','#ef8e72','#a34b45','🍒'],['星空梦境','#b4a5dc','#6d659c','🌙'],['橘子汽水','#ffbb70','#c6773d','🍊'],['猫咪午后','#efcea0','#ab754f','🐈'],['雪山双开门','#b9d8da','#567a85','🏔️'],['玫瑰花园','#e49cbf','#9c5778','🌹'],['黄金大师','#f6cf6d','#b47a29','🏆']
@@ -2630,5 +2624,10 @@ function makeReceipt(){
  closeBtn('回到结算')
 }
 
+initMechanicControls();
+restoreSession();shelfControl();
+tip(state.placed.length?3:0);
+updateLevelLabels();
+renderList();draw();if(validBoard(level,state.placed,true))checkWin();
 globalThis.startKitchen();
 </script></body></html>
