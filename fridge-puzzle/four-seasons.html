@@ -1868,7 +1868,18 @@ function showWin(){
   const index=LEVELS.findIndex(l=>l.id===level.id),hasNext=index<LEVELS.length-1;
   const reward=document.querySelector('#rewardText');if(reward)reward.textContent='本次收获 '+stars+' 枚星星'+(stars>previous?' · 新增 '+(stars-previous)+' 枚':'');
   const unlock=document.querySelector('#unlockText');if(unlock)unlock.textContent=hasNext?'已解锁第 '+LEVELS[index+1].id+' 关':'已完成当前全部关卡';
-
+  const next=document.querySelector('#nextLevelBtn');if(next){next.disabled=!hasNext;next.textContent=hasNext?'下一关':'暂无下一关'}
+  const fridge=document.querySelector('.fridge-card');
+  fridge.classList.remove('celebrate');void fridge.offsetWidth;fridge.classList.add('celebrate');
+  updateFinale();prize();
+  document.querySelector('#winModal').classList.remove('hidden');
+  playTone(660,.11);setTimeout(()=>playTone(830,.12),100);setTimeout(()=>playTone(990,.15),220);
+}
+function openLevel(index){
+  if(!isUnlocked(index))return;
+  level=LEVELS[index];
+  updateLevelLabels();
+  document.querySelector('#chapterModal')?.classList.add('hidden');restart();enterStory();
 }
 function updateLevelLabels(){
   const frozenTitle=document.querySelector('.freezer-zone .zone-label small');
