@@ -761,7 +761,47 @@ body.spring .fridge-bottom:before,body.spring .fridge-bottom:after{background:#2
  #kitchen .startBox{box-shadow:0 5px #decfae,0 13px 30px #69512112}
  
  @media(max-width:660px){#kitchen .cabinet{gap:8px;padding-top:12px}#kitchen .welcome{gap:9px}#kitchen .startBox{padding:14px}#kitchen .scene{width:min(78vw,31vh);font-size:min(6.5vw,2.65vh)}#kitchen .pair a{font-size:17px;padding:10px 0}}
- </style></head>
+ </style><style>#sheet.picnic{padding:16px;width:min(92vw,414px);overflow:auto;max-height:91dvh;background:#fffbef;color:#284f45}
+#sheet.picnic h2{margin:2px 0 14px;font-size:21px}
+#sheet.picnic button{color:inherit;font-weight:800;padding:4px}
+#sheet.picnic .exitBook{position:absolute;right:10px;top:9px;width:42px;font-size:25px;background:none}
+#sheet.picnic .chapterBand,#sheet.picnic .bookFoot{display:flex;align-items:center;justify-content:space-between;gap:6px}
+#sheet.picnic .chapterBand{background:#235e51;border-radius:20px 20px 0 0;color:white;padding:7px}
+#sheet.picnic .chapterBand button{width:42px;font-size:28px;background:#ffffff18}
+#sheet.picnic .chapterBand .pickChapter{flex:1;background:transparent;font-size:16px;box-shadow:none}
+.picnic small{display:block;font-size:11px;line-height:1.5}
+.pickChapter small{color:#ffe5a1}
+.picnic .trail{position:relative;height:clamp(318px,49dvh,420px);background:radial-gradient(ellipse at 95% 39%,#f9e6b6 0 13%,transparent 13.5%),radial-gradient(ellipse at 0 72%,#dbeac9 0 22%,transparent 22.5%),linear-gradient(#f8edce,#fff6dc);border-radius:0 0 20px 20px;margin-bottom:14px}
+.trail>svg{width:100%;height:100%}
+#sheet.picnic .trail button{position:absolute;transform:translate(-50%,-50%);border-radius:50%;width:52px;height:52px;font-size:19px;background:#fffcf1;border:2px solid white;line-height:1.1;box-shadow:0 4px #d2bd90,0 6px 10px #74511922;opacity:1;color:#897e65}
+#sheet.picnic .trail .here,#sheet.picnic .bookFoot .continue{color:white;background:#28785e;box-shadow:0 4px #155240}
+#sheet.picnic .trail .passed{background:#ffdb84;color:#844113;box-shadow:0 4px #da993d}
+.trail small svg{width:10px;height:11px;margin:auto;display:block;margin-top:2px}
+.bookFoot button{flex:1}
+.reward{position:absolute;bottom:2%;left:4%;display:flex;align-items:center;font-size:12px;color:#96531e}
+.snack{position:relative;display:inline-block;width:55px;height:55px;filter:drop-shadow(0 2px 1px #76512344)}
+.snack img,.snack svg{position:absolute!important;inset:0;width:100%;height:100%;object-fit:contain}
+.snack img{filter:drop-shadow(2px 0 white) drop-shadow(-2px 0 white) drop-shadow(0 2px white) drop-shadow(0 -2px white)}
+#magnet .snack{width:1.5em;height:1.5em}
+.picnic .caption{font-size:12px;margin:-4px 0 12px}
+.stickers,.chaptersBook{display:grid;gap:7px;grid-template-columns:repeat(3,1fr);margin-bottom:10px}
+#sheet.picnic .stickers button{display:grid;justify-items:center;background:#f5ead1;border:1px dashed #d9bb89;font-size:12px}
+#sheet.picnic .stickers button:nth-child(3n+1){background:#e1efda}
+#sheet.picnic .stickers button:nth-child(3n+2){background:#ffe0cf}
+#sheet.picnic .stickers button:disabled{opacity:1;color:#715e48}
+#sheet.picnic .wear{box-shadow:inset 0 0 0 2px #388364}
+.stickers small{font-weight:500}
+.chaptersBook{grid-template-columns:repeat(2,1fr)}
+#sheet.picnic .chaptersBook button{font-size:12px;min-height:62px}
+@media(max-height:720px){.stickers .snack{width:42px;height:42px}}
+.drawer span .snack{width:1.35em;height:1.35em;vertical-align:middle;padding:0;background:none;border:none}
+.stickers button:nth-child(8) svg{transform:scale(.62) translateY(-6px)}
+#sheet.picnic .pickChapter b{font-size:17px}
+#sheet.picnic .pickChapter small{font-size:12px}
+#sheet.picnic .trail button{font-size:20px}
+#sheet.picnic .trail small{font-size:11px}
+
+</style></head>
 <body><section id="kitchen" aria-label="四季小厨房">
  <div class="cabinet">
   <div class="mast"><span><i>✳</i> 双味小厨房</span><button id="account">我的存档</button></div>
@@ -780,7 +820,7 @@ body.spring .fridge-bottom:before,body.spring .fridge-bottom:after{background:#2
    </div>
    <section class="startBox">
     <div class="tabs" hidden style="display:none"><button id="journey"></button><button id="classic"></button></div>
-    <nav class="pair"><a href="duo-200.html" aria-current="page"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 17C0 6 15 7 20 3c1 15-7 19-15 14zm-2 4 11-11"/></svg><strong>休闲版</strong><small>轻松收纳 · 100 关</small></a><a href="duo-pro.html" ><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M3 6V3h6v6h6V3h6v18H3zM3 15h6V9m6 0v6h6"/></svg><strong>进阶版</strong><small>空间挑战 · 100 关</small></a></nav><div class="meter"><b id="checkpoint"></b><span id="points"></span></div>
+    <nav class="pair"><a href="duo-200.html?v=picnic2" aria-current="page"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 17C0 6 15 7 20 3c1 15-7 19-15 14zm-2 4 11-11"/></svg><strong>休闲版</strong><small>轻松收纳 · 100 关</small></a><a href="duo-pro.html?v=picnic2" ><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M3 6V3h6v6h6V3h6v18H3zM3 15h6V9m6 0v6h6"/></svg><strong>进阶版</strong><small>空间挑战 · 100 关</small></a></nav><div class="meter"><b id="checkpoint"></b><span id="points"></span></div>
     <div class="rail"><div></div></div>
     <button id="go" class="primary">开始收纳</button>
     <div class="shortcuts"><button id="mapBtn">关卡地图</button><button id="closet">我的冰箱</button><button id="album">贴纸册</button></div>
@@ -1925,16 +1965,74 @@ let collection={skin:0,sticker:0,won:[],stories:[],buzz:true,light:0,handle:0,wa
 function loadCollection(){try{Object.assign(collection,JSON.parse(getLocal('collection')||'{}'))}catch{}}
 loadCollection()
 function collect(){putLocal('collection',JSON.stringify(collection));queueSync();decorate()}
+const treats=['avocado','apple','broccoli','toast','cherries','cheese','orange','carrot','milk','pineapple','melon']
+const nick=['小牛油果','苹果仔','卷毛花椰','吐司君','双生樱桃','芝士角','橘子汽水','萝卜头','牛奶糖','菠萝王','蜜瓜宝']
+function badgeArt(i){
+ return '<span class="snack">'+art(treats[i])+'<svg viewBox="0 0 60 60"><g fill="#472824"><ellipse cx="24" cy="32" rx="1.6" ry="2.1"/><ellipse cx="36" cy="32" rx="1.6" ry="2.1"/></g><path d="M28 35q2 3 4 0" stroke="#472824" stroke-width="1.6" fill="none" stroke-linecap="round"/><path d="M19 35h3m16 0h3" stroke="#ff8982" stroke-width="3" stroke-linecap="round"/></svg></span>'
+}
+function book(title){
+ popup(title)
+ sheet.classList.add('picnic')
+ const x=btn('×',dismiss,'exitBook');x.setAttribute('aria-label','关闭')
+}
+function albumView(){
+ book('美味冰箱贴')
+ const open=i=>!i||collection.won.includes(i)||collection.stories.includes(i)||LEVELS.slice(i*10-10,i*10).every(l=>progress.levels[l.id])
+ const current=collection.sticker||0
+ el('caption').textContent='已收集 '+treats.filter((_,i)=>open(i)).length+' / 11　·　每通关一章获得一张'
+ const grid=el('stickers')
+ treats.forEach((id,i)=>{
+ const b=btn('',()=>{collection.sticker=i;collect();albumView()},i===current?'wear':'',grid)
+ b.disabled=!open(i)
+ b.innerHTML=badgeArt(i)+'<b>'+nick[i]+'</b><small>'+(i===current?'使用中':open(i)?'点击换上':'第 '+i+' 章')+'</small>'
+ })
+ closeBtn()
+}
+function trail(ch=Math.ceil(level.id/10)){
+ const list=LEVELS.slice(ch*10-10,ch*10)
+ book('收纳地图')
+ const banner=el('chapterBand')
+ const done=list.filter(l=>progress.levels[l.id]).length
+ const stars=list.reduce((s,l)=>s+(progress.levels[l.id]?.stars||0),0)
+ const prev=btn('‹',()=>trail(ch-1),'',banner);prev.disabled=ch===1;prev.ariaLabel='上一章'
+ const title=btn('',()=>chapterIndex(ch),'pickChapter',banner)
+ title.innerHTML='<small>第 '+ch+' 章　⌄</small><b>'+chapters[ch-1]+'</b>'
+ const next=btn('›',()=>trail(ch+1),'',banner);next.disabled=ch===10;next.ariaLabel='下一章'
+ const board=el('trail')
+ const points=[[15,13],[49,10],[83,15],[82,39],[49,36],[16,42],[17,67],[51,63],[83,68],[68,90]]
+ board.innerHTML='<svg viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M15 13 Q44 5 83 15 C101 20 98 43 82 39 Q48 32 16 42 C-1 47 0 71 17 67 Q48 59 83 68 Q104 78 68 90" fill="none" stroke="#caa366" stroke-width="1.4" stroke-dasharray="1 2.7" stroke-linecap="round"/></svg><div class="reward">'+badgeArt(ch)+'<b>★ '+stars+'/30</b></div>'
+ list.forEach((l,j)=>{
+ const count=progress.levels[l.id]?.stars||0,ok=isUnlocked(l.id-1)
+ const b=btn('',()=>launch(l.id),count?'passed':ok?'here':'',board)
+ b.disabled=!ok;b.style.left=points[j][0]+'%';b.style.top=points[j][1]+'%'
+ b.setAttribute('aria-label','第'+l.id+'关'+(!ok?'未解锁':count+'星'))
+ b.innerHTML=l.id+'<small>'+(count?'★'.repeat(count):ok?'出发':'<svg viewBox="0 0 14 15"><path d="M4 7V5a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="2"/><rect x="1" y="6" width="12" height="9" rx="3" fill="currentColor"/></svg>')+'</small>'
+ })
+ const bar=el('bookFoot')
+ btn('全部章节',()=>chapterIndex(ch),'',bar)
+ const target=list.find(l=>isUnlocked(l.id-1)&&!progress.levels[l.id])||list.find(l=>progress.levels[l.id]?.stars<3)
+ btn(target?'第 '+target.id+' 关  ›':done===10?'重玩本章':'返回首页',()=>target?launch(target.id):done===10?launch(list[0].id):dismiss(),'continue',bar)
+}
+function chapterIndex(ch){
+ book('全部章节')
+ const grid=el('chaptersBook')
+ chapters.forEach((title,i)=>{
+ const b=btn('',()=>trail(i+1),ch===i+1?'wear':'',grid)
+ b.innerHTML='<b>'+ (i+1)+'　'+title+'</b><small>'+LEVELS.slice(i*10,i*10+10).filter(l=>progress.levels[l.id]).length+'/10</small>'
+ })
+ btn('返回地图',()=>trail(ch))
+}
+
 function decorate(){
  const d=designs[collection.skin]||designs[0],st=(designs[collection.sticker]||designs[0])[3]
  document.documentElement.style.setProperty('--shell',d[1]);document.documentElement.style.setProperty('--shadow',d[2])
  for(const [name,colors] of Object.entries({light:['#fff8d7','#def6ff','#ffe2d1','#f4dcff'],handle:['#fff6d4','#cce9e9','#ecc372','#ed927a'],wall:['#f6edd4','#dcf2e2','#eedff6','#f9dbcf']})){
   document.documentElement.style.setProperty('--'+name,colors[collection[name]]||colors[0])
  }
- $k('#magnet').textContent=st;$k('.drawer span').textContent=st+'  '+d[0]+' · 保鲜抽屉'
+ $k('#magnet').innerHTML=badgeArt(collection.sticker);$k('.drawer span').innerHTML=badgeArt(collection.sticker)+'  '+d[0]+' · 保鲜抽屉'
 }
 function art(id){const f=FOODS.find(f=>f.id===id)||FOODS[0];return '<img alt="'+f.name+'" draggable="false" src="data:image/svg+xml;charset=utf-8,'+encodeURIComponent(f.svg)+'">'}
-function popup(title,info=''){
+function popup(title,info=''){sheet.classList.remove('picnic');
  bodyK.replaceChildren();const h=document.createElement('h2');h.textContent=title;bodyK.append(h)
  if(info){const p=document.createElement('p');p.textContent=info;bodyK.append(p)}
  if(!sheet.open){if(sheet.showModal)sheet.showModal();else sheet.setAttribute('open','')}
@@ -1972,32 +2070,8 @@ function launch(id){
  if(id!==level.id||validBoard(level,state.placed,true))openLevel(id-1);else{renderList();draw();enterStory()}
  window.scrollTo(0,0);requestAnimationFrame(draw)
 }
-function mapView(ch=Math.ceil(level.id/10)){
- popup('第 '+ch+' 章 · '+chapters[ch-1],tier==='owner'?'点选想挑战的关卡，也可以试试每章的番外任务。':'收好上一关的食材，就能开启下一关。')
- const summary=progress.chapterProgress[ch]
- if(summary){
-  const stats=el('chapterMeter')
-  stats.textContent='完成 '+summary.completed+' / '+summary.total+' 关　 ·　★ '+summary.stars+' / '+summary.total*3
-  if(summary.completed===summary.total)stats.textContent+='　✓ 本章完成'
- }
- const nav=el('grid five')
- for(let i=1;i<=Math.ceil(limit/10);i++)btn('章 '+i,()=>mapView(i),i===ch?'selected':'',nav)
- const grid=el('grid five')
- for(const l of LEVELS.filter(l=>Math.ceil(l.id/10)===ch)){
-  const b=btn(l.id,()=>launch(l.id),l===level?'selected':'',grid)
-  b.disabled=!isUnlocked(l.id-1)
-  const sub=document.createElement('small');sub.textContent=progress.levels[l.id]?'★'.repeat(progress.levels[l.id].stars):b.disabled?'锁':l.beat||'挑战';b.append(sub)
- }
- const missed=LEVELS.filter(l=>progress.levels[l.id]?.stars<3&&isUnlocked(l.id-1))
- if(missed.length){
-  const pick=missed.find(l=>Math.ceil(l.id/10)===ch)||missed[0]
-  btn('补星挑战 · 第 '+pick.id+' 关  /  还有 '+missed.length+' 关可补星',()=>launch(pick.id))
- }
- if(adventure&&tier!=='demo')btn('番外小任务 · '+shorts[ch-1][0],()=>story(ch,()=>mapView(ch),true)).disabled=!isUnlocked((ch-1)*10)
- if(tier==='demo'&&location.protocol.startsWith('http')&&location.pathname==='/')btn('已有兑换凭证',account)
- closeBtn()
-}
-function wardrobe(key){
+function mapView(ch){trail(ch)}
+function wardrobe(key){if(key==='sticker')return albumView();
  const skins=key==='skin'
  popup(skins?'我的冰箱':'旅行贴纸册',skins?'完成每章全部 10 关，领一款新冰箱。点击换装。':'完成章节番外，收集贴纸。贴纸会出现在冰箱门和抽屉上。')
  const grid=el('grid')
