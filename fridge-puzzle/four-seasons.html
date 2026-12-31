@@ -1375,7 +1375,6 @@ function draw(){
     const grid=layout(zone);paintInterior(g,zone,rect.width,rect.height,grid);
     g.save();g.translate(grid.ox,grid.oy);
     for(const b of level.zones[zone].blocked||[]){drawBlock(g,b,grid.cell)}
-    paintGoal(g,zone,grid);
     if(state.hint?.zone===zone){
       const h=state.hint;g.save();g.fillStyle='#83d69b60';g.strokeStyle='#339a58';g.lineWidth=2;g.setLineDash?.([5,4]);
       for(const cell of FridgeLogic.occupiedCells(h,h.x,h.y)){g.fillRect(cell.x*grid.cell+2,cell.y*grid.cell+2,grid.cell-4,grid.cell-4);g.strokeRect(cell.x*grid.cell+2,cell.y*grid.cell+2,grid.cell-4,grid.cell-4)}g.restore();
