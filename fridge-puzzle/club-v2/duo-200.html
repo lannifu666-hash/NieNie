@@ -801,7 +801,32 @@ body.spring .fridge-bottom:before,body.spring .fridge-bottom:after{background:#2
 #sheet.picnic .trail button{font-size:20px}
 #sheet.picnic .trail small{font-size:11px}
 
-</style><style>@media(min-width:1001px){.side-panel #foodList.food-list{grid-template-rows:none;grid-auto-rows:calc((100% - 18px)/4);overflow-y:auto;overflow-x:hidden;overscroll-behavior-y:contain}}</style><style>#kitchen #clubLink{width:100%;display:flex;align-items:center;justify-content:space-between;color:#774420;background:linear-gradient(110deg,#ffefc4,#ffe4ba);padding:0 15px;border-radius:14px;margin-top:9px;min-height:37px;font-size:13px}
+</style><style>@media(min-width:1001px){.side-panel #foodList.food-list{grid-template-rows:none;grid-auto-rows:calc((100% - 18px)/4);overflow-y:auto;overflow-x:hidden;overscroll-behavior-y:contain}}</style><style>.closetTop{position:sticky;top:-16px;background:#fffbef;z-index:5;padding:6px 0 9px}
+.closetTabs,.retroGrid,.partRow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+#sheet .closetTabs button{font-size:14px;background:#edeeda;min-height:36px;color:#536353}
+#sheet .closetTabs .chosen,#sheet .trySkin{background:#236557;color:white}
+.retroStage{display:flex;justify-content:center;align-items:center;gap:12%;padding:13px 6px;margin-top:9px;border-radius:18px;background-image:radial-gradient(circle at 24% 33%,#fff9,transparent 42%),linear-gradient(transparent 78%,#bc8c5433 78%);box-shadow:inset 0 0 0 1px #81522115}
+.retroInfo{text-align:left;min-width:46%}
+.retroName{font-weight:900;font-size:19px}
+.retroDesc{font-size:12px;color:#635438;line-height:1.5;margin:4px 0 8px}
+#sheet.picnic .trySkin{padding:6px 12px;font-size:12px;min-height:35px;color:white}
+.retroUnit{position:relative;width:2.85em;height:4.05em;margin:4px auto 9px;font-size:15px;border-radius:.52em .52em .32em .32em;border:1.5px solid var(--trim);background:linear-gradient(110deg,#fff5,transparent 54%,#0001),var(--paint);box-shadow:inset 2px 2px 2px #fffa,inset -3px -2px 0 #0001,2px 2px var(--trim),0 7px 4px -2px #55301135}
+.retroStage .retroUnit{font-size:24px;margin:1px 0 5px}
+.retroUnit:before{content:'';position:absolute;left:0;top:33%;width:100%;height:2px;background:var(--trim);box-shadow:0 1px var(--lit)}
+.retroUnit:after{content:'';position:absolute;bottom:-.27em;left:12%;height:.2em;width:.43em;background:#705141;box-shadow:1.6em 0 #705141;border-radius:0 0 4px 4px}
+.retroUnit i{position:absolute;left:12%;top:42%;width:.21em;height:1.1em;border-radius:.2em;background:var(--grip);box-shadow:1px 1px 1px var(--trim)}
+.retroUnit b,.retroUnit span{position:absolute;right:11%;top:46%;transform:rotate(-12deg);font-size:1.13em;line-height:1.2;filter:drop-shadow(1px 2px 0 #0002)}
+.retroUnit span{top:5%;font-size:.84em;color:var(--lit)}
+#sheet .retroGrid button,#sheet .partRow button{border:2px solid transparent;border-radius:15px;background:#f5efdf;padding:7px 1px;color:#254c43;box-shadow:none}
+#sheet .retroGrid .picked,#sheet .partRow .picked{background:#e0f3e8;border-color:#478a75}
+.unitName,.unitGoal{font-size:12px;line-height:1.55}
+.unitGoal{font-weight:500;font-size:11px;color:#766247}
+.partRow{grid-template-columns:repeat(4,minmax(0,1fr))}
+.partName{margin:9px 0 6px;font-weight:bold;font-size:14px}
+.sampleColor{width:28px;height:22px;border-radius:9px;margin:0 auto 5px;border:1px solid #0002}
+#sheet button,#kitchen button,#kitchen a{touch-action:manipulation}
+@media(max-height:510px){.closetTop{position:relative;top:auto}}
+#kitchen #clubLink{width:100%;display:flex;align-items:center;justify-content:space-between;color:#774420;background:linear-gradient(110deg,#ffefc4,#ffe4ba);padding:0 15px;border-radius:14px;margin-top:9px;min-height:37px;font-size:13px}
 .clubCap,.capLine{font-size:13px;color:#746449;margin:10px 0;text-align:center}
 .clubTabs{display:grid;grid-template-columns:repeat(4,1fr);gap:4px}
 #sheet .clubTabs button{font-size:12px}
@@ -916,7 +941,7 @@ body.spring .fridge-bottom:before,body.spring .fridge-bottom:after{background:#2
    </div>
    <section class="startBox">
     <div class="tabs" hidden style="display:none"><button id="journey"></button><button id="classic"></button></div>
-    <nav class="pair"><a href="duo-200.html?v=club1" aria-current="page"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 17C0 6 15 7 20 3c1 15-7 19-15 14zm-2 4 11-11"/></svg><strong>休闲版</strong><small>轻松收纳 · 100 关</small></a><a href="duo-pro.html?v=club1" ><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M3 6V3h6v6h6V3h6v18H3zM3 15h6V9m6 0v6h6"/></svg><strong>进阶版</strong><small>空间挑战 · 100 关</small></a></nav><div class="meter"><b id="checkpoint"></b><span id="points"></span></div>
+    <nav class="pair"><a href="duo-200.html?v=club3" aria-current="page"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 17C0 6 15 7 20 3c1 15-7 19-15 14zm-2 4 11-11"/></svg><strong>休闲版</strong><small>轻松收纳 · 100 关</small></a><a href="duo-pro.html?v=club3" ><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M3 6V3h6v6h6V3h6v18H3zM3 15h6V9m6 0v6h6"/></svg><strong>进阶版</strong><small>空间挑战 · 100 关</small></a></nav><div class="meter"><b id="checkpoint"></b><span id="points"></span></div>
     <div class="rail"><div></div></div>
     <button id="go" class="primary">开始收纳</button>
     <div class="shortcuts"><button id="mapBtn">关卡地图</button><button id="closet">我的冰箱</button><button id="album">贴纸册</button></div>
@@ -2034,7 +2059,7 @@ function loadCompatibleProgress(){
     if(!old)result.levels[id]=JSON.parse(JSON.stringify(record));
     else result.levels[id]={...old,stars:Math.max(old.stars||0,record.stars),moves:Math.min(old.moves??Infinity,record.moves??Infinity),hints:Math.min(old.hints??Infinity,record.hints??Infinity)};
   }
-  result.rewards=[...new Set([...(result.rewards||[]),...(trial?.rewards||[])])];
+  result.rewards=[...new Set([...(Array.isArray(result.rewards)?result.rewards:[]),...(Array.isArray(trial?.rewards)?trial.rewards:[])])];
   if(!result.session&&trial?.session)result.session=JSON.parse(JSON.stringify(trial.session));
   return result;
 }
@@ -2065,7 +2090,9 @@ const chapters=LEVELS.filter(l=>l.id%10===1).map(l=>l.chapterTitle)
 let collection={skin:0,sticker:0,won:[],stories:[],buzz:true,light:0,handle:0,wall:0}
 function loadCollection(){try{Object.assign(collection,JSON.parse(getLocal('collection')||'{}'))}catch{}}
 loadCollection()
-function collect(){putLocal('collection',JSON.stringify(collection));queueSync();decorate()}
+ for(const k of ['won','stories'])if(!Array.isArray(collection[k]))collection[k]=[]
+ for(const k of ['skin','sticker'])if(!Number.isInteger(collection[k])||!designs[collection[k]])collection[k]=0
+ function collect(){putLocal('collection',JSON.stringify(collection));queueSync();decorate()}
 const treats=['avocado','apple','broccoli','toast','cherries','cheese','orange','carrot','milk','pineapple','melon']
 const nick=['小牛油果','苹果仔','卷毛花椰','吐司君','双生樱桃','芝士角','橘子汽水','萝卜头','牛奶糖','菠萝王','蜜瓜宝']
 function badgeArt(i){
@@ -2148,6 +2175,7 @@ function home(){cancelCover();
  kitchen.hidden=false;syncMusic()
  document.querySelectorAll('.app-shell,.mobile-actions').forEach(n=>n.inert=true)
  refreshSummary();decorate();homeClub()
+ if(recoveredBoard){recoveredBoard=false;setTimeout(()=>note('上次布局无法恢复，本关可重新开始。已获星星和收藏保留。'),0)}
  $k('#edition').textContent='双模式  /  200 关'
  $k('#subline').textContent='慢慢摆，把一冰箱的美味收好。'
  $k('#account').textContent=cloud?'云端存档':tier==='demo'&&location.protocol.startsWith('http')&&location.pathname==='/'?'激活 / 存档':'我的存档'
@@ -2172,27 +2200,69 @@ function launch(id){
  window.scrollTo(0,0);requestAnimationFrame(draw)
 }
 function mapView(ch){trail(ch)}
-function wardrobe(key){if(key==='sticker')return gallery(1);
- const skins=key==='skin'
- popup(skins?'我的冰箱':'旅行贴纸册',skins?'完成每章全部 10 关，领一款新冰箱。点击换装。':'完成章节番外，收集贴纸。贴纸会出现在冰箱门和抽屉上。')
- const grid=el('grid')
- designs.forEach(([name,color,,emoji],i)=>{
-  const ok=!i||(skins?collection.won:collection.stories).includes(i)
-  const b=btn('',()=>{collection[key]=i;club.theme=-1;storeClub();collect();homeClub();wardrobe(key)},collection[key]===i?'selected':'',grid)
-  b.disabled=!ok;b.innerHTML='<span class="swatch" style="background:'+color+'">'+(skins?'✳':emoji)+'</span>'+(ok?name:'第 '+i+' 章')
- })
- if(skins){
-  for(const [k,names] of Object.entries({light:['暖光','冷光','蜜桃灯','紫藤灯'],handle:['奶油柄','银色柄','金色柄','珊瑚柄'],wall:['燕麦墙','薄荷墙','香芋墙','杏色墙']})){
-   const row=el('line')
-   names.forEach((name,i)=>{
-    const unlocked=collection.stories.length>=i
-    const b=btn(unlocked?name:'贴纸×'+i,()=>{collection[k]=i;collect();wardrobe('skin')},collection[k]===i?'selected':'',row)
-    b.disabled=!unlocked
-   })
-  }
+function wardrobe(key,section=0,index=collection.skin){
+ if(key==='sticker')return gallery(1)
+ book('我的冰箱')
+ const total=tally().stats[side].s
+ const parts=[
+  ['light','灯光',['暖光','冷光','蜜桃灯','紫藤灯'],['#fff8d7','#def6ff','#ffe2d1','#f4dcff']],
+  ['handle','把手',['奶油柄','银色柄','金色柄','珊瑚柄'],['#fff6d4','#cce9e9','#ecc372','#ed927a']],
+  ['wall','墙面',['燕麦墙','薄荷墙','香芋墙','杏色墙'],['#f6edd4','#dcf2e2','#eedff6','#f9dbcf']]
+ ]
+ const art=(i,parent,options=collection)=>{
+  const [,a,b,mark]=designs[i]
+  const unit=el('retroUnit',parent)
+  unit.style.cssText='--paint:'+a+';--trim:'+b+';--grip:'+parts[1][3][options.handle]+';--lit:'+parts[0][3][options.light]
+  unit.innerHTML='<i></i><b>'+mark+'</b><span>✦</span>'
  }
- closeBtn()
+ const top=el('closetTop')
+ const tabs=el('closetTabs',top)
+ ;['冰箱','配件','限定款'].forEach((label,j)=>btn(label,()=>j===2?gallery(0):wardrobe(key,j),section===j?'chosen':'',tabs))
+ const stage=el('retroStage',top)
+ const grid=el(section?'fittings':'retroGrid')
+ function preview(i,part=null,n=0){
+  stage.replaceChildren()
+  const opts=part?{...collection,[part[0]]:n}:collection
+  stage.style.backgroundColor=parts[2][3][opts.wall]
+  art(i,stage,opts)
+  const info=el('retroInfo',stage)
+  const [name,,,,need]=designs[i]
+  const count=side?Math.max(collection.won.length,collection.stories.length):collection.stories.length
+  const ok=part?count>=n:need?total>=need:!i||collection.won.includes(i)
+  const worn=part?collection[part[0]]===n:club.theme<0&&collection.skin===i
+  el('retroName',info).textContent=part?part[2][n]:name
+  el('retroDesc',info).textContent=ok?(worn?'当前装扮':'已解锁 · 可换装'):part?'还需 '+(n-count)+' 张章节贴纸':need?'本版还差 '+(need-total)+' 星':'完成第 '+i+' 章解锁'
+  btn(ok?(worn?'✓ 使用中':'立即换上'):part?'去看贴纸册':'查看解锁条件',()=>{
+   if(!ok){
+    if(part)return gallery(1)
+    return elMessage(need?'本版已得 '+total+' / '+need+' 星':'第 '+i+' 章已完成 '+tally().stats[side].rows.slice(i*10-10,i*10).filter(Boolean).length+' / 10 关')
+   }
+   if(!part){club.theme=-1;collection.skin=i;storeClub()}
+   else collection[part[0]]=n
+   collect();homeClub();playTone(770,.12);preview(i,part,n)
+  },'trySkin',info)
+  function elMessage(s){info.querySelector('.retroDesc').textContent=s}
+  for(const b of grid.querySelectorAll('button'))b.classList.toggle('picked',b.dataset.id===(part?part[0]+n:String(i)))
+ }
+ if(!section)designs.forEach(([name,,,,need],i)=>{
+  const b=btn('',()=>preview(i),'',grid);b.dataset.id=i
+  art(i,b)
+  el('unitName',b).textContent=name
+  el('unitGoal',b).textContent=(need?total>=need:!i||collection.won.includes(i))?'已解锁':need?need+' 星':'第 '+i+' 章'
+ })
+ else for(const part of parts){
+  el('partName',grid).textContent=part[1]
+  const row=el('partRow',grid)
+  part[2].forEach((name,n)=>{
+   const b=btn('',()=>preview(index,part,n),'',row);b.dataset.id=part[0]+n
+   el('sampleColor',b).style.background=part[3][n]
+   el('unitName',b).textContent=name
+  })
+ }
+ preview(designs[index]?index:0)
+ closeBtn('返回厨房')
 }
+
 function prize(){
  let ch=Math.ceil(level.id/10),msg=[]
 
@@ -2962,9 +3032,29 @@ function trailExtras(ch){
 }
 
 initMechanicControls();
-restoreSession();shelfControl();
+ let recoveredBoard=false
+ const bootLevel=level
+ try{
+  restoreSession();shelfControl();
 tip(state.placed.length?3:0);
 updateLevelLabels();
 renderList();draw();if(validBoard(level,state.placed,true))finishOnce=true;
+ }catch(error){
+  if(!progress.session)throw error
+  console.warn('无法恢复未完成布局',error)
+  recoveredBoard=true
+  level=LEVELS.find((l,i)=>l.id===progress.session.levelId&&isUnlocked(i))||bootLevel
+  
+  applyRow(level,2);shelfControl()
+  Object.assign(state,{placed:initialBoard(level),moves:0,hints:0,selected:null,rotation:0,undo:[]})
+  updateLevelLabels();renderList();draw()
+ }
 startKitchen();
-</script></body></html>
+</script><script>
+ // Keep navigation available even if an embedded browser cannot initialize the game.
+ if(!document.getElementById('go').onclick){
+  var statusLine=document.getElementById('saveNote')
+  if(statusLine)statusLine.textContent='加载未完成，点开始重试，或用系统浏览器打开。'
+  document.getElementById('go').onclick=function(){location.replace(location.pathname+'?v=club3&retry='+Date.now())}
+ }
+ </script></body></html>
